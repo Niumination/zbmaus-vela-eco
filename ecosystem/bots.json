@@ -1,19 +1,22 @@
 {
-  "version": "1.4.0",
-  "updated_at": "2026-11-29T00:00:00+07:00",
-  "source": "Rutinitas Sinkronisasi & Backup Harian Ekosistem zbmaus (ZB) — 2026-11-29 (inventarisasi live via daftar bot & trigger)",
+  "version": "1.5.0",
+  "updated_at": "2026-11-30T00:00:00+07:00",
+  "source": "Rutinitas Sinkronisasi & Backup Harian Ekosistem zbmaus (ZB) — 2026-11-30 (inventarisasi live via daftar bot & trigger per bot)",
   "department": "General",
   "chief_bot": {
     "name": "ZB",
     "alias": "MausBot",
     "role": "Chief of Staff & Personal Assistant",
     "id": "e0505090-b6ea-4ed4-8cab-2f1b22fe8fd7",
-    "description": "Personal bot in OpenMausBot and helper for everything in OMB. Coordinates specialists, triggers routines, manages team setup, memory, and Data tools."
+    "description": "Personal bot in OpenMausBot and helper for everything in OMB. Coordinates specialists, triggers routines, manages team setup, memory, and Data tools.",
+    "model": "opencode/longcat-2.5-free",
+    "active_thread_model": "gemini-3.8-flash (Antigravity, effort high)",
+    "note": "Default sesuai setiap aktip = opencode/longcat-2.5-free; thread berlanjut utama tetap gemini-3.8-flash/Antigravity."
   },
   "stats": {
     "bots": 8,
-    "triggers": 17,
-    "enabled": 14,
+    "triggers": 18,
+    "enabled": 15,
     "paused": 3
   },
   "teammates": [
@@ -31,8 +34,8 @@
           "enabled": true,
           "schedule": "0 23 * * * Asia/Jakarta",
           "failureStreak": 0,
-          "lastRun": "2026-11-28T16:00:09.895Z",
-          "lastChecked": "2026-11-29",
+          "lastRun": "2026-11-29T16:00:04.572Z",
+          "lastChecked": "2026-11-30",
           "timeoutMinutes": 60
         },
         {
@@ -42,8 +45,8 @@
           "enabled": true,
           "schedule": "0 9 * * * Asia/Jakarta",
           "failureStreak": 0,
-          "lastRun": "2026-11-28T02:00:07.259Z",
-          "lastChecked": "2026-11-29"
+          "lastRun": "2026-11-29T02:00:01.983Z",
+          "lastChecked": "2026-11-30"
         },
         {
           "id": "e0c1a6d9-72a7-4705-a30d-31a2947df0fd",
@@ -53,11 +56,11 @@
           "schedule": "every 15 minutes",
           "failureStreak": 0,
           "lastRun": null,
-          "lastChecked": "2026-11-29",
+          "lastChecked": "2026-11-30",
           "timeoutMinutes": 15
         }
       ],
-      "model_checked_at": "2026-11-29"
+      "model_checked_at": "2026-11-30"
     },
     {
       "name": "AsnAdmin",
@@ -67,7 +70,7 @@
       "description": "Spesialis repo privat Niumination/asn-admin — mesin produksi administrasi ASN Diskominfo Aceh Tengah: naskah dinas, SKP/eKinerja, administrasi harian, plus gate keamanan repo.",
       "department": "General",
       "triggers": [],
-      "model_checked_at": "2026-11-29"
+      "model_checked_at": "2026-11-30"
     },
     {
       "name": "ZbmausHumanoid-Vercel",
@@ -84,13 +87,13 @@
           "enabled": true,
           "schedule": "webhook",
           "failureStreak": 0,
-          "lastRun": "2026-11-27T01:31:57.975Z",
-          "lastChecked": "2026-11-29",
-          "calls": 22,
+          "lastRun": "2026-11-27T01:31:58.015Z",
+          "lastChecked": "2026-11-30",
+          "calls": 23,
           "lastCalledAt": "2026-11-24T16:35:26.766Z"
         }
       ],
-      "model_checked_at": "2026-11-29"
+      "model_checked_at": "2026-11-30"
     },
     {
       "name": "YouTubeGrowth Kitab Surgawi",
@@ -107,8 +110,8 @@
           "enabled": true,
           "schedule": "0 3 * * * Asia/Jakarta",
           "failureStreak": 0,
-          "lastRun": "2026-11-27T20:00:06.053Z",
-          "lastChecked": "2026-11-29",
+          "lastRun": "2026-11-28T20:00:00.669Z",
+          "lastChecked": "2026-11-30",
           "timeoutMinutes": 20
         },
         {
@@ -119,7 +122,7 @@
           "schedule": "0 10 * * 4 Asia/Jakarta",
           "failureStreak": 0,
           "lastRun": null,
-          "lastChecked": "2026-11-29",
+          "lastChecked": "2026-11-30",
           "timeoutMinutes": 240
         },
         {
@@ -129,8 +132,8 @@
           "enabled": true,
           "schedule": "0 9 * * * Asia/Jakarta",
           "failureStreak": 0,
-          "lastRun": "2026-11-28T02:00:07.204Z",
-          "lastChecked": "2026-11-29",
+          "lastRun": "2026-11-29T02:00:01.913Z",
+          "lastChecked": "2026-11-30",
           "continuity": true,
           "timeoutMinutes": 240
         },
@@ -141,8 +144,8 @@
           "enabled": true,
           "schedule": "0 12,21 * * * Asia/Jakarta",
           "failureStreak": 0,
-          "lastRun": "2026-11-28T14:00:09.518Z",
-          "lastChecked": "2026-11-29",
+          "lastRun": "2026-11-29T14:00:04.205Z",
+          "lastChecked": "2026-11-30",
           "timeoutMinutes": 30
         },
         {
@@ -152,8 +155,8 @@
           "enabled": true,
           "schedule": "0 10,20 * * * Asia/Jakarta",
           "failureStreak": 0,
-          "lastRun": "2026-11-28T13:00:09.326Z",
-          "lastChecked": "2026-11-29",
+          "lastRun": "2026-11-29T13:00:03.973Z",
+          "lastChecked": "2026-11-30",
           "timeoutMinutes": 20
         },
         {
@@ -163,8 +166,8 @@
           "enabled": true,
           "schedule": "30 15 * * * Asia/Jakarta",
           "failureStreak": 0,
-          "lastRun": "2026-11-28T08:30:08.448Z",
-          "lastChecked": "2026-11-29",
+          "lastRun": "2026-11-29T08:30:03.092Z",
+          "lastChecked": "2026-11-30",
           "continuity": true,
           "timeoutMinutes": 30
         },
@@ -175,8 +178,8 @@
           "enabled": true,
           "schedule": "45 15 * * * Asia/Jakarta",
           "failureStreak": 0,
-          "lastRun": "2026-11-28T08:45:08.552Z",
-          "lastChecked": "2026-11-29",
+          "lastRun": "2026-11-29T08:45:03.139Z",
+          "lastChecked": "2026-11-30",
           "continuity": true,
           "timeoutMinutes": 30
         },
@@ -188,7 +191,7 @@
           "schedule": "0 15 * * 5 Asia/Jakarta",
           "failureStreak": 0,
           "lastRun": "2026-11-27T08:00:03.537Z",
-          "lastChecked": "2026-11-29",
+          "lastChecked": "2026-11-30",
           "continuity": true,
           "timeoutMinutes": 30
         },
@@ -200,7 +203,7 @@
           "schedule": "0 7 * * 1 Asia/Jakarta",
           "failureStreak": 0,
           "lastRun": "2026-11-23T00:00:05.088Z",
-          "lastChecked": "2026-11-29",
+          "lastChecked": "2026-11-30",
           "timeoutMinutes": 120
         },
         {
@@ -211,7 +214,7 @@
           "schedule": "0 10 * * 1,4 Asia/Jakarta",
           "failureStreak": 0,
           "lastRun": "2026-11-26T03:00:09.714Z",
-          "lastChecked": "2026-11-29",
+          "lastChecked": "2026-11-30",
           "timeoutMinutes": 240
         },
         {
@@ -222,7 +225,7 @@
           "schedule": "once 2026-11-19T09:15:00Z",
           "failureStreak": 0,
           "lastRun": "2026-11-19T09:15:06.932Z",
-          "lastChecked": "2026-11-29"
+          "lastChecked": "2026-11-30"
         },
         {
           "id": "5630e281-0128-4d6c-aa2d-7f3c17265e69",
@@ -232,10 +235,21 @@
           "schedule": "once 2026-11-19T08:15:00Z",
           "failureStreak": 0,
           "lastRun": "2026-11-19T08:15:06.750Z",
-          "lastChecked": "2026-11-29"
+          "lastChecked": "2026-11-30"
+        },
+        {
+          "id": "e766f013-66d8-4afb-a26d-e7e3667152af",
+          "name": "Persiapan Growth Gratis Harian Kitab Surgawi",
+          "kind": "schedule",
+          "enabled": true,
+          "schedule": "0 18 * * * Asia/Jakarta",
+          "failureStreak": 0,
+          "lastRun": "2026-11-29T11:00:03.621Z",
+          "lastChecked": "2026-11-30",
+          "timeoutMinutes": 30
         }
       ],
-      "model_checked_at": "2026-11-29"
+      "model_checked_at": "2026-11-30"
     },
     {
       "name": "IslamicEdu Kids",
@@ -245,7 +259,7 @@
       "description": "Bot spesialis pembuatan konten edukasi Islam untuk anak usia dini (2-4 tahun): video, gambar, cerita, lagu.",
       "department": "General",
       "triggers": [],
-      "model_checked_at": "2026-11-29"
+      "model_checked_at": "2026-11-30"
     },
     {
       "name": "Kaggle-Qwen",
@@ -255,7 +269,7 @@
       "description": "Bot asisten ringan berbasis model Qwen dari Kaggle untuk inferensi cepat dan cost-efficient.",
       "department": "General",
       "triggers": [],
-      "model_checked_at": "2026-11-29"
+      "model_checked_at": "2026-11-30"
     },
     {
       "name": "Nova",
@@ -272,11 +286,11 @@
           "enabled": true,
           "schedule": "08:00 all weekdays (Asia/Shanghai)",
           "failureStreak": 0,
-          "lastRun": "2026-11-28T00:00:06.788Z",
-          "lastChecked": "2026-11-29"
+          "lastRun": "2026-11-29T00:00:01.423Z",
+          "lastChecked": "2026-11-30"
         }
       ],
-      "model_checked_at": "2026-11-29"
+      "model_checked_at": "2026-11-30"
     },
     {
       "name": "Superpowers Engineer",
@@ -286,7 +300,7 @@
       "description": "Spesialis metodologi engineering tim General (ekosistem zbmaus). Terapkan alur Superpowers pada tiap tugas coding: brainstorm dulu (pahami apa dan mengapa, lihat konteks yang ada, paparkan opsi, minta setuju), isolasi worktree, rencana tugas kecil 2-5 menit di docs/superpowers/plans/ dengan path file dan tes pasti, eksekusi satu tugas per thread coordinate_bots disertai review tiap tugas, TDD RED-GREEN-REFACTOR, dan verifikasi penuh sebelum klaim selesai.",
       "department": "General",
       "triggers": [],
-      "model_checked_at": "2026-11-29"
+      "model_checked_at": "2026-11-30"
     }
   ]
 }
