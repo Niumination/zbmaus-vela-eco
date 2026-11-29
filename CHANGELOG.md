@@ -1,3 +1,15 @@
+## 30 November 2026 — Sinkronisasi harian (v1.5.0 / v2.5.0)
+
+Inventarisasi live: 8 bot, 18 trigger (15 aktif, 3 nonaktif), 4 skill, 7 app terhubung, 14 catatan tim, 0 room, 6 repo zbmaus. Urutan kumpulkan → audit → tulis eco → backup secrets → verifikasi dijalankan.
+
+- ecosystem/routines/triggers.json v2.5.0: 18 routine; menambah e766f013 (Persiapan Growth Gratis Harian, cron 0 18 * * * Asia/Jakarta, enabled, timeout 30); stats 18/15/3; lastRun terakhir disegarkan dari data live.
+- ecosystem/bots.json v1.5.0: stats 18/15/3; model diverifikasi; active thread model ZB dicatat; trigger baru ditambahkan ke roster YouTubeGrowth.
+- Instruction baru: ecosystem/routines/instructions/e766f013-66d8.md dan .zbmaus/instructions/e766f013.md.
+- Addendum 29 Nov pada 6 instruction files (15714d6a, 3bdb8754, 61f30e61, e71db9c1, 35244f11, aa2deb00): koreksi jadwal cron, target 1 juta tayangan, Seri Tokoh Muslim 3x/minggu, 9 mikro-klip 1-3-9, dokumenter Kamis 10:00, PUBLISHED-MAP.json, QC gates.
+- ecosystem/mesin-produksi/CATATAN-MESIN-PRODUKSI.md: bagian 27-29 Nov (caption_hook_gate.py, _check_av_sync(), motionmaxxing ditolak, helper OAuth lokal).
+- ECOSYSTEM-STATUS.md, CATATAN-MESIN-PRODUKSI.md, mesin-produksi.md: angka dan tanggal disegarkan.
+- Backup privat: SYNC-2026-11-30.md, bots.json, routines/triggers-snapshot.json di zbmaus-vela-secrets.
+
 ## 29 November 2026 — Sinkronisasi harian & koreksi drift registry (v1.4.0 / v2.4.0)
 
 Inventarisasi live: 8 bot, 17 trigger (14 aktif, 3 nonaktif), 4 skill, 7 app aktif, 13 catatan tim, 0 room, 6 repo zbmaus. Urutan kumpulkan → audit → tulis eco → backup secrets → verifikasi dijalankan.
