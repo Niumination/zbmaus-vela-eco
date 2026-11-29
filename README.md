@@ -1,3 +1,5 @@
+> **Pembaruan 30 November 2026:** 8 bot, 18 routine (15 aktif / 3 nonaktif), 14 catatan tim, 4 skill, 7 app terhubung. Snapshot privat ada di zbmaus-vela-secrets.
+
 # zbmaus-vela-eco
 
 > **Repositori Sinkronisasi Ekosistem OpenMausBot (zbmaus)**  
@@ -12,7 +14,7 @@ Repositori ini menjembatani dan melengkapi dua repositori sebelumnya:
 2. **`zbmaus-vela-secrets`** (Privat): konfigurasi deployment, file env, kredensial, dan snapshot state tertentu.
 
 ### 🔍 Kesenjangan yang Diisi oleh `zbmaus-vela-eco`
-- **Team Memory**: 13 catatan memori bersama yang krusial bagi seluruh agen OMB.
+- **Team Memory**: 14 catatan memori bersama yang krusial bagi seluruh agen OMB.
 - **Roster & SOUL Bot Terkini**: data lengkap **8 bot** aktif, ID unik, alokasi model, deskripsi tupoksi, dan instruksi berdiri (SOUL).
 - **Routines & Triggers Aktif**: rutinitas otomatis (sinkronisasi harian, pemantauan interval, morning brief, produksi Kitab Surgawi, dll).
 - **Katalog Integrasi (Connected Apps)**: pemetaan aplikasi ekosistem (GitHub, Vercel, YouTube, Kaggle, BoldSign, dsb) tanpa token/kredensial.
@@ -41,7 +43,7 @@ zbmaus-vela-eco/
 │   │   ├── nova.md                     # Integrator tupoksi baru ekosistem
 │   │   └── superpowers-engineer.md     # Spesialis metodologi engineering (Superpowers)
 │   ├── memory/
-│   │   ├── team_memory.json            # 13 catatan memori bersama (data terstruktur)
+│   │   ├── team_memory.json            # 14 catatan memori bersama (data terstruktur)
 │   │   ├── team_memory.md              # Narasi dan konteks memori tim
 │   │   └── zb_memory.md                # Long-term memory & topic notes
 │   ├── routines/
