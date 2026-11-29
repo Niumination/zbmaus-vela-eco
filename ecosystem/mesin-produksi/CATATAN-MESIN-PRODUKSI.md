@@ -1,5 +1,5 @@
 # CATATAN-MESIN-PRODUKSI — Kitab Surgawi
-Update: 25 Nov 2026. Dibaca oleh routine produksi harian 09:00 WIB.
+Update: 30 Nov 2026 (sinkronisasi harian; seluruh riwayat dipertahankan). Dibaca oleh routine produksi harian 09:00 WIB.
 
 ## STATUS: mesin aktif = v3
 **Short harian wajib memakai** `produksi/engine-v3/`.
@@ -150,3 +150,36 @@ tertentu saja. Detail + tautan sumber: `produksi/engine-v3/PANDUAN-MESIN-V3.md`.
 - Cara pakai tidak berubah: `python3 produksi/engine-doc/clip_vertical_v1.py MANIFEST.json START END WORKDIR --scenes SCENEDIR --hook "..."`. Saat menulis naskah klip: 3 detik pertama narasi wajib menyebut tahun/abad ATAU tempat ATAU angka konkret — jangan hanya mengandalkan teks hook di gambar.
 - Aturan penjaga dipatuhi: `voice_backend="edge"`, tidak ada backend suara/noise/reverb berlapis/ducking agresif yang diaktifkan, tidak ada upload. Perbaikan kecil besok: gate ini juga dipakai saat menulis naskah Short harian (cek 3 detik pertama `subs.ass` v3) agar caption generik tidak lolos hanya karena judulnya kuat.
 - Evaluasi konten: subscriber 92→102 (+10/+10,9% per hari); Short FQ5res0u1Z8 888 views/6,5 jam (~137/jam); EP-004 0 views sementara 2 klipnya 108 & 65 views. Detail: `memory/kitab-surgawi-kualitas.md`.
+
+## 27 Nov 2026 ~01:00 WIB — P0 Monetisasi: baseline KPI + perubahan jadwal (laporan lengkap: LAPORAN-P0-MONETISASI-27NOV.md)
+- Kanal DIVERIFIKASI: 4 video teknologi (S1grgLepz9M, dbw5KVA75q8, o7sfWan7I8M, E94_M2quMpo) sudah unlisted via `yt-api.py videos part=snippet,status`; deskripsi/keywords/country `ID`/`defaultLanguage=id` terpasang. Monetisasi masih `false`, subscriber 103.
+- BASELINE KPI: 103 subscriber; 21.818 views Shorts 90 hari; long-form dakwah 0,73 jam dari 4 dokumenter (audit menyebut ±6 jam — dua angka dicatat terpisah); 22,67 jam video teknologi unlisted TIDAK dihitung; AVD 39 dtk (audit); CTR & RPM tidak tersedia (scope Analytics absen).
+- ROUTINE: 1/6 berhasil diubah — `61f30e61` (Senin 07:00 WIB) kini RISET SAJA, dokumenter 1x/minggu Kamis 8-12 mnt. Lima lainnya (`35244f11`, `6a5fd5fa`, `aa2deb00`, `5af330ca`, `15714d6a`) DITOLAK oleh bug harness `operation.expectedUpdatedAt Invalid input: expected int, received number` untuk update/pause/delete. Instruksi baru sudah disusun dan tercantum di laporan. Routine cadangan dokumenter `e71db9c1` (cron `0 10 * * 4`, first run 3 Des) dibuat lalu DIPASKAN agar tidak dobel dengan routine lama.
+- Jika bug diperbaiki: terapkan kelima instruksi baru, nonaktifkan/hapus `5af330ca`, lalu resume `e71db9c1` — urutan ini wajib agar tidak ada dua dokumenter Kamis 3 Des.
+- Rencana dokumenter EP-005 3 Des: `produksi/2026-12-03-ep005-ibnu-khaldun/RENCANA-EP005.md` (judul + 5-beat + thumbnail + 2 sumber).
+- dua video hilang 1CViKuszdmQ & OwdRX7rdRqo = "Deleted video" di playlist uploads (16 & 19 Nov), bukan akibat aksi hari ini. Strike/hak cipta tidak bisa dickk lewat API (403 MISSING_SCOPE).
+- Banner: file ada; `channels.update` dengan `bannerExternalUrl` HTTP 200 tetapi `brandingSettings.image` tetap null → PEMASANGAN TIDAK TERVERIFIKASI. Insiden: payload parsial sempat mereset metadata kanal ke default `en`; langsung dipulihkan dengan payload lengkap dan diverifikasi (`defaultLanguage=id`, `country=ID`, description/keywords utuh).
+- Tidak ada push GitHub.
+
+## 27 Nov 2026 — adopsi motionmaxxing (Apache-2.0) sebagai hook tipografi kinetik, bukan pengganti renderer v3
+- Terpasang: `skills/motionmaxxing/` (copy dari github.com/Tejashmakwana/motionmaxxing @8c8ec0f, LICENSE Apache-2.0 + NOTICE). Patch tercatat: `scripts/_cdp.mjs` baris 99 ditambah `--no-sandbox` — tanpa itu Chromium di host ini gagal `Chrome exited early`; salinan terpasang memuat patch, upstream tidak. Tidak ada ElevenLabs/Codex image gen → tidak ada voice/music/gambar yang dibuat skill; audio uji memakai narasi Short sendiri.
+- Naskah: hook 6 detik 1080x1920 dari `produksi/2026-11-26-doa-masuk-rumah/` (caption cue 1 + segmen `05_doa`.) Harakat ditambankan pada konsonan yang sama, tanpa klaim dalin baru; latar `04-menara.jpg` dari pustakaa 12 foto kanal. `voice_backend` tetap `edge`; renderer/QC gate v3 tidak disentuh.
+- Hasil terukur: `GATE G5: PASS` (15/15), `Motion.selfTest` ok 24 sampel / 40 elemen / **0 mismatch**, dua render final md5 identik `8939f9c9ea5c867c370a5ee33a710594`, G0/G2/G3 PASS (6,00 dtk; final shot 20%; end hold 0,13 dtk). `draft.mp4.events.json` berisi 28 event (cut 2,40 & 4,80 dtk).
+- A/B jujur: `out/v3-hook.mp4` (6 dtk, audio sama, still 5,43 dtk, 0 cut) vs `out/motionmaxxing-1.mp4` (6 dtk, audio sama, 2 cut, tak ada still ≥0,6 dtk). **Dipilih B**, A hanya kontrol, tidak diadopsi. Keduanya TIDAK di-upload; tidak ada `upload.log`, tidak ada push.
+- Catatan jujur: mean luma motion 0,5/255 masih di bawah band manusia (4,4-9,8), 0/2 cut jatuh pada onset audio, stretch statis terpanjang 1,37 dtk di beat Arab — bukan FAIL gate tapi bahan perbaikan berikutnya.
+- Riset ZONOS3-Mini / Piper DITUNDA: disk bebas 7,2 GB < syarat 10 GB; tidak ada model/backend baru. YuE2-3B, MAI Image 2.7, Magic Hour tidak diadopsi (lisensi/watermark).
+- Detail + 16 catatan frame + provenance: `produksi/2026-11-27-motionmaxxing-hook/NOTE.md`.
+
+## Evaluasi 28 Nov 15:45 WIB (penjaga kualitas) — gate caption 3 detik untuk Short v3 DITERAPKAN
+- Modul baru `produksi/engine-v3/caption_hook_gate.py`, dipanggil otomatis oleh `_check_caption_hook()` dari `run_qc()` di `qc_gate.py`. Backup: `qc_gate.py.bak-20261128`. Tidak mengubah renderer, TTS, audio, warna, atau efek.
+- Aturan: 3 detik pertama caption ASS (dialogue layer != 0; badge layer 0 diabaikan) wajib memuat minimal satu sinyal konkret — angka, penanda dalil (`HR.`/`Q.S.`/nama kitab), tahun/abad, tempat, atau ukuran. Caption generik ⇒ QC FAIL, upload dibatalkan. Ini menutut utang 26–27 Nov: gate yang sama baru ada di `engine-doc/clip_vertical_v1.py`, bukan di Short harian.
+- Bukti sebelum/sesudah (`produksi/2026-11-28-eval-caption-hook/`): gate lama + caption generik → PASS 0 temuan; gate baru + caption generik sama → FAIL 1 temuan; gate baru + caption asli → PASS, sinyal `angka` + `dalil`. Metrik identik: 51,5 dtk, LUFS −16,02, TP −1,39, coverage 0,976, dHash min 15/64, CTA hold 8,53 dtk. Regresi caption 26 & 27 Nov PASS; `py_compile` OK, selftest 6 backend PASS.
+- Gate aktif di jalur produksi karena `render_short_v3.py:454` mengirim `subs` ke `run_qc()`. Saat menulis naskah besok: 3 detik pertama wajib memuat angka atau dalil di layar, bukan hanya di judul/deskripsi.
+- Aturan penjaga tetap: `voice_backend="edge"`, backend suara lain DITAHAN, motionmaxxing DILARANG di produksi (27 Nov), tanpa noise/reverb berlapis/ducking agresif. Tidak ada upload dari penjaga; Short TGrBMRuhHhw tetap QC PASS + `upload.log` EXIT 0.
+- Catatan data: AVD tidak tersedia (YouTube Analytics API 403/API disabled). Batas atas jam tayang dokumenter 0,51 jam (22–28 Nov) vs 0,44 jam (15–21 Nov) — 1 vs 2 rilis, bukan bukti retensi. Detail: `memory/kitab-surgawi-kualitas.md`.
+
+## Evaluasi 29 Nov 15:45 WIB (penjaga kualitas) — gate sinkron A/V DITERAPKAN
+- `produksi/engine-v3/qc_gate.py` kini memanggil `_check_av_sync()` dari `run_qc()` (backup `qc_gate.py.bak-20261129 ). Aturan: audio tidak boleh berakhir >0,6 dtk setelah video (`av_delta_s` ditulis ke `checks`). Menangkap cacat yang lolos QC lama: render 29 Nov pertama video 56,43 dtk vs audio 58,20 dtk (CTA frame beku 1,77 dtk) tetap PASS sebelum gate ini.
+- Perbaikan produksi 09:00 yang dibuktikan penjaga: `render_short_v3.py` menambah `XFADE*(n_scenes-1)` ke bounds adegan terakhir (backup `.bak-20261129`) → video 58,43 dtk vs audio 58,20 dtk, QC PASS 0 temuan, metrik identik (LUFS −16,05; TP −1,47; coverage 97,8%; CTA 8,83 dtk; dHash min 23/64).
+- Uji kontrol: `2026-11-29-doa-tidur-3-kalimat/qc-av-test/bad_av.mp4` → gate lama PASS, gate baru FAIL 1 temuan (delta 1,77 dtk); `final.mp4` asli → gate baru PASS 0 temuan, `video_stream_s=58,43`, audio_stream_s=58,2`, `av_delta_s=-0,23`. `py_compile` OK, selftest 6 backend PASS.
+- Regresi jujur: Short lama (mis. 28 Now) akan FaIL gate baru (delta 1,73 dtk) — cacat historis sudah tayang, tidak di-upload ulang; gate hanya melindungi render baru. Aturan penjaga tidak berubahe: `voice_backend="edge"`, backend suara lain/motionmaxxing/efek dilarang di produksi. Detail: `memory/kitab-surgawi-kualitas.md`.
