@@ -1,6 +1,8 @@
+> Pembaruan 30 Nov 2026: 8 bot, 18 routine (15 aktif / 3 nonaktif), 14 catatan tim, 4 skill, 7 app, 0 room, 6 repo zbmaus. Detail di ECOSYSTEM-STATUS.md akar repo.
+
 # ZB-Vela — Status Ekosistem
 
-> Tanggal: **26 November 2026** (pembaruan: superpowers plugin terpasang, strata session down, backup masih failed) • VPS: VM-11-184-ubuntu (Tailscale: zb-vela, 100.77.18.39)
+> Tanggal: **30 November 2026** (pembaruan: superpowers plugin terpasang, strata session down, backup masih failed) • VPS: VM-11-184-ubuntu (Tailscale: zb-vela, 100.77.18.39)
 > Semua status diverifikasi langsung via systemctl / curl / journalctl / DB pada tanggal di atas.
 > Dokumen ini menggantikan versi 19 November 2026. Riwayat keputusan lama tetap dipertahankan di seksi 8b–8e.
 
