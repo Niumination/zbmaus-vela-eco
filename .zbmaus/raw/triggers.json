@@ -1,11 +1,12 @@
 {
   "_meta": {
     "schema": "zbmaus.trigger-registry",
-    "version": "2.5.0",
-    "generated": "2026-11-29T00:00:00+07:00",
+    "version": "2.6.0",
+    "generated": "2026-11-30T00:00:00+07:00",
     "generated_by": "Sinkronisasi & Backup Harian Ekosistem zbmaus",
     "description": "Snapshot 17 trigger live (list_triggers per bot). ID adalah UUID penuh dari data live.",
-    "notes": "Snapshot 17 trigger live (list_triggers per bot), diverifikasi 29 Nov. Hanya metadata dan instruksi. Tanpa token, password, cookie, private key, atau env sensitif."
+    "notes": "Snapshot 17 trigger live (list_triggers per bot), diverifikasi 29 Nov. Hanya metadata dan instruksi. Tanpa token, password, cookie, private key, atau env sensitif.",
+    "last_sync": "Sinkronisasi 2026-11-30; rincian lengkap di ecosystem/bots.json dan ecosystem/routines/triggers.json"
   },
   "stats": {
     "total": 17,
