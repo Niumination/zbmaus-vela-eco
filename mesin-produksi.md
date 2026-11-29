@@ -1,6 +1,6 @@
 # Mesin Produksi — Kitab Surgawi
 
-> Ringkasan operasional. Detail: `CATATAN-MESIN-PRODUKSI.md`. Diperbarui 29 November 2026.
+> Ringkasan operasional. Detail: `CATATAN-MESIN-PRODUKSI.md`. Diperbarui 30 November 2026.
 
 | Item | Nilai |
 |------|-------|
@@ -15,3 +15,5 @@
 
 Alur: riset (Senin) -> produksi (Kamis) -> QC -> uji A/B bila perlu -> distribusi.
 Kredensial hanya di `zbmaus-vela-secrets`, tidak di repo publik ini.
+
+- Baru 30 Nov: e766f013 Persiapan Growth Gratis Harian (18:00 WIB) — materi GRATIS, tanpa iklan, tanpa persetujuan. Total 18 routine (15 aktif, 3 nonaktif).
