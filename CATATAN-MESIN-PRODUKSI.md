@@ -1,6 +1,6 @@
 # CATATAN-MESIN-PRODUKSI
 
-> Diperbarui 29 November 2026 berdasarkan data trigger live. Versi sebelumnya keliru menamai `b2e9a760` dan `e71db9c1`.
+> Diperbarui 30 November 2026 berdasarkan data trigger live. Versi sebelumnya keliru menamai `b2e9a760` dan `e71db9c1`.
 
 ## Fakta trigger (data live)
 
@@ -28,3 +28,8 @@
 
 - [x] 17 trigger diverifikasi terhadap data live.
 - [x] Tidak ada kredensial dalam dokumen ini.
+
+## Pembaruan 30 Nov 2026
+- Routine baru: e766f013 Persiapan Growth Gratis Harian Kitab Surgawi, cron 0 18 * * * Asia/Jakarta, enabled, timeout 30 menit; instruksi lengkap ada di ecosystem/routines/instructions/e766f013-66d8.md.
+- Jadwal dikoreksi: 15714d6a = 0 12,21 * * * Asia/Jakarta; 3bdb8754 = 0 10,20 * * * Asia/Jakarta; e71db9c1 = 0 10 * * 4 Asia/Jakarta; 61f30e61 = 0 7 * * 1 Asia/Jakarta (semuanya cron, bukan interval).
+- Mesin produksi lengkap (27-29 Nov: gate caption_hook_gate.py dan _check_av_sync): ecosystem/mesin-produksi/CATATAN-MESIN-PRODUKSI.md.
