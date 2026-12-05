@@ -1,5 +1,5 @@
 # Ekosistem zbmaus — Status Saat Ini
-> Generated 5 Desember 2026. Sumber kebenaran: data live tool agents. Repo ini artefak turunan.
+> Generated 6 Desember 2026. Sumber kebenaran: data live tool agents. Repo ini artefak turunan.
 
 | Item | Jumlah | Keterangan |
 |------|--------|------------|
@@ -11,7 +11,8 @@
 | Catatan tim | 14 | accepted |
 | Repo zbmaus | 6 | eco, secrets, vela, asn-admin, zbmaus-humanoid, zbmaus-kitab-surgawi |
 
-## Koreksi 5 Des
-- ecosystem/routines/triggers.json v2.6.0: 20 trigger (sebelumnya 18). Routine baru 50bbd507 (Sebaran Mikro EP-005, 13:00 WIB) dan 43f926b2 (ZB limit_reset mitigasi) ditambahkan; lastRun/failureStreak diperbarui ke live.
-- ecosystem/bots.json v1.6.0: stats 20/17/3, model diverifikasi ulang; aktif thread model ZB = gemini-3.8-flash (Antigravity).
-- Perhatian: sinkronisasi 4 Des gagal ke-4x (rate limit/404 model gratis) — routine e4394ce5. Banyak rutinitas Kitab Surgawi gagal karena tidak ada akses VM di turn tersebut.
+## Koreksi 6 Des
+- ecosystem/routines/triggers.json v2.7.0: 20 trigger. Perbaikan bot assignment: 50bbd507 → YouTubeGrowth Kitab Surgawi (sebelumnya None), 43f926b2 → ZB (sebelumnya None). failureStreak diperbarui ke live 5 Des. e4394ce5 sinkronisasi failureStreak 4 (rate limit/404 free model); banyak rutinitas Kitab Surgawi gagal karena tidak ada VM (aa2deb00, b2e9a760, 15714d6a, 3bdb8754, e766f013, 4fbc7fa4, 6a5fd5fa, 35244f11, 50bbd507). e71db9c1 sukses: EP-005 Ibnu Khaldun tayang 3 Des. Nova Morning Brief c80996f3 sukses 5 Des.
+- ecosystem/bots.json v1.7.0: stats 20/17/3; model diverifikasi ulang; aktif thread model ZB = gemini-3.8-flash (Antigravity); trigger bot assignments corrected.
+- Perhatian: sinkronisasi 5 Des gagal ke-5x (rate limit/404 model gratis) — routine e4394ce5. Banyak rutinitas Kitab Surgawi gagal karena tidak ada akses VM di turn tersebut.
+- YouTubeGrowth: 4 rutinitas harian gagal karena tidak ada akses VM (butuh curl, python3, sudo -n /opt/yt-oauth/). Token YouTube Composio revoked (403), operasi via helper OAuth lokal.
