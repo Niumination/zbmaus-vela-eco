@@ -1,18 +1,102 @@
-# Ekosistem zbmaus — Status Saat Ini
-> Generated 6 Desember 2026. Sumber kebenaran: data live tool agents. Repo ini artefak turunan.
+# ECOSYSTEM STATUS — zbmaus
 
-| Item | Jumlah | Keterangan |
-|------|--------|------------|
-| Bot | 8 | Semua aktif, department General |
-| Routine/trigger | 20 | 17 enabled, 3 disabled |
-| Skill | 4 | omb-bot-creation, omb-ecosystem-sync, omb-routine-scheduling, superpowers-workflow |
-| App terhubung | 7 | GitHub, YouTube, Facebook, Instagram, Vercel, Kaggle, Boldsign |
-| Room | 0 | Belum ada |
-| Catatan tim | 14 | accepted |
-| Repo zbmaus | 6 | eco, secrets, vela, asn-admin, zbmaus-humanoid, zbmaus-kitab-surgawi |
+**Last Updated:** 2026-12-06T07:35:00Z (Backup otomatis)
 
-## Koreksi 6 Des
-- ecosystem/routines/triggers.json v2.7.0: 20 trigger. Perbaikan bot assignment: 50bbd507 → YouTubeGrowth Kitab Surgawi (sebelumnya None), 43f926b2 → ZB (sebelumnya None). failureStreak diperbarui ke live 5 Des. e4394ce5 sinkronisasi failureStreak 4 (rate limit/404 free model); banyak rutinitas Kitab Surgawi gagal karena tidak ada VM (aa2deb00, b2e9a760, 15714d6a, 3bdb8754, e766f013, 4fbc7fa4, 6a5fd5fa, 35244f11, 50bbd507). e71db9c1 sukses: EP-005 Ibnu Khaldun tayang 3 Des. Nova Morning Brief c80996f3 sukses 5 Des.
-- ecosystem/bots.json v1.7.0: stats 20/17/3; model diverifikasi ulang; aktif thread model ZB = gemini-3.8-flash (Antigravity); trigger bot assignments corrected.
-- Perhatian: sinkronisasi 5 Des gagal ke-5x (rate limit/404 model gratis) — routine e4394ce5. Banyak rutinitas Kitab Surgawi gagal karena tidak ada akses VM di turn tersebut.
-- YouTubeGrowth: 4 rutinitas harian gagal karena tidak ada akses VM (butuh curl, python3, sudo -n /opt/yt-oauth/). Token YouTube Composio revoked (403), operasi via helper OAuth lokal.
+---
+
+## 🤖 Bot Status (8 Total)
+
+| Bot | ID | Department | Model | Status | Access |
+|-----|----|------------|-------|--------|--------|
+| ZB | e0505090-b6ea-4ed4-8cab-2f1b22fe8fd7 | General | gemini-3.8-flash (Antigravity) | ✅ Active | Chief |
+| Superpowers Engineer | 134f49fb-c860-41e9-a45e-13b00c8dac67 | General | agnes/agnes-2.5-flash | ✅ Active | Full |
+| AsnAdmin | 3f3b907a-297d-4cea-92d2-92c276157470 | General | agnes/agnes-2.5-flash | ✅ Active | Full |
+| ZbmausHumanoid-Vercel | c3ec552d-e63d-45cd-ba95-ce0f6e95d3f9 | General | agnes/agnes-2.5-flash | ✅ Active | Full |
+| YouTubeGrowth Kitab Surgawi | 3bbb857a-0cdc-4849-898b-a135cf3bf78c | General | agnes/agnes-2.5-flash | ✅ Active | Full |
+| IslamicEdu Kids | c927d946-7a7e-4a77-b0b5-e4e9b6942fb7 | General | agnes/agnes-2.5-flash | ✅ Active | Full |
+| Kaggle-Qwen | 0f9c19ec-26e5-4e36-91dd-3d4870bfcfff | General | agnes/agnes-2.5-flash | ✅ Active | Full |
+| Nova | 8217c1f3-e5da-4872-b68f-7dc645123226 | General | agnes/agnes-2.5-flash | ✅ Active | Full |
+
+---
+
+## ⚙️ Triggers / Routines (13 Total)
+
+| Bot | Active | Paused | Total | Notes |
+|-----|--------|--------|-------|-------|
+| ZB | 4 | 0 | 4 | Daily sync (23:00 WIB), GitHub check (09:00 WIB), Limit mitigasi, Eye on day (15m) |
+| ZbmausHumanoid-Vercel | 1 | 0 | 1 | Webhook live site chat (11+ failures) |
+| YouTubeGrowth Kitab Surgawi | 5 | 1 | 6 | Micro clips, Growth gratis, Cleanup, Dokumenter (Kamis), Quality guard |
+| Nova | 1 | 0 | 1 | Morning Brief (daily 08:00 WIB) |
+| AsnAdmin | 0 | 0 | 0 | — |
+| IslamicEdu Kids | 0 | 0 | 0 | — |
+| Kaggle-Qwen | 0 | 0 | 0 | — |
+| **Total** | **11** | **1** | **13** | |
+
+---
+
+## 🧠 Team Memory (10 Notes)
+
+- Monetisasi Facebook Kitab Surgawi (29 Nov 2026)
+- Adopsi Superpowers (26 Nov 2026)
+- Repo zbmaus-kitab-surgawi (21 Nov 2026)
+- Standardisasi Model AI (15 Nov 2026)
+- Prinsip Isolasi Ekosistem (15 Nov 2026)
+- Struktur Repo Ekosistem (15 Nov 2026)
+- Arah Produksi Kitab Surgawi (15 Nov 2026)
+- Jadwal Rilis Dokumenter (15 Nov 2026)
+- Facebook Page Kitab Surgawi (13 Nov 2026)
+- Kitab Surgawi Channel Mix (10 Nov 2026)
+
+---
+
+## 🛠️ Skills (3)
+
+1. **omb-ecosystem-sync** — Sinkronisasi & backup harian ekosistem
+2. **omb-routine-scheduling** — Manajemen jadwal rutinitas semua bot
+3. **superpowers-workflow** — Metodologi engineering Superpowers
+
+---
+
+## 🔗 Connected Apps (9)
+
+GitHub, YouTube, Facebook, Instagram, Gmail, Calendar, Slack, Notion, Composio, Kaggle
+
+---
+
+## 📦 Repos Ekosistem
+
+| Repo | Visibility | Role |
+|------|------------|------|
+| zbmaus-vela | Public | Blueprint infrastruktur VPS |
+| zbmaus-vela-secrets | Private | Backup kredensial & env VPS |
+| zbmaus-vela-eco | Public | Snapshot arsitektur, bot, memory, routine |
+| asn-admin | Private | Mesin administrasi ASN |
+| zbmaus-humanoid | Private | Antarmuka web humanoid (Vite+React+TS) |
+| zbmaus-kitab-surgawi | Private | Engine produksi Kitab Surgawi |
+
+---
+
+## ⚠️ Known Issues
+
+1. **ZbmausHumanoid-Vercel webhook** — 11+ consecutive failures (DuckDB ops not supported, needs Local VM)
+2. **YouTubeGrowth triggers** — 5 triggers failing (no VM/computer attached for file operations)
+3. **Nova Morning Brief** — 1 failure (rate limit)
+4. **ZB Daily Sync** — 6 failure streak (coordination timeouts)
+5. **Model quota** — agnes/agnes-2.5-flash free tier limits hit repeatedly
+
+---
+
+## 📅 Next Scheduled Runs
+
+- **03:00 WIB** — Bersih-bersih Storage Produksi (YouTubeGrowth)
+- **08:00 WIB** — Morning Brief zbmaus (Nova)
+- **09:00 WIB** — Cek perubahan GitHub harian (ZB)
+- **10:00 WIB (Kamis)** — Produksi Dokumenter Islami (YouTubeGrowth)
+- **13:00 WIB** — Sebaran Mikro EP-005 (YouTubeGrowth)
+- **15:30 WIB** — Penjaga Kualitas Kitab Surgawi (YouTubeGrowth)
+- **18:00 WIB** — Persiapan Growth Gratis (YouTubeGrowth)
+- **23:00 WIB** — Sinkronisasi & Backup Harian Ekosistem zbmaus (ZB)
+
+---
+
+*Generated by ZB (Chief of Staff) via omb-ecosystem-sync skill*

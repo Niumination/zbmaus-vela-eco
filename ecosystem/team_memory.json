@@ -1,0 +1,87 @@
+{
+  "timestamp": "2026-12-06T07:35:00Z",
+  "version": "1.0.0",
+  "notes": [
+    {
+      "kind": "decision",
+      "name": "Monetisasi Facebook Kitab Surgawi aktif (29 Nov 2026)",
+      "detail": "User mengaktifkan tantangan monetisasi Facebook untuk Page Kitab Surgawi (ID 1467846356417352) pada 29 Nov 2026. Baseline terukur via Graph API: 24 follower (stagnan 3 hari), 6.947 tayangan media & 2.339 video view ≥3 dtk dalam 16 hari, engagement 144. Post terbaik: seri Tokoh Muslim Al-Khawarizmi 677 views (3,5x rata-rata 194). Rencana: CTA follow FB di komentar pertama, 3x/minggu konten Tokoh Muslim, 1 konten ≥3 menit/minggu, plus afiliasi/produk digital karena ambang iklan Meta jauh. Target angka tantangan masih perlu dikonfirmasi user.",
+      "aliases": ["tantangan monetisasi fb", "fb monetization challenge", "monetisasi facebook kitab surgawi"],
+      "key": "monetisasi-fb-kitabsurgawi",
+      "date": "2026-11-29"
+    },
+    {
+      "kind": "decision",
+      "name": "Adopsi Metodologi Superpowers di Ekosistem zbmaus",
+      "detail": "26 Nov 2026: metodologi obra/superpowers v7.0.2 (MIT, https://github.com/obra/superpowers) diadopsi resmi sebagai skill bersama bernama superpowers-workflow dan bot spesialis 'Superpowers Engineer' (id 134f49fb-c860-41e9-a45e-13b00c8dac67) di tim General. Alur wajib: brainstorm -> worktree -> rencana 2-5 menit dengan tes pasti -> TDD RED-GREEN-REFACTOR -> subagent review per tugas -> verifikasi sebelum klaim selesai. Bot berjalan di agnes/agnes-2.5-flash. Sumber eksternal tidak dicampur ke repo zbmaus; hanya metodologinya yang diadopsi.",
+      "aliases": ["superpowers", "superpowers-workflow", "alur engineering superpowers", "TDD tim zbmaus"],
+      "key": "superpowers-adoption",
+      "date": "2026-11-25"
+    },
+    {
+      "kind": "place",
+      "name": "zbmaus-kitab-surgawi",
+      "detail": "Repo privat khusus bot YouTubeGrowth Kitab Surgawi (@kitabsurgawi-1357), dibuat 21 Nov 2026. Berisi engine produksi v3, QC gate, backend suara, panduan, log kualitas, riset voice, salinan SOUL.md. Workspace lokal tetap sumber runtime. Sejak 21 Nov 2026 terdaftar resmi di zbmaus-vela-eco: ecosystem/repos/zbmaus-kitab-surgawi.md, README.md (Repo Proyek Spesifik), dan ecosystem/bots.json field repository. Tanpa kredensial/video.",
+      "aliases": ["repo kitab surgawi", "zbmaus kitab surgawi", "mesin produksi kitab surgawi"],
+      "key": "zbmaus-kitab-surgawi",
+      "date": "2026-11-21"
+    },
+    {
+      "kind": "decision",
+      "name": "Standardisasi Model AI Tim General",
+      "detail": "Standardisasi model AI tim General: Seluruh bot spesialis (YouTubeGrowth, AsnAdmin, Nova, ZbmausHumanoid-Vercel, IslamicEdu Kids) telah dialihkan ke model andal agnes/agnes-2.5-flash pada openaiCompat untuk mencegah kendala masa uji coba habis (beam free 404) dan limit kuota gratis OpenCode. ZB tetap menggunakan gemini-3.8-flash pada Antigravity.",
+      "aliases": ["standar model bot omb", "model fallback tim general"],
+      "key": "model-standardization-general",
+      "date": "2026-11-15"
+    },
+    {
+      "kind": "decision",
+      "name": "Prinsip Isolasi Ekosistem zbmaus",
+      "detail": "Prinsip Ketat Isolasi Ekosistem: Seluruh bot di tim zbmaus dilarang keras ikut campur, memodifikasi, mengelola, atau mencampuradukkan repositori dan proyek dari ekosistem lain (termasuk ekosistem LightVela, mirai, hermes, dsb). Operasi dan dokumentasi zbmaus dibatasi strictly hanya pada repo dan aset resmi zbmaus: zbmaus-vela, zbmaus-vela-secrets, zbmaus-vela-eco, asn-admin, dan zbmaus-humanoid.",
+      "aliases": ["isolasi ekosistem zbmaus", "larangan sentuh repo luar"],
+      "key": "isolasi-ekosistem-zbmaus",
+      "date": "2026-11-15"
+    },
+    {
+      "kind": "place",
+      "name": "Struktur Repositori Ekosistem zbmaus",
+      "detail": "Batas & Pemetaan Repositori Ekosistem zbmaus: (1) zbmaus-vela (publik): blueprint infrastruktur VPS zbmaus. (2) zbmaus-vela-secrets (privat): backup kredensial & env VPS zbmaus. (3) zbmaus-vela-eco (publik): snapshot arsitektur, bot, memory, dan routine ekosistem OMB tanpa rahasia. (4) Proyek spesifik zbmaus: asn-admin (administrasi dinas) dan zbmaus-humanoid (antarmuka web humanoid terhubung OMB). REPO DI LUAR ZBMAUS: Niu-Humanoid, mira-humanoid, apex-humanoid-rebuild, lightvela, ecosystem-config, dan mirai adalah milik ekosistem LightVela, BUKAN bagian ekosistem zbmaus.",
+      "aliases": ["pemetaan repo ekosistem omb", "peran repo zbmaus", "batas ekosistem zbmaus"],
+      "key": "struktur-repo-ekosistem-zbmaus",
+      "date": "2026-11-15"
+    },
+    {
+      "kind": "decision",
+      "name": "Arah Produksi Konten & Mesin Kitab Surgawi",
+      "detail": "Kebijakan baru produksi Kitab Surgawi: (1) Setiap Senin pukul 07:00 WIB disusun jadwal lengkap, riset topik/dalil, dan kurasi aset untuk seminggu penuh. (2) Konten harian Reels/Shorts diperkaya variasi visualnya (motion graphic, 3D/layered parallax, tipografi kinetik) agar tidak monoton. (3) Dokumenter bergaya Netflix diperkaya aset visualnya. (4) Peningkatan tools dan mesin produksi disatukan jadwalnya dengan evaluasi harian setiap pukul 15:30 WIB.",
+      "aliases": ["arah produksi kitab surgawi", "variasi visual reels", "upgrade mesin produksi kitab surgawi"],
+      "key": "arah-produksi-kitab-surgawi",
+      "date": "2026-11-15"
+    },
+    {
+      "kind": "decision",
+      "name": "Jadwal Rilis Dokumenter Kitab Surgawi",
+      "detail": "Jadwal rilis konten seri Dokumenter Islami di channel YouTube Kitab Surgawi diubah dari mingguan menjadi 2 kali seminggu (setiap 3 atau 4 hari, yaitu Senin dan Kamis pukul 10:00 WIB), lengkap dengan klip potongan Shorts untuk mendongkrak distribusi penonton.",
+      "aliases": ["jadwal dokumenter islami", "rilis dokumenter kitab surgawi"],
+      "key": "jadwal-rilis-dokumenter-kitab-surgawi",
+      "date": "2026-11-15"
+    },
+    {
+      "kind": "place",
+      "name": "Facebook Page Kitab Surgawi",
+      "detail": "Halaman Facebook resmi channel YouTube Kitab Surgawi (@kitabsurgawi-1357): Page ID 1467846356417352, kategori Komunitas, dibuat 13 Nov 2026, terhubung ke Composio akun \"AM\" (Afrizal Munthe). Bot YouTubeGrowth Kitab Surgawi cross-post video native vertikal ke sana otomatis tiap 3 jam (jam 08:00-23:00 waktu China); caption tanpa link keluar, link YouTube selalu di komentar pertama.",
+      "aliases": ["FB Kitab Surgawi", "page kitab surgawi", "facebook kitab surgawi", "1467846356417352"],
+      "key": "fb-kitab-surgawi",
+      "date": "2026-11-13"
+    },
+    {
+      "kind": "place",
+      "name": "Kitab Surgawi channel mix",
+      "detail": "Sumber: YOUTUBE_QUERY_ANALYTICS channel==MINE + judul video via oEmbed pada rutinitas harian 10 November 2026.",
+      "aliases": ["kitab surgawi channel", "kitabsurgawi-1357", "mixed niche", "channel dakwah"],
+      "key": "kitab-surgawi-channel",
+      "date": "2026-11-10"
+    }
+  ],
+  "totalNotes": 10
+}

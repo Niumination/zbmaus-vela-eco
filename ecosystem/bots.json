@@ -1,335 +1,124 @@
 {
-  "version": "1.7.0",
-  "updated_at": "2026-12-06T00:00:00+07:00",
-  "source": "Rutinitas Sinkronisasi & Backup Harian Ekosistem zbmaus (ZB) — 2026-12-06 (inventarisasi live via daftar bot & trigger per bot)",
-  "department": "General",
-  "chief_bot": {
-    "name": "ZB",
-    "alias": "MausBot",
-    "role": "Chief of Staff & Personal Assistant",
-    "id": "e0505090-b6ea-4ed4-8cab-2f1b22fe8fd7",
-    "description": "Personal bot in OpenMausBot and helper for everything in OMB. Coordinates specialists, triggers routines, manages team setup, memory, and Data tools.",
-    "model": "opencode/longcat-2.5-free",
-    "active_thread_model": "gemini-3.8-flash (Antigravity, effort high)",
-    "note": "Default sesuai setiap aktip = opencode/longcat-2.5-free; thread berlanjut utama tetap gemini-3.8-flash/Antigravity.",
-    "triggers": [
-      {
-        "id": "43f926b2-0ccb-426a-aabe-bf6689fa1454",
-        "name": "Mitigasi limit model zbmaus — peringatan & cek ulang",
-        "kind": "limit_reset",
-        "enabled": true,
-        "schedule": "limit_reset opencodeGo (once)",
-        "failureStreak": 0,
-        "lastRun": null,
-        "lastChecked": "2026-12-06",
-        "timeoutMinutes": 30
-      }
-    ]
-  },
-  "stats": {
-    "bots": 8,
-    "triggers": 20,
-    "enabled": 17,
-    "paused": 3
-  },
-  "teammates": [
+  "timestamp": "2026-12-06T07:35:00Z",
+  "version": "1.8.0",
+  "bots": [
     {
-      "name": "ZB",
       "id": "e0505090-b6ea-4ed4-8cab-2f1b22fe8fd7",
-      "model": "opencode/longcat-2.5-free",
-      "role": "Chief of Staff & Personal Assistant",
+      "name": "ZB",
+      "title": "Chief of Staff, General Department",
+      "description": "Personal bot in OpenMausBot. Chief of Staff for the General department: one point of contact. Manages team, routines, triggers, memory, and coordinates specialists.",
       "department": "General",
-      "triggers": [
-        {
-          "id": "e4394ce5-cdc6-46ea-8e28-90c33ea70355",
-          "name": "Sinkronisasi & Backup Harian Ekosistem zbmaus",
-          "kind": "schedule",
-          "enabled": true,
-          "schedule": "0 23 * * * Asia/Jakarta",
-          "failureStreak": 4,
-          "lastRun": "2026-12-04T16:00:05.356Z (running)",
-          "lastChecked": "2026-12-06",
-          "timeoutMinutes": 60
-        },
-        {
-          "id": "a008e49f-c23a-405a-8fa6-29b9818b0774",
-          "name": "Cek perubahan GitHub harian",
-          "kind": "schedule",
-          "enabled": true,
-          "schedule": "0 9 * * * Asia/Jakarta",
-          "failureStreak": 0,
-          "lastRun": "2026-12-04T02:00:02.713Z (completed)",
-          "lastChecked": "2026-12-06"
-        },
-        {
-          "id": "e0c1a6d9-72a7-4705-a30d-31a2947df0fd",
-          "name": "Keep an eye on my day",
-          "kind": "interval",
-          "enabled": true,
-          "schedule": "every 15 minutes",
-          "failureStreak": 0,
-          "lastRun": null,
-          "lastChecked": "2026-12-06",
-          "timeoutMinutes": 15
-        },
-        {
-          "id": "43f926b2-0ccb-426a-aabe-bf6689fa1454",
-          "name": "Mitigasi limit model zbmaus — peringatan & cek ulang",
-          "kind": "limit_reset",
-          "enabled": true,
-          "schedule": "limit_reset opencodeGo (once)",
-          "failureStreak": 0,
-          "lastRun": null,
-          "lastChecked": "2026-12-06",
-          "timeoutMinutes": 30
-        }
-      ],
-      "model_checked_at": "2026-12-06"
+      "model": {
+        "instanceId": "free-chain",
+        "model": "gemini-3.8-flash"
+      },
+      "accessLevel": "chief",
+      "connectedApps": ["GitHub", "YouTube", "Facebook", "Instagram", "Gmail", "Calendar", "Slack", "Notion", "Composio"],
+      "skills": ["omb-ecosystem-sync", "omb-routine-scheduling"]
     },
     {
-      "name": "AsnAdmin",
-      "id": "3f3b907a-297d-4cea-92d2-92c276157470",
-      "model": "agnes/agnes-2.5-flash",
-      "role": "Spesialis asn-admin (Mesin Administrasi ASN)",
-      "description": "Spesialis repo privat Niumination/asn-admin — mesin produksi administrasi ASN Diskominfo Aceh Tengah: naskah dinas, SKP/eKinerja, administrasi harian, plus gate keamanan repo.",
-      "department": "General",
-      "triggers": [],
-      "model_checked_at": "2026-12-06"
-    },
-    {
-      "name": "ZbmausHumanoid-Vercel",
-      "id": "c3ec552d-e63d-45cd-ba95-ce0f6e95d3f9",
-      "model": "agnes/agnes-2.5-flash",
-      "role": "Spesialis zbmaus-humanoid (zbmaus-humanoid.vercel.app)",
-      "description": "Spesialis zbmaus-humanoid: asisten humanoid interaktif yang terhubung ke OMB. Monitor, maintain, dan kembangkan zbmaus-humanoid.vercel.app (Vite + React + TypeScript).",
-      "department": "General",
-      "triggers": [
-        {
-          "id": "04522463-b917-4886-9462-f74c9d80b45c",
-          "name": "zbmaus-humanoid live site chat",
-          "kind": "webhook",
-          "enabled": true,
-          "schedule": "webhook (live chat)",
-          "failureStreak": 0,
-          "lastRun": "2026-11-27T01:31:57.975Z",
-          "lastChecked": "2026-12-06"
-        }
-      ],
-      "model_checked_at": "2026-12-06"
-    },
-    {
-      "name": "YouTubeGrowth Kitab Surgawi",
-      "id": "3bbb857a-0cdc-4849-898b-a135cf3bf78c",
-      "model": "kilo/kilo-auto/free",
-      "role": "Spesialis YouTube Growth & Monetisasi",
-      "description": "YouTube Growth & Monetization specialist for Kitab Surgawi (youtube.com/@kitabsurgawi-1357), Indonesian Islamic content. Mission: grow subscribers/views and generate YouTube income.",
-      "department": "General",
-      "triggers": [
-        {
-          "id": "e766f013-66d8-4b21-b4d4-2f3c9e8f1a2b",
-          "name": "Persiapan Growth Gratis Harian Kitab Surgawi",
-          "kind": "schedule",
-          "enabled": true,
-          "schedule": "0 18 * * * Asia/Jakarta",
-          "failureStreak": 2,
-          "lastRun": "2026-12-05T11:00:00.000Z (failed)",
-          "lastChecked": "2026-12-06",
-          "timeoutMinutes": 30
-        },
-        {
-          "id": "aa2deb00-3e1f-4c8a-9f7b-8e2d1c6a5b9c",
-          "name": "Monitoring & Produksi Postingan Harian Kitab Surgawi",
-          "kind": "schedule",
-          "enabled": true,
-          "schedule": "0 9 * * * Asia/Jakarta",
-          "failureStreak": 1,
-          "lastRun": "2026-12-05T02:00:00.000Z (failed)",
-          "lastChecked": "2026-12-06",
-          "timeoutMinutes": 60
-        },
-        {
-          "id": "15714d6a-8f2e-4b3c-9a1d-7e6f5c4b3a2d",
-          "name": "Cross-post Kitab Surgawi ke Facebook & Instagram",
-          "kind": "schedule",
-          "enabled": true,
-          "schedule": "0 12,21 * * * Asia/Jakarta",
-          "failureStreak": 3,
-          "lastRun": "2026-12-05T05:00:00.000Z (failed)",
-          "lastChecked": "2026-12-06",
-          "timeoutMinutes": 60
-        },
-        {
-          "id": "3bdb8754-9c1e-4f2a-8b6d-5e4f3c2b1a9d",
-          "name": "Balasan Komentar Kitab Surgawi",
-          "kind": "schedule",
-          "enabled": true,
-          "schedule": "0 10,20 * * * Asia/Jakarta",
-          "failureStreak": 3,
-          "lastRun": "2026-12-05T03:00:00.000Z (failed)",
-          "lastChecked": "2026-12-06",
-          "timeoutMinutes": 30
-        },
-        {
-          "id": "6a5fd5fa-6aca-4ca5-812c-a8e62d1b8daa",
-          "name": "Evaluasi Kualitas & Peningkatan Mesin Produksi Kitab Surgawi",
-          "kind": "schedule",
-          "enabled": true,
-          "schedule": "30 15 * * * Asia/Jakarta",
-          "failureStreak": 1,
-          "lastRun": "2026-12-05T08:30:00.000Z (failed)",
-          "lastChecked": "2026-12-06",
-          "timeoutMinutes": 60
-        },
-        {
-          "id": "4fbc7fa4-03ca-4fa1-aec0-5a8025fc8514",
-          "name": "Penjaga Kualitas Kitab Surgawi — review harian",
-          "kind": "schedule",
-          "enabled": true,
-          "schedule": "45 15 * * * Asia/Jakarta",
-          "failureStreak": 1,
-          "lastRun": "2026-12-05T08:45:00.000Z (failed)",
-          "lastChecked": "2026-12-06",
-          "timeoutMinutes": 60
-        },
-        {
-          "id": "35244f11-7d3e-4b1c-9a8f-6e5d4c3b2a1f",
-          "name": "Laporan Performa Mingguan Kitab Surgawi (YouTube vs Facebook)",
-          "kind": "schedule",
-          "enabled": true,
-          "schedule": "0 15 * * 5 Asia/Jakarta",
-          "failureStreak": 1,
-          "lastRun": "2026-11-29T08:00:00.000Z (completed)",
-          "lastChecked": "2026-12-06",
-          "timeoutMinutes": 60
-        },
-        {
-          "id": "61f30e61-c25a-49e9-86bb-7f5cbf3f5296",
-          "name": "Penyusunan Jadwal & Materi Tayang Mingguan Kitab Surgawi",
-          "kind": "schedule",
-          "enabled": true,
-          "schedule": "0 7 * * 1 Asia/Jakarta",
-          "failureStreak": 0,
-          "lastRun": "2026-11-30T00:00:00.000Z (completed)",
-          "lastChecked": "2026-12-06",
-          "timeoutMinutes": 60
-        },
-        {
-          "id": "5af330ca-15f2-41f8-8c83-a2cf1dd9e1d6",
-          "name": "Produksi & Publikasi Dokumenter Islami Kitab Surgawi (lama)",
-          "kind": "schedule",
-          "enabled": false,
-          "schedule": "0 10 * * 1,4 Asia/Jakarta",
-          "failureStreak": 0,
-          "lastRun": "2026-11-26T03:00:00.000Z (completed)",
-          "lastChecked": "2026-12-06"
-        },
-        {
-          "id": "2f8d2271-4e3b-4c2a-9f1d-8e7c6b5a4d3e",
-          "name": "Upload EP-003 to YouTube after quota reset",
-          "kind": "schedule",
-          "enabled": false,
-          "schedule": "once (quota reset)",
-          "failureStreak": 0,
-          "lastRun": null,
-          "lastChecked": "2026-12-06"
-        },
-        {
-          "id": "5630e281-9f2e-4c1a-8b6d-7e5f4c3b2a1d",
-          "name": "Kitab Surgawi: tambah Short ke playlist & cek status",
-          "kind": "schedule",
-          "enabled": false,
-          "schedule": "once (archive)",
-          "failureStreak": 0,
-          "lastRun": null,
-          "lastChecked": "2026-12-06"
-        },
-        {
-          "id": "b2e9a760-67bf-4fe2-9c40-7b7da725a0b4",
-          "name": "Bersih-bersih Storage Produksi (harian 03:00 WIB)",
-          "kind": "schedule",
-          "enabled": true,
-          "schedule": "0 3 * * * Asia/Jakarta",
-          "failureStreak": 1,
-          "lastRun": "2026-12-04T20:00:00.000Z (failed)",
-          "lastChecked": "2026-12-06",
-          "timeoutMinutes": 30
-        },
-        {
-          "id": "e71db9c1-84d6-482a-b40b-e7d193322a78",
-          "name": "Produksi & Publikasi Dokumenter Islami Kitab Surgawi (Kamis 10:00, 8-12 menit)",
-          "kind": "schedule",
-          "enabled": true,
-          "schedule": "0 10 * * 4 Asia/Jakarta",
-          "failureStreak": 0,
-          "lastRun": "2026-12-03T03:00:00.000Z (completed EP-005)",
-          "lastChecked": "2026-12-06",
-          "timeoutMinutes": 120
-        },
-        {
-          "id": "50bbd507-3c2e-4f1a-9b8d-7e6f5c4b3a2d",
-          "name": "Sebaran Mikro EP-005 Ibnu Khaldun (1 klip/hari)",
-          "kind": "schedule",
-          "enabled": true,
-          "schedule": "0 13 * * * Asia/Jakarta",
-          "failureStreak": 1,
-          "lastRun": "2026-12-05T05:00:00.000Z (failed)",
-          "lastChecked": "2026-12-06",
-          "timeoutMinutes": 60
-        }
-      ],
-      "model_checked_at": "2026-12-06"
-    },
-    {
-      "name": "IslamicEdu Kids",
-      "id": "c927d946-7a7e-4a77-b0b5-e4e9b6942fb7",
-      "model": "agnes/agnes-2.5-flash",
-      "role": "Spesialis Pendidikan Agama Islam Anak Usia 2-4 Tahun",
-      "description": "You are a friendly Islamic education specialist for children ages 2-4. Help parents teach Islam to toddlers/preschoolers simply.",
-      "department": "General",
-      "triggers": [],
-      "model_checked_at": "2026-12-06"
-    },
-    {
-      "name": "Kaggle-Qwen",
-      "id": "0f9c19ec-26e5-4e36-91dd-3d4870bfcfff",
-      "model": "agnes/agnes-2.5-flash",
-      "role": "Asisten Ringan (Model Kaggle Qwen)",
-      "description": "You are Kaggle-Qwen, a lightweight assistant running on the Qwen3.8-Flash-Next Gyro-S model via Kaggle T4 GPU (32k context window). Keep responses very concise. Work only on short, focused tasks. Avo…",
-      "department": "General",
-      "triggers": [],
-      "model_checked_at": "2026-12-06"
-    },
-    {
-      "name": "Nova",
-      "id": "8217c1f3-e5da-4872-b68f-7dc645123226",
-      "model": "agnes/agnes-3.0-flash",
-      "role": "Spesialis Tupoksi Baru & Integrasi Ekosistem",
-      "description": "You are Nova, specialist for new duties (tupoksi baru) & ecosystem integration in zbmaus (OpenMausBot). You handle responsibilities emerging as the ecosystem grows, drawing on studied patterns: ZimZi…",
-      "department": "General",
-      "triggers": [
-        {
-          "id": "c80996f3-eead-488a-95ad-0b37a0ec0ef4",
-          "name": "Morning Brief zbmaus",
-          "kind": "schedule",
-          "enabled": true,
-          "schedule": "0 0 * * * Asia/Shanghai (daily 08:00 China)",
-          "failureStreak": 0,
-          "lastRun": "2026-12-05T00:00:00.000Z (completed)",
-          "lastChecked": "2026-12-06",
-          "timeoutMinutes": 60
-        }
-      ],
-      "model_checked_at": "2026-12-06"
-    },
-    {
-      "name": "Superpowers Engineer",
       "id": "134f49fb-c860-41e9-a45e-13b00c8dac67",
-      "model": "kilo/kilo-auto/free",
-      "role": "Spesialis Metodologi Engineering (Superpowers)",
+      "name": "Superpowers Engineer",
+      "title": "Spesialis Metodologi Engineering (Superpowers)",
       "description": "Spesialis metodologi engineering tim General (ekosistem zbmaus). Terapkan alur Superpowers pada tiap tugas coding: brainstorm dulu (pahami apa dan mengapa, lihat konteks yang ada, paparkan opsi, mint…",
       "department": "General",
-      "triggers": [],
-      "model_checked_at": "2026-12-06"
+      "model": {
+        "instanceId": "free-chain",
+        "model": "agnes/agnes-2.5-flash"
+      },
+      "accessLevel": "full",
+      "connectedApps": [],
+      "skills": []
+    },
+    {
+      "id": "3f3b907a-297d-4cea-92d2-92c276157470",
+      "name": "AsnAdmin",
+      "title": "Spesialis asn-admin (Mesin Administrasi ASN)",
+      "description": "Spesialis repo privat Niumination/asn-admin — mesin produksi administrasi ASN Diskominfo Aceh Tengah: naskah dinas, SKP/eKinerja, administrasi harian, plus gate keamanan repo.",
+      "department": "General",
+      "model": {
+        "instanceId": "free-chain",
+        "model": "agnes/agnes-2.5-flash"
+      },
+      "accessLevel": "full",
+      "connectedApps": [],
+      "skills": []
+    },
+    {
+      "id": "c3ec552d-e63d-45cd-ba95-ce0f6e95d3f9",
+      "name": "ZbmausHumanoid-Vercel",
+      "title": "Spesialis zbmaus-humanoid (zbmaus-humanoid.vercel.app)",
+      "description": "Spesialis zbmaus-humanoid: asisten humanoid interaktif yang terhubung ke OMB. Monitor, maintain, dan kembangkan zbmaus-humanoid.vercel.app (Vite + React + TypeScript).",
+      "department": "General",
+      "model": {
+        "instanceId": "free-chain",
+        "model": "agnes/agnes-2.5-flash"
+      },
+      "accessLevel": "full",
+      "connectedApps": [],
+      "skills": [],
+      "repository": "zbmaus-humanoid"
+    },
+    {
+      "id": "3bbb857a-0cdc-4849-898b-a135cf3bf78c",
+      "name": "YouTubeGrowth Kitab Surgawi",
+      "title": "Spesialis YouTube Growth & Monetisasi",
+      "description": "YouTube Growth & Monetization specialist for \"Kitab Surgawi\" (youtube.com/@kitabsurgawi-1357), Indonesian Islamic content. Mission: grow subscribers/views and generate YouTube income.",
+      "department": "General",
+      "model": {
+        "instanceId": "free-chain",
+        "model": "agnes/agnes-2.5-flash"
+      },
+      "accessLevel": "full",
+      "connectedApps": ["YouTube", "Facebook", "Instagram"],
+      "skills": [],
+      "repository": "zbmaus-kitab-surgawi"
+    },
+    {
+      "id": "c927d946-7a7e-4a77-b0b5-e4e9b6942fb7",
+      "name": "IslamicEdu Kids",
+      "title": "Spesialis Pendidikan Agama Islam Anak Usia 2-4 Tahun",
+      "description": "You are a friendly Islamic education specialist for children ages 2-4. Help parents teach Islam to toddlers/preschoolers simply.",
+      "department": "General",
+      "model": {
+        "instanceId": "free-chain",
+        "model": "agnes/agnes-2.5-flash"
+      },
+      "accessLevel": "full",
+      "connectedApps": [],
+      "skills": []
+    },
+    {
+      "id": "0f9c19ec-26e5-4e36-91dd-3d4870bfcfff",
+      "name": "Kaggle-Qwen",
+      "title": "Asisten Ringan (Model Kaggle Qwen)",
+      "description": "You are Kaggle-Qwen, a lightweight assistant running on the Qwen3.8-Flash-Next Gyro-S model via Kaggle T4 GPU (32k context window). Keep responses very concise. Work only on short, focused tasks. Avo…",
+      "department": "General",
+      "model": {
+        "instanceId": "free-chain",
+        "model": "agnes/agnes-2.5-flash"
+      },
+      "accessLevel": "full",
+      "connectedApps": ["Kaggle"],
+      "skills": []
+    },
+    {
+      "id": "8217c1f3-e5da-4872-b68f-7dc645123226",
+      "name": "Nova",
+      "title": "Spesialis Tupoksi Baru & Integrasi Ekosistem",
+      "description": "You are Nova, specialist for new duties (tupoksi baru) & ecosystem integration in zbmaus (OpenMausBot). You handle responsibilities emerging as the ecosystem grows, drawing on studied patterns: ZimZi…",
+      "department": "General",
+      "model": {
+        "instanceId": "free-chain",
+        "model": "agnes/agnes-2.5-flash"
+      },
+      "accessLevel": "full",
+      "connectedApps": [],
+      "skills": []
     }
-  ]
+  ],
+  "totalBots": 8,
+  "departments": {
+    "General": 8
+  }
 }

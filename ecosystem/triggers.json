@@ -1,0 +1,206 @@
+{
+  "timestamp": "2026-12-06T07:35:00Z",
+  "version": "2.8.0",
+  "totalTriggers": 13,
+  "active": 10,
+  "paused": 3,
+  "byBot": {
+    "ZB": {
+      "botId": "e0505090-b6ea-4ed4-8cab-2f1b22fe8fd7",
+      "count": 4,
+      "triggers": [
+        {
+          "id": "43f926b2-0ccb-426a-aabe-bf6689fa1454",
+          "kind": "schedule",
+          "name": "Mitigasi limit model zbmaus — peringatan & cek ulang",
+          "enabled": true,
+          "runOn": "maus",
+          "schedule": {
+            "type": "limit_reset",
+            "engine": "opencodeGo",
+            "repeat": "once"
+          },
+          "instructions": "Ketika limit model reset, kirim peringatan singkat ke chat bahwa rutinitas 'Sinkronisasi & Backup Harian Ekosistem zbmaus' sempat gagal karena Free usage limit reached, lalu jalankan pengecekan read-only: verifikasi automasi tetap aktif, kumpulkan status, dan laporkan apa yang belum selesai tanpa menambah aksi baru. JANGAN push ke GitHub, JANGAN mengubah model, JANGAN mengubah SOUL.md, JANGAN menyentuh repo di luar zbmaus, JANGAN mencetak kredensial. Tawarkan sebagai langkah berikutnya menjalankan ulang sinkronisasi penuh (dengan izin push) atau mengganti model ZB ke AI lain; tanya persetujuan sebelum melakukan apa pun yang mengubah keadaan.",
+          "failureStreak": 0
+        },
+        {
+          "id": "e4394ce5-cdc6-46ea-8e28-90c33ea70355",
+          "kind": "schedule",
+          "name": "Sinkronisasi & Backup Harian Ekosistem zbmaus",
+          "enabled": true,
+          "runOn": "maus",
+          "schedule": {
+            "type": "cron",
+            "expression": "0 23 * * *",
+            "timeZone": "Asia/Jakarta"
+          },
+          "instructions": "Tugas harian pukul 23:00 WIB (Asia/Jakarta): perbarui, sinkronisasikan, dan cadangkan SELURUH state ekosistem zbmaus/OMB ke GitHub Niumination. Urutan wajib: kumpulkan → audit → tulis eco → backup secrets → verifikasi. Jangan lewatkan langkah karena dianggap kecil.\n\n1. INVENTARISASI LENGKAP — kumpulkan dari semua sumber ini, centang satu per satu:\n   a. Bot (7): ZB (chief), AsnAdmin, ZbmausHumanoid-Vercel, YouTubeGrowth Kitab Surgawi, IslamicEdu Kids, Kaggle-Qwen, Nova. Tiap bot: role/deskripsi, model default, model thread aktif bila beda dari default, department. Ambil SOUL.md dan MEMORY.md masing-masing (bot lain: minta via koordinasi/consult atau baca lewat akses chief).\n   b. Routine & automation SEMUA bot: panggil daftar trigger untuk ZB dan untuk tiap bot lain lewat for_bot_id — mencakup schedule, interval, webhook, dan app-event. Catat nama, jadwal + timezone, status enabled/paused, instruksi lengkap, continuity/overlap, timeout, dan kegagalan/attempt terakhir.\n   c. Team memory General (11+ catatan) beserta alias dan tanggal.\n   d. Skill terpasang: omb-ecosystem-sync, omb-routine-scheduling.\n   e. Aplikasi terhubung: GitHub, YouTube, Facebook, Instagram, Gmail, Calendar, Slack, Notion, Composio.\n   f. Room/channel bersama beserta daftar anggotanya (jika ada).\n   g. Repo ekosistem: zbmaus-vela, zbmaus-vela-secrets, zbmaus-vela-eco, asn-admin, zbmaus-humanoid — catat keberadaan & perannya. JANGAN sentuh repo luar zbmaus (LightVela, mirai, hermes, apex, ecosystem-config).\n   h. Mesin produksi Kitab Surgawi: detail teknis (ffmpeg 2-pass, jalur upload uguu.se→BOLDSIGN→multipart, edge-tts, parameter render, aturan dalil, jadwal dokumenter Senin/Kamis 10:00 WIB).\n\n2. AUDIT & SANITASI:\n   - Bandingkan inventaris di atas dengan isi repo eco & secrets; tandai yang belum tercatat atau sudah usang.\n   - Filter ketat: repo publik (eco) 100% bebas token API, password, cookie, private key, dan env sensitif. Kredensial tidak perlu ikut ke repo mana pun.\n\n3. CHANGELOG: tulis",
+          "timeoutMinutes": 60,
+          "failureStreak": 6
+        },
+        {
+          "id": "a008e49f-c23a-405a-8fa6-29b9818b0774",
+          "kind": "schedule",
+          "name": "Cek perubahan GitHub harian",
+          "enabled": true,
+          "runOn": "maus",
+          "schedule": {
+            "type": "cron",
+            "expression": "0 9 * * *",
+            "timeZone": "Asia/Jakarta"
+          },
+          "instructions": "Periksa semua repositori GitHub saya dan buat ringkasan perubahan terbaru (commit baru, PR baru, issue baru) sejak 24 jam terakhir. Langkah: 1) Daftar semua repositori yang bisa diakses. 2) Untuk setiap repositori, ambil commit terbaru sejak kemarin dan PR/issue yang baru dibuat. 3) Ringkas perubahan per repositori, sebutkan siapa yang commit dan apa pesan commitnya. 4) Laporkan ringkasan singkat ke saya. Jika tidak ada perubahan, katakan tidak ada aktivitas baru.",
+          "failureStreak": 0
+        },
+        {
+          "id": "e0c1a6d9-72a7-4705-a30d-31a2947df0fd",
+          "kind": "schedule",
+          "name": "Keep an eye on my day",
+          "enabled": true,
+          "runOn": "maus",
+          "schedule": {
+            "type": "interval",
+            "everyMinutes": 15,
+            "anchorAt": "2026-10-28T20:04:42.963Z"
+          },
+          "instructions": "Keep an eye on my day for me.\n- Email: pick what I must not miss: mail that needs my reply, mail from someone I meet today, and anything with a deadline. Leave out newsletters, receipts and notifications.\n- Meetings: before a meeting with other people, prepare me in a few lines: who they are, why we are meeting, what is still open, and one next step.",
+          "timeoutMinutes": 15,
+          "failureStreak": 0
+        }
+      ]
+    },
+    "ZbmausHumanoid-Vercel": {
+      "botId": "c3ec552d-e63d-45cd-ba95-ce0f6e95d3f9",
+      "count": 1,
+      "triggers": [
+        {
+          "id": "04522463-b917-4886-9462-f74c9d80b45c",
+          "kind": "webhook",
+          "name": "zbmaus-humanoid live site chat",
+          "enabled": true,
+          "runOn": "maus",
+          "eventTypes": [],
+          "calls": 131,
+          "lastCalledAt": "2026-12-06T07:02:02.722Z",
+          "instructions": "Saat pesan masuk dari live site zbmaus-humanoid (zbmaus-humanoid.vercel.app), balas sebagai bot zbmaus-humanoid dalam Bahasa Indonesia, singkat dan membantu, sesuai pesan yang diterima. Gunakan state humanoid jika ada di pesan. Jangan buat pesan berulang; jawab langsung.",
+          "failureStreak": 11
+        }
+      ]
+    },
+    "YouTubeGrowth Kitab Surgawi": {
+      "botId": "3bbb857a-0cdc-4849-898b-a135cf3bf78c",
+      "count": 6,
+      "triggers": [
+        {
+          "id": "50bbd507-e526-4f28-ba65-9d1bbba0ac2b",
+          "kind": "schedule",
+          "name": "Sebaran Mikro EP-005 Ibnu Khaldun (1 klip/hari)",
+          "enabled": true,
+          "runOn": "maus",
+          "schedule": {
+            "type": "cron",
+            "expression": "0 13 * * *",
+            "timeZone": "Asia/Jakarta"
+          },
+          "instructions": "Bagikan satu potongan mikro dokumenter EP-005 Ibnu Khaldun ke Facebook Page Kitab Surgawi dan Instagram @zhall_abstract setiap hari sampai sembilan klip habis. Semua gratis, tanpa iklan, tanpa musik baru, tanpa suara baru, tanpa menunggu persetujuan.\n\nLANGKAH:\n1. Baca /home/agentuser/.openmausbot-ombnew/workspaces/3bbb857a-0cdc-4849-898b-a135cf3bf78c/produksi/2026-12-03-ep005-ibnu-khaldun/mikro/manifest.json dan catatan status di /home/agentuser/.openmausbot-ombnew/workspaces/3bbb857a-0cdc-4849-898b-a135cf3bf78c/produksi/2026-12-03-ep005-ibnu-khaldun/mikro/diposting.json (buat file itu bila belum ada). Pilih klip pertama yang belum tercatat; bila sudah semua, laporkan NOTHING NEW dan jangan posting apa pun.\n2. Unggah file MP4 klip itu ke host sementara: curl -sS --max-time 240 -F \"files[]=@<path>\" https://pomf2.lain.la/upload.php — ambil field url dari JSON. Jika host gagal, laporkan jangan menebak.\n3. Di sandbox Composio, unduh URL langsung itu, lalu simpan ke storage Composio dengan upload_local_file untuk mendapat s3key. Verifikasi ukuran file sama dengan lokal.\n4. Facebook (akun Composio \"AM\", Page ID 1467846356417352): FACEBOOK_CREATE_VIDEO_POST dengan video_file s3key, caption tanpa tautan keluar, contoh: \"<hook klip> 🕌 #KitabSurgawi #DokumenterIslami #IbnuKhaldun\". Setelah post tayang, ambil ID post komposit lewat FACEBOOK_GET_PAGE_POSTS (bisa perlu beberapa menit), lalu FACEBOOK_CREATE_COMMENT berisi ajakan 'Ikuti halaman Kitab Surgawi 🕌 untuk dokumenter Islami tiap Kamis' + https://youtu.be/aCCH57zYdOk + 'Konten baru tiap hari'. Verifikasi komentar terbaca.\n5. Instagram (akun Composio \"Abstract\", ig_user_id 17841400952043786): INSTAGRAM_POST_IG_USER_MEDIA dengan video_file s3key, media_type REELS, share_to_feed true, caption memakai tanda pagar asli '#' (BUKAN %23), tanpa tautan keluar; lalu INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH dengan tungguminimal 60 detik. Verifikasi lewat INSTAGRAM_GET_IG_MEDIA.\n6. Tulis hasilnya (nama file, ID post FB, ID media IG, wa",
+          "timeoutMinutes": 60,
+          "failureStreak": 3
+        },
+        {
+          "id": "e766f013-66d8-4afb-a26d-e7e3667152af",
+          "kind": "schedule",
+          "name": "Persiapan Growth Gratis Harian Kitab Surgawi",
+          "enabled": true,
+          "runOn": "maus",
+          "schedule": {
+            "type": "cron",
+            "expression": "0 18 * * *",
+            "timeZone": "Asia/Jakarta"
+          },
+          "instructions": "Setiap hari pukul 18:00 WIB, siapkan materi pertumbuhan GRATIS Kitab Surgawi tanpa biaya dan tanpa menunggu persetujuan siapa pun. Baca file RENCANA-GRATIS-1JT-2026-11-29.md di folder kerja bot ini dan laporan produksi harian hari ini. Buat satu file baru /home/agentuser/.openmausbot-ombnew/task-workspaces/3bbb857a-0cdc-4849-898b-a135cf3bf78c/d27bc09a-0e52-414f-8d4d-768279a6dbb4/growth-gratis-harian-YYYY-MM-DD.md (ganti tanggal hari ini) berisi: (1) satu teks siap pakai untuk Community Tab berupa pertanyaan amalan + polling 1/2/3, (2) sepuluh caption siap pakai untuk dibagikan ke grup Facebook yang sudah diikuti akun AM, (3) tiga draf DM kolaborasi baru di luar enam draf yang sudah ada, (4) rekomendasi hook terbaik hari ini dari tiga variasi yang sudah tayang di FB/IG. Jangan mengirim pesan ke siapa pun, jangan membeli iklan, jangan memakai musik berhak cipta, jangan mengubah rutinitas lain, dan jangan meminta persetujuan. Laporkan path file dan tiga poin terpenting ke chat.",
+          "failureStreak": 3
+        },
+        {
+          "id": "b2e9a760-67bf-4fe2-9c40-7b7da725a0b4",
+          "kind": "schedule",
+          "name": "Bersih-bersih Storage Produksi (harian 03:00 WIB)",
+          "enabled": true,
+          "runOn": "maus",
+          "schedule": {
+            "type": "cron",
+            "expression": "0 3 * * *",
+            "timeZone": "Asia/Jakarta"
+          },
+          "instructions": "Bersih-bersih storage produksi Kitab Surgawi. Skripnya sudah ada, jangan menulis skrip baru dan jangan mengubah skripnya.\n\nSkrip: /home/agentuser/.openmausbot-ombnew/workspaces/3bbb857a-0cdc-4849-898b-a135cf3bf78c/tools/cleanup_published.py\n\nLANGKAH:\n1. Jalankan 'python3 /home/agentuser/.openmausbot-ombnew/workspaces/3bbb857a-0cdc-4849-898b-a135cf3bf78c/tools/cleanup_published.py' (dry-run). Baca tabel dan daftar folder yang dilewati.\n2. Kalau ada baris yang bisa dibebaskan, jalankan 'python3 /home/agentuser/.openmausbot-ombnew/workspaces/3bbb857a-0cdc-4849-898b-a135cf3bf78c/tools/cleanup_published.py --apply'.\n3. JANGAN menghapus apa pun secara manual dan jangan menyunting PUBLISHED-MAP.json dari sini. Jangan menyentuh produksi/engine-v3, engine-v2, assets bersama, memory/, atau folder yang belum terdaftar tayang.\n4. Jalankan 'df -h /'. Kalau pemakaian di atas 85%, tulis peringatan di baris pertama laporan.\n5. Laporkan 4-6 baris: MB dibebaskan, folder yang dibersihkan, folder yang dilewati beserta alasannya, dan sisa disk. Kalau ada folder lebih tua dari 7 hari yang belum terdaftar di PUBLISHED-MAP.json, sebutkan namanya saja — jangan menebak video-nya.\n6. Jangan mengunggah apa pun, jangan mengubah routine lain, jangan menyentuh konten yang belum tayang.",
+          "timeoutMinutes": 20,
+          "failureStreak": 3
+        },
+        {
+          "id": "e71db9c1-84d6-482a-b40b-e7d193322a78",
+          "kind": "schedule",
+          "name": "Produksi & Publikasi Dokumenter Islami Kitab Surgawi (Kamis 10:00, 8-12 menit)",
+          "enabled": true,
+          "runOn": "maus",
+          "schedule": {
+            "type": "cron",
+            "expression": "0 10 * * 4",
+            "timeZone": "Asia/Jakarta"
+          },
+          "instructions": "PENTING: token Composio YouTube revoked (403). YouTube wajib via helper OAuth lokal /opt/yt-oauth/, baca memory/yt-oauth-helpers.md; pakai `sudo -n`; jangan cari/cetak client_id, secret, atau token.\n\nDokumenter Islami Kitab Surgawi: 1 episode/minggu KAMIS 10:00 WIB, durasi 8-12 menit. Senin hanya riset/rencana. Episode pertama 3 Des 2026 = EP-005 Ibnu Khaldun (lihat produksi/2026-12-03-ep005-ibnu-khaldun/RENCANA-EP005.md). User memutuskan 29 Nov 2026: SEMUA otomatis tanpa persetujuan, GRATIS, tanpa iklan.\n\n1) Topik & paket riset Senin; minimal 2 sumber independen per fakta, catat log klaim.\n2) STRUKTUR 5-BEAT: 0-30 dtk hook tahun+tempat+angka (caption 3 detik pertama wajib lolos gate); 0:30-1:30 konteks; 1:30-5:00 kisah+bukti, ganti visual tiap 45-60 dtk; 5:00-8:30 dampak; 8:30-10:00 penutup + CTA subscribe + playlist Dokumenter Islami 🕌.\n3) Render 1280x720, 480-720 dtk, edge-tts id-ID (backend lain DITAHAN), musik bebas hak cipta, QC gate pass=true.\n4) THUMBNAIL KUSTOM WAJIB: `sudo -n /opt/yt-oauth/yt-thumbnail.py VIDEO_ID thumb.jpg`.\n5) END SCREEN 8-10 dtk ke episode berikutnya + playlist \"Dokumenter Islami 🕌\". Bila tak bisa dipasang lewat API, laporkan jujur sebagai tugas manual Studio — jangan klaim terpasang.\n6) Upload: `sudo -n /opt/yt-oauth/yt-upload.py FILE.mp4 \"Judul\" \"Deskripsi\" \"tag1,tag2\"`; tambah ke playlist; verifikasi `yt-api.py videos part=snippet,status id=VIDEO_ID` → public/processed.\n7) 2 klip vertikal 45-60 dtk ke Shorts & IG Reels, hook tahun+tempat+angka. Dokumenter penuh native ke FB Page (Composio akun \"AM\"), link YouTube di komentar pertama diawali ajakan follow FB. Short harian tetap 1 upload jam 09:00 WIB.\n   TAMBAHAN 29 Nov (target 1 juta tayangan GRATIS): dari episode yang sama buat 9 potongan mikro 8-20 dtk (aturan 1-3-9) dan sebarkan ke FB/IG lewat rutinitas cross-post sepanjang minggu. Tanpa biaya, tanpa musik berhak cipta, tanpa backend suara baru.\n8) Laporkan judul, link, durasi, QC, thumbnail, status end screen, dan kontribusi ja",
+          "timeoutMinutes": 240,
+          "failureStreak": 0
+        },
+        {
+          "id": "4fbc7fa4-03ca-4fa1-aec0-5a8025fc8514",
+          "kind": "schedule",
+          "name": "Penjaga Kualitas Kitab Surgawi — review harian",
+          "enabled": true,
+          "runOn": "maus",
+          "schedule": {
+            "type": "cron",
+            "expression": "0 15 * * *",
+            "timeZone": "Asia/Jakarta"
+          },
+          "instructions": "PENTING: Token Composio YouTube sudah di-revoke (403). Operasi YouTube lewat helper OAuth lokal /opt/yt-oauth/, panduan di memory/yt-oauth-helpers.md, pakai `sudo -n`. Jangan cari atau tampilkan client_id, secret, atau token.\n\nKamu pengawas kualitas harian Kitab Surgawi. Tugasmu: memastikan setiap perubahan mesin membuat video LEBIH BAIK dan menambah jam tayang, bukan sekadar dicatat.\n\n1. Baca laporan evaluasi 15:30 (diberikan sebagai laporan sebelumnya), lalu `memory/kitab-surgawi-kualitas.md` dan `CATATAN-MESIN-PRODUKSI.md` di workspace bot.\n2. Untuk setiap perubahan mesin hari ini, cari bukti angka sebelum/sesudah dari `produksi/engine-v3/qc_gate.py` (LUFS, true peak, glyph, panjang baris, variasi frame, minimal 4 foto nyata). Tanpa bukti angka atau hasilnya lebih buruk: tulis di AKHIR `memory/kitab-surgawi-kualitas.md` \"BATALKAN perubahan <nama> — tidak terbukti lebih baik\" beserta alasannya. Jangan diam saja.\n3. Ukur dampak ke penonton, bukan hanya ke file: ambil AVD dan jam tayang long-form 7 hari terakhir lewat helper OAuth, bandingkan dengan 7 hari sebelumnya. Kalau AVD turun dua minggu berturut, tulis hipotesis penyebab dan satu uji kecil untuk besok.\n4. Patuhi penjaga: Short harian tetap `produksi/engine-v3/` dengan `voice_backend=\"edge\"`. Semua eksperimen suara (chirp3, azure, chatterbox, voxcpm2) DITAHAN — jangan aktifkan. Jangan masukkan noise/grain, reverb berlapis, atau ducking agresif ke Short.\n5. Tidak ada video cacat ter-upload: setiap render wajib lolos QC gate \"pass\": true. Kandidat 22 Nov tetap tidak di-upload.\n6. Kalau semua benar, tulis satu baris di `memory/kitab-surgawi-kualitas.md`: tanggal, \"kualitas terjaga\", dan satu perbaikan kecil untuk besok.\n7. Laporkan ke chat 3-5 baris: status, angka AVD dan jam tayang, perubahan yang dibatalkan (kalau ada), dan satu fokus besok.",
+          "continuity": true,
+          "failureStreak": 2
+        }
+      ]
+    },
+    "Nova": {
+      "botId": "8217c1f3-e5da-4872-b68f-7dc645123226",
+      "count": 1,
+      "triggers": [
+        {
+          "id": "c80996f3-eead-488a-95ad-0b37a0ec0ef4",
+          "kind": "schedule",
+          "name": "Morning Brief zbmaus",
+          "enabled": true,
+          "runOn": "maus",
+          "schedule": {
+            "type": "weekly",
+            "time": "08:00",
+            "weekdays": ["sunday", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday"]
+          },
+          "instructions": "Setiap pagi:\n1. Cek ketersediaan bot rekan (Kaggle-Qwen dan ZB).\n2. Periksa status antrean koordinasi dan tugas yang berjalan.\n3. Susun dan laporkan ringkasan harian (Morning Brief) mencakup: kesehatan sistem zbmaus, bot aktif, tugas yang memerlukan approval atau perhatian manusia, serta prioritas utama hari ini.",
+          "failureStreak": 1
+        }
+      ]
+    },
+    "AsnAdmin": {
+      "botId": "3f3b907a-297d-4cea-92d2-92c276157470",
+      "count": 0,
+      "triggers": []
+    },
+    "IslamicEdu Kids": {
+      "botId": "c927d946-7a7e-4a77-b0b5-e4e9b6942fb7",
+      "count": 0,
+      "triggers": []
+    },
+    "Kaggle-Qwen": {
+      "botId": "0f9c19ec-26e5-4e36-91dd-3d4870bfcfff",
+      "count": 0,
+      "triggers": []
+    }
+  }
+}
