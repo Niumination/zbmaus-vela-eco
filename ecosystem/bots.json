@@ -1,119 +1,15 @@
 {
-  "timestamp": "2026-12-07T07:35:00Z",
-  "version": "1.9.0",
+  "timestamp": "2026-12-08T07:35:00Z",
+  "version": "1.10.0",
   "bots": [
-    {
-      "id": "e0505090-b6ea-4ed4-8cab-2f1b22fe8fd7",
-      "name": "ZB",
-      "title": "Chief of Staff, General Department",
-      "description": "Personal bot in OpenMausBot. Chief of Staff for the General department: one point of contact. Manages team, routines, triggers, memory, and coordinates specialists.",
-      "department": "General",
-      "model": {
-        "instanceId": "free-chain",
-        "model": "gemini-3.8-flash"
-      },
-      "accessLevel": "chief",
-      "connectedApps": ["GitHub", "YouTube", "Facebook", "Instagram", "Gmail", "Calendar", "Slack", "Notion", "Composio"],
-      "skills": ["omb-ecosystem-sync", "omb-routine-scheduling"]
-    },
-    {
-      "id": "134f49fb-c860-41e9-a45e-13b00c8dac67",
-      "name": "Superpowers Engineer",
-      "title": "Spesialis Metodologi Engineering (Superpowers)",
-      "description": "Spesialis metodologi engineering tim General (ekosistem zbmaus). Terapkan alur Superpowers pada tiap tugas coding: brainstorm dulu (pahami apa dan mengapa, lihat konteks yang ada, paparkan opsi, mint…",
-      "department": "General",
-      "model": {
-        "instanceId": "free-chain",
-        "model": "agnes/agnes-2.5-flash"
-      },
-      "accessLevel": "full",
-      "connectedApps": [],
-      "skills": []
-    },
-    {
-      "id": "3f3b907a-297d-4cea-92d2-92c276157470",
-      "name": "AsnAdmin",
-      "title": "Spesialis asn-admin (Mesin Administrasi ASN)",
-      "description": "Spesialis repo privat Niumination/asn-admin — mesin produksi administrasi ASN Diskominfo Aceh Tengah: naskah dinas, SKP/eKinerja, administrasi harian, plus gate keamanan repo.",
-      "department": "General",
-      "model": {
-        "instanceId": "free-chain",
-        "model": "agnes/agnes-2.5-flash"
-      },
-      "accessLevel": "full",
-      "connectedApps": [],
-      "skills": []
-    },
-    {
-      "id": "c3ec552d-e63d-45cd-ba95-ce0f6e95d3f9",
-      "name": "ZbmausHumanoid-Vercel",
-      "title": "Spesialis zbmaus-humanoid (zbmaus-humanoid.vercel.app)",
-      "description": "Spesialis zbmaus-humanoid: asisten humanoid interaktif yang terhubung ke OMB. Monitor, maintain, dan kembangkan zbmaus-humanoid.vercel.app (Vite + React + TypeScript).",
-      "department": "General",
-      "model": {
-        "instanceId": "free-chain",
-        "model": "agnes/agnes-2.5-flash"
-      },
-      "accessLevel": "full",
-      "connectedApps": [],
-      "skills": []
-    },
-    {
-      "id": "3bbb857a-0cdc-4849-898b-a135cf3bf78c",
-      "name": "YouTubeGrowth Kitab Surgawi",
-      "title": "Spesialis YouTube Growth & Monetisasi",
-      "description": "YouTube Growth & Monetization specialist for Kitab Surgawi (youtube.com/@kitabsurgawi-1357), Indonesian Islamic content. Mission: grow subscribers/views and generate YouTube income.",
-      "department": "General",
-      "model": {
-        "instanceId": "free-chain",
-        "model": "agnes/agnes-2.5-flash"
-      },
-      "accessLevel": "full",
-      "connectedApps": ["YouTube", "Facebook", "Instagram", "Composio"],
-      "skills": []
-    },
-    {
-      "id": "c927d946-7a7e-4a77-b0b5-e4e9b6942fb7",
-      "name": "IslamicEdu Kids",
-      "title": "Spesialis Pendidikan Agama Islam Anak Usia 2-4 Tahun",
-      "description": "Spesialis pendidikan agama Islam untuk anak usia 2-4 tahun. Membantu orang tua mengajarkan Islam kepada balita/prasekolah secara sederhana.",
-      "department": "General",
-      "model": {
-        "instanceId": "free-chain",
-        "model": "agnes/agnes-2.5-flash"
-      },
-      "accessLevel": "full",
-      "connectedApps": [],
-      "skills": []
-    },
-    {
-      "id": "0f9c19ec-26e5-4e36-91dd-3d4870bfcfff",
-      "name": "Kaggle-Qwen",
-      "title": "Asisten Ringan (Model Kaggle Qwen)",
-      "description": "Asisten ringan running on Qwen3.8-Flash-Next Gyro-S model via Kaggle T4 GPU (32k context window). Keep responses very concise.",
-      "department": "General",
-      "model": {
-        "instanceId": "free-chain",
-        "model": "qwen/qwen3.8-flash-next"
-      },
-      "accessLevel": "full",
-      "connectedApps": ["Kaggle"],
-      "skills": []
-    },
-    {
-      "id": "8217c1f3-e5da-4872-b68f-7dc645123226",
-      "name": "Nova",
-      "title": "Spesialis Tupoksi Baru & Integrasi Ekosistem",
-      "description": "Spesialis tupoksi baru & integrasi ekosistem zbmaus. Menangani tanggung jawab yang muncul seiring berkembangnya ekosistem.",
-      "department": "General",
-      "model": {
-        "instanceId": "free-chain",
-        "model": "agnes/agnes-2.5-flash"
-      },
-      "accessLevel": "full",
-      "connectedApps": [],
-      "skills": []
-    }
+    {"id": "e0505090-b6ea-4ed4-8cab-2f1b22fe8fd7", "name": "ZB", "title": "Chief of Staff, General Department", "description": "Personal bot in OpenMausBot. Chief of Staff for the General department: one point of contact. Manages team, routines, triggers, memory, and coordinates specialists.", "department": "General", "model": {"instanceId": "free-chain", "model": "gemini-3.8-flash"}, "accessLevel": "chief", "connectedApps": ["GitHub", "YouTube", "Facebook", "Instagram", "Gmail", "Calendar", "Slack", "Notion", "Composio"], "skills": ["omb-ecosystem-sync", "omb-routine-scheduling"]},
+    {"id": "134f49fb-c860-41e9-a45e-13b00c8dac67", "name": "Superpowers Engineer", "title": "Spesialis Metodologi Engineering (Superpowers)", "description": "Spesialis metodologi engineering tim General (ekosistem zbmaus).", "department": "General", "model": {"instanceId": "free-chain", "model": "agnes/agnes-2.5-flash"}, "accessLevel": "full", "connectedApps": [], "skills": []},
+    {"id": "3f3b907a-297d-4cea-92d2-92c276157470", "name": "AsnAdmin", "title": "Spesialis asn-admin (Mesin Administrasi ASN)", "description": "Spesialis repo privat Niumination/asn-admin — mesin produksi administrasi ASN Diskominfo Aceh Tengah.", "department": "General", "model": {"instanceId": "free-chain", "model": "agnes/agnes-2.5-flash"}, "accessLevel": "full", "connectedApps": [], "skills": []},
+    {"id": "c3ec552d-e63d-45cd-ba95-ce0f6e95d3f9", "name": "ZbmausHumanoid-Vercel", "title": "Spesialis zbmaus-humanoid (zbmaus-humanoid.vercel.app)", "description": "Spesialis zbmaus-humanoid: asisten humanoid interaktif yang terhubung ke OMB.", "department": "General", "model": {"instanceId": "free-chain", "model": "agnes/agnes-2.5-flash"}, "accessLevel": "full", "connectedApps": [], "skills": []},
+    {"id": "3bbb857a-0cdc-4849-898b-a135cf3bf78c", "name": "YouTubeGrowth Kitab Surgawi", "title": "Spesialis YouTube Growth & Monetisasi", "description": "YouTube Growth & Monetization specialist for Kitab Surgawi (youtube.com/@kitabsurgawi-1357), Indonesian Islamic content.", "department": "General", "model": {"instanceId": "free-chain", "model": "agnes/agnes-2.5-flash"}, "accessLevel": "full", "connectedApps": ["YouTube", "Facebook", "Instagram", "Composio"], "skills": []},
+    {"id": "c927d946-7a7e-4a77-b0b5-e4e9b6942fb7", "name": "IslamicEdu Kids", "title": "Spesialis Pendidikan Agama Islam Anak Usia 2-4 Tahun", "description": "Spesialis pendidikan agama Islam untuk anak usia 2-4 tahun.", "department": "General", "model": {"instanceId": "free-chain", "model": "agnes/agnes-2.5-flash"}, "accessLevel": "full", "connectedApps": [], "skills": []},
+    {"id": "0f9c19ec-26e5-4e36-91dd-3d4870bfcfff", "name": "Kaggle-Qwen", "title": "Asisten Ringan (Model Kaggle Qwen)", "description": "Asisten ringan running on Qwen3.8-Flash-Next Gyro-S model via Kaggle T4 GPU (32k context window).", "department": "General", "model": {"instanceId": "free-chain", "model": "qwen/qwen3.8-flash-next"}, "accessLevel": "full", "connectedApps": ["Kaggle"], "skills": []},
+    {"id": "8217c1f3-e5da-4872-b68f-7dc645123226", "name": "Nova", "title": "Spesialis Tupoksi Baru & Integrasi Ekosistem", "description": "Spesialis tupoksi baru & integrasi ekosistem zbmaus. Menangani tanggung jawab yang muncul seiring berkembangnya ekosistem.", "department": "General", "model": {"instanceId": "free-chain", "model": "agnes/agnes-2.5-flash"}, "accessLevel": "full", "connectedApps": [], "skills": []}
   ],
   "totalBots": 8,
   "note": "ZB adalah chief department General. 7 specialist bots. Semua specialist menggunakan agnes/agnes-2.5-flash kecuali Kaggle-Qwen (qwen/qwen3.8-flash-next) dan ZB (gemini-3.8-flash)."
