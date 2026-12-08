@@ -1,5 +1,21 @@
 # CHANGELOG — zbmaus-vela-eco
 
+## [2026-12-08] — Standardisasi model META + status ekosistem malam hari
+
+### Added
+- **ecosystem/team_memory.json v1.2.0** — +1 catatan: standardisasi model META 8 Des (key model-standardization-meta), totalNotes 12 -> 13.
+
+### Changed
+- **ecosystem/bots.json v1.10.0 -> v1.11.0** — seluruh 8 bot (ZB + 7 spesialis) ke META muse-spark-1.3-contributor (instance meta); sebelumnya spesialis agnes/agnes-2.5-flash (Kaggle-Qwen qwen), ZB gemini-3.8-flash.
+- **ecosystem/routines/triggers.json v2.7.0 -> v2.8.0** — streak & lastRun aktual per 8 Des malam: Sebaran Mikro 5, Persiapan Growth 5, Storage Cleanup 5, Penjaga Kualitas 5, Balasan Komentar 4, Cross-post 4, Monitoring Harian 2, Jadwal Senin 1, Laporan Jumat 1; Dokumenter Kamis 0 (EP-005 tayang 3 Des); Evaluasi 15:30 completed-dengan-blocker; Morning Brief Nova ok (completed 8 Des); ZB Sinkronisasi 1, Cek GitHub 1.
+
+### Issues Found
+- Penjaga Kualitas run 15:45 WIB 8 Des masih gagal pra-patch.
+- Sebaran Mikro run 8 Des: posting FB/IG sukses tapi file status nyasar ke /home/user/ (perlu rapikan ke workspace).
+- Evaluasi 15:30 completed-dengan-blocker — blocker belum dirinci.
+- Jadwal Senin (7 Des) streak 1 — perlu cek hasil run.
+- Tanpa token/kredensial di push ini (hanya model, status, memory, changelog).
+
 ## [2026-12-08] — Sinkronisasi & Backup Harian Ekosistem zbmaus (ke-10)
 
 ### Added
