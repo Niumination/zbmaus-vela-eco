@@ -1,5 +1,25 @@
 # CHANGELOG — zbmaus-vela-eco
 
+## [2026-12-09] — Sinkronisasi & Backup Harian Ekosistem zbmaus (ke-11)
+
+### Changed
+- **ecosystem/bots.json v1.11.0 -> v1.12.0** — 8 bot (ZB + 7 spesialis) tetap META muse-spark-1.3-contributor; timestamp 9 Des 23:00 WIB; ringkasan SOUL/MEMORY rekan terverifikasi 9 Des (YouTubeGrowth, AsnAdmin, Humanoid-Vercel, IslamicEdu, Kaggle-Qwen, Nova).
+- **ecosystem/routines/triggers.json v2.8.0 -> v2.9.0** — 21 routine (tambah instruksi penuh 1a867362 cek Growth 18:00); streak & lastRun aktual 9 Des malam: Sebaran Mikro 6, Storage Cleanup 6, Balasan Komentar 7, Cross-post 7, Persiapan Growth 0 (completed 9 Des), Monitoring Harian 3, Evaluasi 1, Laporan Jumat 1, Jadwal Senin 1, Penjaga Kualitas 0 (completed 9 Des), Dokumenter Kamis 0 (EP-005 tayang 3 Des); ZB Sinkronisasi 3, Cek GitHub 0 (completed 9 Des), Morning Brief Nova 0 (completed 9 Des).
+- **ecosystem/triggers.json v2.10.0 -> v2.11.0** — ringkasan 21 trigger (17 aktif, 4 paused), byBot per bot.
+- **ecosystem/team_memory.json v1.2.0 -> v1.3.0** — +3 catatan (jalur helper console YouTube 8 Des, Nova tupoksi 2 Nov, term zbmaus), totalNotes 13 -> 16.
+- **ecosystem/integrations/connected_apps.json** — inventory text diperbaiki: 7 connected + 4 not_connected + 1 native (sebelumnya tulis 5 aktif).
+- **ecosystem/souls/** — 8 file soul diselaraskan ringkasan 9 Des.
+- **skills** — 5 skill terpasang terverifikasi (omb-bot-creation, omb-ecosystem-sync, omb-routine-incident-response, omb-routine-scheduling, superpowers-workflow); katalog tetap 4 entri inti + run-workflow sistem.
+
+### Issues Found
+- Rutinitas YouTube dari Local VM tetap gagal fetch helper /opt/yt-oauth/ (hanya ada di VPS) — 9 Des: Sebaran Mikro, Storage Cleanup, Balasan Komentar, Cross-post, Monitoring, Evaluasi gagal; Persiapan Growth & Penjaga Kualitas completed (tanpa klaim angka baru).
+- Sinkronisasi 9 Des failureStreak 3 (run 9 Des gagal pra-tulis); Cek GitHub 9 Des completed (30 commit, 9 repo aktif).
+- Eco sebelumnya usang: triggers.json detail 20 routine vs ringkasan 16; team_memory 13 vs 16 team notes; inventory apps minor.
+- Tanpa token/kredensial di push ini (hanya status, memory, souls, changelog).
+
+### Commits
+- eco push: lihat hasil commit.
+
 ## [2026-12-08] — Standardisasi model META + status ekosistem malam hari
 
 ### Added
