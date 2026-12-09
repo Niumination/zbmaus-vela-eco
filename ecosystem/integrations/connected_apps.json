@@ -91,5 +91,5 @@
       "status": "active"
     }
   ],
-  "inventory": "Sinkronisasi 7 Des 2026 — 5 aktif (GitHub, YouTube, Facebook, Instagram, Vercel, Kaggle, BoldSign), 4 non-aktif (Gmail, Calendar, Slack, Notion), 1 native (Data Engine). YouTube via helper OAuth lokal /opt/yt-oauth/ sejak revoke 19 Nov 2026."
+  "inventory": "Sinkronisasi 9 Des 2026 — 7 connected (GitHub, YouTube, Facebook, Instagram, Vercel, Kaggle, BoldSign), 4 not_connected (Gmail, Calendar, Slack, Notion), 1 native (Data Engine). YouTube via helper OAuth lokal /opt/yt-oauth/ sejak revoke 19 Nov 2026."
 }
