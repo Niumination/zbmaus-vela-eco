@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-08T10:25:00Z",
-  "version": "1.2.0",
+  "timestamp": "2026-12-09T15:00:00Z",
+  "version": "1.3.0",
   "notes": [
     {
       "kind": "decision",
@@ -155,7 +155,42 @@
       ],
       "key": "model-standardization-meta",
       "date": "2026-12-08"
+    },
+    {
+      "kind": "term",
+      "name": "Jalur helper console rutinitas YouTube",
+      "detail": "Sejak 8 Des 2026, 7 rutinitas YouTube (Kitab Surgawi) dieksekusi via helper console lokal di VPS: sudo -n python3 /opt/yt-oauth/yt-api.py, tanpa butuh surface computer (Docker/Boat/VM). Streak kegagalan 4-8 Des terjadi pra-patch. Koreksi dari catatan Hermes ZB (koordinator), 8 Des; smoke test channels?mine=true terverifikasi di VPS.",
+      "aliases": [
+        "helper yt-oauth",
+        "yt-api.py",
+        "jalur rutinitas youtube",
+        "patch helper console"
+      ],
+      "key": "jalur-helper-console-youtube",
+      "date": "2026-12-08"
+    },
+    {
+      "kind": "decision",
+      "name": "Nova bot for new duties integration",
+      "detail": "Created bot Nova (Spesialis Tupoksi Baru & Integrasi Ekosistem) in General to handle new duties emerging in zbmaus ecosystem, based on studied patterns from 7 repos: ZimZilla, google/elephant-goldfish-model, aicodeking/leanrea, morluto/rea, multica-ai/andrej-karpathy-skills, NandhaKishorM/laya, ipenywis/laya-ultrafast.",
+      "aliases": [
+        "nova",
+        "tupoksi baru"
+      ],
+      "key": "nova-bot-tupoksi",
+      "date": "2026-11-02"
+    },
+    {
+      "kind": "term",
+      "name": "zbmaus",
+      "detail": "The user OpenMausBot ecosystem is named zbmaus. It consists of bots, routines/triggers, rooms, memory, skills, connected apps, and data tools running on a VPS (maus.abstract.biz.id). The user GitHub account is Niumination with ~150 repos, many relating to this ecosystem.",
+      "aliases": [
+        "ekosistem zbmaus",
+        "omb zbmaus"
+      ],
+      "key": "term-zbmaus",
+      "date": "2026-12-09"
     }
   ],
-  "totalNotes": 13
+  "totalNotes": 16
 }
