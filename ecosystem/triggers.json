@@ -1,17 +1,201 @@
 {
-  "timestamp": "2026-12-08T07:35:00Z",
-  "version": "2.10.0",
-  "totalTriggers": 16,
-  "active": 13,
-  "paused": 3,
+  "timestamp": "2026-12-09T15:00:00Z",
+  "version": "2.11.0",
+  "totalTriggers": 21,
+  "active": 17,
+  "paused": 4,
   "byBot": {
-    "ZB": {"botId": "e0505090-b6ea-4ed4-8cab-2f1b22fe8fd7", "count": 4, "triggers": [{"id": "43f926b2-0ccb-426a-aabe-bf6689fa1454", "kind": "schedule", "name": "Mitigasi limit model zbmaus — peringatan & cek ulang", "enabled": true, "runOn": "maus", "schedule": {"type": "limit_reset", "engine": "opencodeGo", "repeat": "once"}, "failureStreak": 0, "lastRun": null}, {"id": "e4394ce5-cdc6-46ea-8e28-90c33ea70355", "kind": "schedule", "name": "Sinkronisasi & Backup Harian Ekosistem zbmaus", "enabled": true, "runOn": "maus", "schedule": {"type": "cron", "expression": "0 23 * * *", "timeZone": "Asia/Jakarta"}, "continuity": false, "overlap": "skip", "timeoutMinutes": 60, "failureStreak": 6, "lastRun": {"id": "e39507fb-5e7c-41c4-8f80-d4bba4a95f17", "status": "running", "scheduledFor": "2026-12-06T16:00:00.000Z", "startedAt": "2026-12-06T16:00:01.110Z", "finishedAt": null}}, {"id": "a008e49f-c23a-405a-8fa6-29b9818b0774", "kind": "schedule", "name": "Cek perubahan GitHub harian", "enabled": true, "runOn": "maus", "schedule": {"type": "cron", "expression": "0 9 * * *", "timeZone": "Asia/Jakarta"}, "failureStreak": 0, "lastRun": {"id": "ed5c3f50-2eaf-4010-93c0-2c0e2cc67e2b", "status": "completed", "scheduledFor": "2026-12-06T02:00:00.000Z", "startedAt": "2026-12-06T02:00:07.087Z", "finishedAt": "2026-12-06T02:00:59.341Z"}}, {"id": "e0c1a6d9-72a7-4705-a30d-31a2947df0fd", "kind": "schedule", "name": "Keep an eye on my day", "enabled": true, "runOn": "maus", "schedule": {"type": "interval", "everyMinutes": 15, "anchorAt": "2026-10-28T20:04:42.963Z"}, "failureStreak": 0, "lastRun": null}]},
-    "ZbmausHumanoid-Vercel": {"botId": "c3ec552d-e63d-45cd-ba95-ce0f6e95d3f9", "count": 1, "triggers": [{"id": "04522463-b917-4886-9462-f74c9d80b45c", "kind": "webhook", "name": "zbmaus-humanoid live site chat", "enabled": true, "runOn": "maus", "instructions": "Saat pesan masuk dari live site zbmaus-humanoid (zbmaus-humanoid.vercel.app), balas sebagai bot zbmaus-humanoid dalam Bahasa Indonesia, singkat dan membantu, sesuai pesan yang diterima. Gunakan state humanoid jika ada di pesan. Jangan buat pesan berulang; jawab langsung.", "calls": 198, "lastCalledAt": "2026-12-06T12:13:07.978Z", "lastRun": {"id": "972e3a1d-5dfc-426a-ac20-d252da71bd6f", "status": "completed", "scheduledFor": "2026-12-06T12:13:07.978Z", "startedAt": "2026-12-06T12:13:08.016Z", "finishedAt": "2026-12-06T12:13:19.219Z"}}]},
-    "YouTubeGrowth Kitab Surgawi": {"botId": "3bbb857a-0cdc-4849-898b-a135cf3bf78c", "count": 6, "triggers": [{"id": "50bbd507-e526-4f28-ba65-9d1bbba0ac2b", "kind": "schedule", "name": "Sebaran Mikro EP-005 Ibnu Khaldun (1 klip/hari)", "enabled": true, "runOn": "maus", "schedule": {"type": "cron", "expression": "0 13 * * *", "timeZone": "Asia/Jakarta"}, "failureStreak": 3, "lastRun": {"id": "35cbbfc4-c17c-486e-b88e-894aa14f30ec", "status": "failed", "scheduledFor": "2026-12-06T06:00:00.000Z", "startedAt": "2026-12-06T06:00:08.252Z", "finishedAt": "2026-12-06T06:00:21.544Z"}}, {"id": "e766f013-66d8-4afb-a26d-e7e3667152af", "kind": "schedule", "name": "Persiapan Growth Gratis Harian Kitab Surgawi", "enabled": true, "runOn": "maus", "schedule": {"type": "cron", "expression": "0 18 * * *", "timeZone": "Asia/Jakarta"}, "failureStreak": 4, "lastRun": {"id": "dcaf2d59-d03f-4591-92ee-9acf9687b1fd", "status": "failed", "scheduledFor": "2026-12-06T11:00:00.000Z", "startedAt": "2026-12-06T11:00:09.698Z", "finishedAt": "2026-12-06T11:02:27.935Z"}}, {"id": "b2e9a760-67bf-4fe2-9c40-7b7da725a0b4", "kind": "schedule", "name": "Bersih-bersih Storage Produksi (harian 03:00 WIB)", "enabled": true, "runOn": "maus", "schedule": {"type": "cron", "expression": "0 3 * * *", "timeZone": "Asia/Jakarta"}, "timeoutMinutes": 20, "failureStreak": 3, "lastRun": {"id": "e2d93380-5b1e-4652-bdb7-d9f3131ffe1e", "status": "failed", "scheduledFor": "2026-12-05T20:00:00.000Z", "startedAt": "2026-12-05T20:00:05.581Z", "finishedAt": "2026-12-05T20:00:23.567Z"}}, {"id": "e71db9c1-84d6-482a-b40b-e7d193322a78", "kind": "schedule", "name": "Produksi & Publikasi Dokumenter Islami Kitab Surgawi (Kamis 10:00, 8-12 menit)", "enabled": true, "runOn": "maus", "schedule": {"type": "cron", "expression": "0 10 * * 4", "timeZone": "Asia/Jakarta"}, "timeoutMinutes": 240, "failureStreak": 0, "lastRun": {"id": "9fa24a55-c1d8-4a9b-9066-0bddf6f72c41", "status": "completed", "scheduledFor": "2026-12-03T03:00:00.000Z", "startedAt": "2026-12-03T03:00:02.976Z", "finishedAt": "2026-12-03T04:00:39.395Z"}}, {"id": "4fbc7fa4-03ca-4fa1-aec0-5a8025fc8514", "kind": "schedule", "name": "Penjaga Kualitas Kitab Surgawi — review harian", "enabled": true, "runOn": "maus", "schedule": {"type": "cron", "expression": "0 15 * * *", "timeZone": "Asia/Jakarta"}, "continuity": true, "overlap": "skip", "failureStreak": 0, "lastRun": null}, {"id": "5af330ca-15f2-4109-8c97-94e2a1e31d72", "kind": "schedule", "name": "Evaluasi Produksi Harian Kitab Surgawi (15:30 WIB)", "enabled": true, "runOn": "maus", "schedule": {"type": "cron", "expression": "0 15 * * *", "timeZone": "Asia/Jakarta"}, "failureStreak": 0, "lastRun": null}]},
-    "Nova": {"botId": "8217c1f3-e5da-4872-b68f-7dc645123226", "count": 1, "triggers": [{"id": "c80996f3-eead-488a-95ad-0b37a0ec0ef4", "kind": "schedule", "name": "Morning Brief zbmaus", "enabled": true, "runOn": "maus", "schedule": {"type": "weekly", "time": "08:00", "weekdays": ["sunday", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday"]}, "failureStreak": 0, "lastRun": {"id": "42f60388-40c2-4967-9fc9-9bf423fb0f10", "status": "completed", "scheduledFor": "2026-12-07T00:00:00.000Z", "startedAt": "2026-12-07T00:00:05.134Z", "finishedAt": "2026-12-07T00:01:12.612Z"}}]},
-    "AsnAdmin": {"botId": "3f3b907a-297d-4cea-92d2-92c276157470", "count": 0, "triggers": []},
-    "IslamicEdu Kids": {"botId": "c927d946-7a7e-4a77-b0b5-e4e9b6942fb7", "count": 0, "triggers": []},
-    "Kaggle-Qwen": {"botId": "0f9c19ec-26e5-4e36-91dd-3d4870bfcfff", "count": 0, "triggers": []},
-    "Superpowers Engineer": {"botId": "134f49fb-c860-41e9-a45e-13b00c8dac67", "count": 0, "triggers": []}
+    "ZB": {
+      "botId": "e0505090-b6ea-4ed4-8cab-2f1b22fe8fd7",
+      "count": 5,
+      "triggers": [
+        {
+          "id": "e4394ce5-cdc6-46ea-8e28-90c33ea70355",
+          "kind": "schedule",
+          "name": "Sinkronisasi & Backup Harian Ekosistem zbmaus",
+          "enabled": true,
+          "failureStreak": 3,
+          "lastRun": "2026-12-09T16:00:00.000Z (failed)"
+        },
+        {
+          "id": "a008e49f-c23a-405a-8fa6-29b9818b0774",
+          "kind": "schedule",
+          "name": "Cek perubahan GitHub harian",
+          "enabled": true,
+          "failureStreak": 0,
+          "lastRun": "2026-12-09T02:00:00.000Z (completed)"
+        },
+        {
+          "id": "e0c1a6d9-72a7-4705-a30d-31a2947df0fd",
+          "kind": "interval",
+          "name": "Keep an eye on my day",
+          "enabled": true,
+          "failureStreak": 0,
+          "lastRun": null
+        },
+        {
+          "id": "43f926b2-0ccb-426a-aabe-bf6689fa1454",
+          "kind": "limit_reset",
+          "name": "Mitigasi limit model zbmaus — peringatan & cek ulang",
+          "enabled": true,
+          "failureStreak": 0,
+          "lastRun": null
+        },
+        {
+          "id": "1a867362-1808-4d23-aa25-8f810d5429c8",
+          "kind": "schedule",
+          "name": "Cek hasil run Persiapan Growth 18:00 WIB",
+          "enabled": false,
+          "failureStreak": 1,
+          "lastRun": "2026-12-08T11:20:00.000Z (failed)"
+        }
+      ]
+    },
+    "Nova": {
+      "botId": "8217c1f3-e5da-4872-b68f-7dc645123226",
+      "count": 1,
+      "triggers": [
+        {
+          "id": "c80996f3-eead-488a-95ad-0b37a0ec0ef4",
+          "kind": "schedule",
+          "name": "Morning Brief zbmaus",
+          "enabled": true,
+          "failureStreak": 0,
+          "lastRun": "2026-12-09T00:00:00.000Z (completed)"
+        }
+      ]
+    },
+    "ZbmausHumanoid-Vercel": {
+      "botId": "c3ec552d-e63d-45cd-ba95-ce0f6e95d3f9",
+      "count": 1,
+      "triggers": [
+        {
+          "id": "04522463-b917-4886-9462-f74c9d80b45c",
+          "kind": "webhook",
+          "name": "zbmaus-humanoid live site chat",
+          "enabled": true,
+          "failureStreak": 0,
+          "lastRun": "2026-12-08T05:38:30.140Z (completed, 579 calls)"
+        }
+      ]
+    },
+    "YouTubeGrowth Kitab Surgawi": {
+      "botId": "3bbb857a-0cdc-4849-898b-a135cf3bf78c",
+      "count": 14,
+      "triggers": [
+        {
+          "id": "e766f013-66d8-4b21-b4d4-2f3c9e8f1a2b",
+          "kind": "schedule",
+          "name": "Persiapan Growth Gratis Harian Kitab Surgawi",
+          "enabled": true,
+          "failureStreak": 0,
+          "lastRun": "2026-12-09T11:00:00.000Z (completed)"
+        },
+        {
+          "id": "aa2deb00-3e1f-4c8a-9f7b-8e2d1c6a5b9c",
+          "kind": "schedule",
+          "name": "Monitoring & Produksi Postingan Harian Kitab Surgawi",
+          "enabled": true,
+          "failureStreak": 3,
+          "lastRun": "2026-12-09T02:00:00.000Z (failed)"
+        },
+        {
+          "id": "15714d6a-8f2e-4b3c-9a1d-7e6f5c4b3a2d",
+          "kind": "schedule",
+          "name": "Cross-post Kitab Surgawi ke Facebook & Instagram",
+          "enabled": true,
+          "failureStreak": 7,
+          "lastRun": "2026-12-09T14:00:00.000Z (failed)"
+        },
+        {
+          "id": "3bdb8754-9c1e-4f2a-8b6d-5e4f3c2b1a9d",
+          "kind": "schedule",
+          "name": "Balasan Komentar Kitab Surgawi",
+          "enabled": true,
+          "failureStreak": 7,
+          "lastRun": "2026-12-09T13:00:00.000Z (failed)"
+        },
+        {
+          "id": "6a5fd5fa-6aca-4ca5-812c-a8e62d1b8daa",
+          "kind": "schedule",
+          "name": "Evaluasi Kualitas & Peningkatan Mesin Produksi Kitab Surgawi",
+          "enabled": true,
+          "failureStreak": 1,
+          "lastRun": "2026-12-09T08:30:00.000Z (failed)"
+        },
+        {
+          "id": "4fbc7fa4-03ca-4fa1-aec0-5a8025fc8514",
+          "kind": "schedule",
+          "name": "Penjaga Kualitas Kitab Surgawi — review harian",
+          "enabled": true,
+          "failureStreak": 0,
+          "lastRun": "2026-12-09T08:45:00.000Z (completed)"
+        },
+        {
+          "id": "35244f11-7d3e-4b1c-9a8f-6e5d4c3b2a1f",
+          "kind": "schedule",
+          "name": "Laporan Performa Mingguan Kitab Surgawi (YouTube vs Facebook)",
+          "enabled": true,
+          "failureStreak": 1,
+          "lastRun": "2026-12-04T08:00:00.000Z (failed)"
+        },
+        {
+          "id": "61f30e61-c25a-49e9-86bb-7f5cbf3f5296",
+          "kind": "schedule",
+          "name": "Penyusunan Jadwal & Materi Tayang Mingguan Kitab Surgawi",
+          "enabled": true,
+          "failureStreak": 1,
+          "lastRun": "2026-12-07T00:00:00.000Z (failed)"
+        },
+        {
+          "id": "5af330ca-15f2-41f8-8c83-a2cf1dd9e1d6",
+          "kind": "schedule",
+          "name": "Produksi & Publikasi Dokumenter Islami Kitab Surgawi (lama)",
+          "enabled": false,
+          "failureStreak": 0,
+          "lastRun": "2026-11-26T03:00:00.000Z (completed)"
+        },
+        {
+          "id": "2f8d2271-4e3b-4c2a-9f1d-8e7c6b5a4d3e",
+          "kind": "schedule",
+          "name": "Upload EP-003 to YouTube after quota reset",
+          "enabled": false,
+          "failureStreak": 0,
+          "lastRun": null
+        },
+        {
+          "id": "5630e281-9f2e-4c1a-8b6d-7e5f4c3b2a1d",
+          "kind": "schedule",
+          "name": "Kitab Surgawi: tambah Short ke playlist & cek status",
+          "enabled": false,
+          "failureStreak": 0,
+          "lastRun": null
+        },
+        {
+          "id": "b2e9a760-67bf-4fe2-9c40-7b7da725a0b4",
+          "kind": "schedule",
+          "name": "Bersih-bersih Storage Produksi (harian 03:00 WIB)",
+          "enabled": true,
+          "failureStreak": 6,
+          "lastRun": "2026-12-08T20:00:00.000Z (failed)"
+        },
+        {
+          "id": "e71db9c1-84d6-482a-b40b-e7d193322a78",
+          "kind": "schedule",
+          "name": "Produksi & Publikasi Dokumenter Islami Kitab Surgawi (Kamis 10:00, 8-12 menit)",
+          "enabled": true,
+          "failureStreak": 0,
+          "lastRun": "2026-12-03T03:00:00.000Z (completed EP-005)"
+        },
+        {
+          "id": "50bbd507-3c2e-4f1a-9b8d-7e6f5c4b3a2d",
+          "kind": "schedule",
+          "name": "Sebaran Mikro EP-005 Ibnu Khaldun (1 klip/hari)",
+          "enabled": true,
+          "failureStreak": 6,
+          "lastRun": "2026-12-09T06:00:00.000Z (failed, NOTHING NEW)"
+        }
+      ]
+    }
   }
 }
