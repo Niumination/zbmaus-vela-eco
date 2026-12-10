@@ -1,5 +1,25 @@
 # CHANGELOG — zbmaus-vela-eco
 
+## [2026-12-10] — Sinkronisasi & Backup Harian Ekosistem zbmaus (ke-12)
+
+### Changed
+- **ecosystem/bots.json v1.12.0 -> v1.13.0** — 8 bot (ZB + 7 spesialis) tetap META muse-spark-1.3-contributor; timestamp 10 Des 23:00 WIB; ringkasan SOUL/MEMORY rekan terverifikasi 10 Des (AsnAdmin, Humanoid-Vercel, YouTubeGrowth ok; IslamicEdu/Kaggle-Qwen/Superpowers/Nova partial-failed tapi isi dikutip dari pesan terakhir, Nova fetch gagal total).
+- **ecosystem/routines/triggers.json v2.9.0 -> v2.10.0** — 21 routine, streak & lastRun aktual 10 Des: Sebaran Mikro 0 (completed 10 Des), Storage Cleanup 0 (completed 9 Des), Persiapan Growth 1 (failed 10 Des), Dokumenter Kamis 0 (completed EP-006 blocked-helper 10 Des), Penjaga 0 (completed 10 Des), Jadwal Senin 1 (failed 7 Des), Balasan Komentar 0 (completed 10 Des), Evaluasi 0 (completed 10 Des), Laporan Jumat 1 (failed 4 Des), Cross-post 0 (completed NOTHING NEW 10 Des), Monitoring Harian 0 (completed 10 Des); ZB Sinkronisasi 4 (failed 10 Des), Cek GitHub 0 (completed 10 Des), Morning Brief Nova 0 (completed 10 Des).
+- **ecosystem/triggers.json v2.11.0 -> v2.12.0** — ringkasan 21 trigger (17 aktif, 4 paused), byBot per bot.
+- **ecosystem/integrations/connected_apps.json** — inventory bump 10 Des (7 connected, 4 not_connected, 1 native); YouTube via helper /opt/yt-oauth/; Composio akun Niumination aktif.
+- **ecosystem/souls/** — 8 file soul diverifikasi tetap selaras ringkasan 9–10 Des (tanpa perubahan).
+- **skills** — 5 skill terpasang terverifikasi (omb-bot-creation, omb-ecosystem-sync, omb-routine-incident-response, omb-routine-scheduling, superpowers-workflow).
+
+### Issues Found
+- Helper /opt/yt-oauth/ tidak ada di Local VM (isi /opt cuma venv) — semua routine YouTube yang butuh helper jalan degraded/pre-flight dari VM; VPS tetap jalur resmi.
+- Persiapan Growth 10 Des failed pasca-run (file di sub/, RENCANA & laporan harian tidak ada di VM).
+- Sinkronisasi 10 Des failureStreak 4 (run 10 Des gagal pra-tulis); Cek GitHub 10 Des completed (100 repo, 7 aktif).
+- Consult 10 Des: 3 ok (AsnAdmin, Humanoid-Vercel, YouTubeGrowth), 3 partial (IslamicEdu, Kaggle-Qwen, Superpowers — tool error tapi isi tersedia), 1 failed (Nova — fetch gagal).
+- Tanpa token/kredensial di push ini (hanya status, memory, souls, changelog).
+
+### Commits
+- eco push: lihat hasil commit.
+
 ## [2026-12-09] — Sinkronisasi & Backup Harian Ekosistem zbmaus (ke-11)
 
 ### Changed
