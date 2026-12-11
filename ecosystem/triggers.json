@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-10T15:00:00Z",
-  "version": "2.12.0",
+  "timestamp": "2026-12-11T15:00:00Z",
+  "version": "2.13.0",
   "totalTriggers": 21,
   "active": 17,
   "paused": 4,
@@ -14,8 +14,8 @@
           "kind": "schedule",
           "name": "Sinkronisasi & Backup Harian Ekosistem zbmaus",
           "enabled": true,
-          "failureStreak": 4,
-          "lastRun": "2026-12-10T16:00:00.000Z (failed)"
+          "failureStreak": 5,
+          "lastRun": "2026-12-11T16:00:00.000Z (failed)"
         },
         {
           "id": "a008e49f-c23a-405a-8fa6-29b9818b0774",
@@ -23,7 +23,7 @@
           "name": "Cek perubahan GitHub harian",
           "enabled": true,
           "failureStreak": 0,
-          "lastRun": "2026-12-10T02:00:00.000Z (completed)"
+          "lastRun": "2026-12-11T02:00:00.000Z (completed)"
         },
         {
           "id": "e0c1a6d9-72a7-4705-a30d-31a2947df0fd",
@@ -61,7 +61,7 @@
           "name": "Morning Brief zbmaus",
           "enabled": true,
           "failureStreak": 0,
-          "lastRun": "2026-12-09T00:00:00.000Z (completed)"
+          "lastRun": "2026-12-11T00:00:00.000Z (completed)"
         }
       ]
     },
@@ -88,40 +88,40 @@
           "kind": "schedule",
           "name": "Persiapan Growth Gratis Harian Kitab Surgawi",
           "enabled": true,
-          "failureStreak": 1,
-          "lastRun": "2026-12-10T11:00:00.000Z (failed)"
+          "failureStreak": 2,
+          "lastRun": "2026-12-11T11:00:00.000Z (failed)"
         },
         {
           "id": "aa2deb00-3e1f-4c8a-9f7b-8e2d1c6a5b9c",
           "kind": "schedule",
           "name": "Monitoring & Produksi Postingan Harian Kitab Surgawi",
           "enabled": true,
-          "failureStreak": 3,
-          "lastRun": "2026-12-09T02:00:00.000Z (failed)"
+          "failureStreak": 1,
+          "lastRun": "2026-12-11T02:00:00.000Z (failed)"
         },
         {
           "id": "15714d6a-8f2e-4b3c-9a1d-7e6f5c4b3a2d",
           "kind": "schedule",
           "name": "Cross-post Kitab Surgawi ke Facebook & Instagram",
           "enabled": true,
-          "failureStreak": 7,
-          "lastRun": "2026-12-09T14:00:00.000Z (failed)"
+          "failureStreak": 0,
+          "lastRun": "2026-12-11T14:00:00.000Z (completed)"
         },
         {
           "id": "3bdb8754-9c1e-4f2a-8b6d-5e4f3c2b1a9d",
           "kind": "schedule",
           "name": "Balasan Komentar Kitab Surgawi",
           "enabled": true,
-          "failureStreak": 7,
-          "lastRun": "2026-12-09T13:00:00.000Z (failed)"
+          "failureStreak": 0,
+          "lastRun": "2026-12-11T13:00:00.000Z (completed)"
         },
         {
           "id": "6a5fd5fa-6aca-4ca5-812c-a8e62d1b8daa",
           "kind": "schedule",
           "name": "Evaluasi Kualitas & Peningkatan Mesin Produksi Kitab Surgawi",
           "enabled": true,
-          "failureStreak": 1,
-          "lastRun": "2026-12-09T08:30:00.000Z (failed)"
+          "failureStreak": 0,
+          "lastRun": "2026-12-11T08:30:00.000Z (completed)"
         },
         {
           "id": "4fbc7fa4-03ca-4fa1-aec0-5a8025fc8514",
@@ -129,15 +129,15 @@
           "name": "Penjaga Kualitas Kitab Surgawi — review harian",
           "enabled": true,
           "failureStreak": 0,
-          "lastRun": "2026-12-09T08:45:00.000Z (completed)"
+          "lastRun": "2026-12-11T08:45:00.000Z (completed)"
         },
         {
           "id": "35244f11-7d3e-4b1c-9a8f-6e5d4c3b2a1f",
           "kind": "schedule",
           "name": "Laporan Performa Mingguan Kitab Surgawi (YouTube vs Facebook)",
           "enabled": true,
-          "failureStreak": 1,
-          "lastRun": "2026-12-04T08:00:00.000Z (failed)"
+          "failureStreak": 0,
+          "lastRun": "2026-12-11T08:00:00.000Z (completed)"
         },
         {
           "id": "61f30e61-c25a-49e9-86bb-7f5cbf3f5296",

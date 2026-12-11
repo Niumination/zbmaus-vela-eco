@@ -1,5 +1,26 @@
 # CHANGELOG — zbmaus-vela-eco
 
+## [2026-12-11] — Sinkronisasi & Backup Harian Ekosistem zbmaus (ke-13)
+
+### Changed
+- **ecosystem/bots.json v1.13.0 -> v1.14.0** — 8 bot tetap META muse-spark-1.3-contributor; deskripsi diperkaya dari consult 11 Des (AsnAdmin gate+tooling, Humanoid webhook 579 calls, YouTubeGrowth engine-v3/QC/edge/helper, IslamicEdu ringkas 2-4 th, Kaggle-Qwen T4/32k, Nova Morning Brief, Superpowers alur TDD). Souls selaras.
+- **ecosystem/routines/triggers.json v2.10.0 -> v2.11.0** — 21 routine, streak & lastRun aktual 11 Des: Sebaran Mikro 0 (completed 11 Des), Storage Cleanup 0 (completed 10 Des), Persiapan Growth 2 (failed 11 Des — file di sub/, RENCANA hilang), Dokumenter Kamis 0 (completed EP-006 blocked-helper 10 Des), Penjaga 0 (completed 11 Des), Jadwal Senin 1 (failed 7 Des), Balasan Komentar 0 (completed 11 Des), Evaluasi 0 (completed 11 Des), Laporan Jumat 0 (completed 11 Des), Cross-post 0 (completed NOTHING NEW 11 Des), Monitoring Harian 1 (failed 11 Des — paket siap, upload menunggu VPS); ZB Sinkronisasi 5 (failed 11 Des), Cek GitHub 0 (completed 11 Des — 100 repo, 16 aktif), Morning Brief Nova 0 (completed 11 Des).
+- **ecosystem/triggers.json v2.12.0 -> v2.13.0** — ringkasan 21 trigger (17 aktif, 4 paused), byBot per bot, streak 11 Des.
+- **ecosystem/integrations/connected_apps.json** — inventory bump 11 Des (7 connected, 4 not_connected, 1 native); YouTube via helper /opt/yt-oauth/; Composio akun Niumination aktif.
+- **ecosystem/souls/** — 8 file soul diperbarui ringkas dari consult 11 Des (tanpa kredensial).
+- **ecosystem/skills.json v1.0.0 -> v1.1.0** — 5 skill enabled terverifikasi live (omb-bot-creation, omb-ecosystem-sync, omb-routine-incident-response, omb-routine-scheduling, superpowers-workflow); katalog lama tulis 3.
+- **ecosystem/team_memory.json v1.3.0 -> v1.3.1** — 16 catatan tetap current (timestamp 11 Des).
+
+### Issues Found
+- Helper /opt/yt-oauth/ tidak ada di Local VM (isi /opt cuma venv + sub growth/Short) — routine YouTube jalan degraded/pre-flight dari VM; VPS tetap jalur resmi.
+- Persiapan Growth & Monitoring Harian 11 Des failed pasca-run (file di sub/, bukan path routine) — perlu sinkron path workspace.
+- Consult 11 Des: 5 ok (AsnAdmin, Humanoid-Vercel, YouTubeGrowth, Kaggle-Qwen, Nova), 2 partial-failed dengan isi dikutip (IslamicEdu, Superpowers).
+- Tanpa token/kredensial di push ini (hanya status, memory, souls, changelog).
+
+### Commits
+- eco push: lihat hasil commit.
+
+
 ## [2026-12-10] — Sinkronisasi & Backup Harian Ekosistem zbmaus (ke-12)
 
 ### Changed

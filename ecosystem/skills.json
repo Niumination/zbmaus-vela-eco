@@ -1,22 +1,32 @@
 {
-  "timestamp": "2026-12-06T07:35:00Z",
-  "version": "1.0.0",
+  "timestamp": "2026-12-11T15:00:00Z",
+  "version": "1.1.0",
   "skills": [
     {
+      "name": "omb-bot-creation",
+      "description": "Pembuatan & pengelolaan bot spesialis (create/update).",
+      "enabled": true
+    },
+    {
       "name": "omb-ecosystem-sync",
-      "description": "Sinkronisasi & backup harian seluruh ekosistem zbmaus ke GitHub (repo eco & secrets). Termasuk inventaris bot, trigger, team memory, skill, connected apps, repo, dan mesin produksi.",
+      "description": "Sinkronisasi & backup harian seluruh ekosistem zbmaus ke GitHub (repo eco & secrets).",
+      "enabled": true
+    },
+    {
+      "name": "omb-routine-incident-response",
+      "description": "Penanganan insiden & retry routine yang gagal.",
       "enabled": true
     },
     {
       "name": "omb-routine-scheduling",
-      "description": "Manajemen jadwal rutinitas (cron, interval, limit_reset, app_event, webhook) untuk semua bot di ekosistem zbmaus. Termasuk pembuatan, update, pause, resume, delete, dan monitoring kegagalan.",
+      "description": "Manajemen jadwal rutinitas (cron, interval, limit_reset, webhook).",
       "enabled": true
     },
     {
       "name": "superpowers-workflow",
-      "description": "Metodologi engineering Superpowers (obra/superpowers v7.0.2) yang diadopsi sebagai standar tim General. Alur: brainstorm → worktree → rencana 2-5 menit dengan tes pasti → TDD RED-GREEN-REFACTOR → subagent review → verifikasi sebelum klaim selesai.",
+      "description": "Metodologi engineering Superpowers obra/superpowers v7.0.2: brainstorm→worktree→rencana→TDD→review→verifikasi.",
       "enabled": true
     }
   ],
-  "totalSkills": 3
+  "totalSkills": 5
 }
