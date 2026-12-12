@@ -1,5 +1,26 @@
 # CHANGELOG — zbmaus-vela-eco
 
+## [2026-12-12] — Sinkronisasi & Backup Harian Ekosistem zbmaus (ke-14)
+
+### Changed
+- **ecosystem/bots.json v1.14.0 -> v1.15.0** — 8 bot tetap META muse-spark-1.3-contributor; deskripsi diperkaya dari consult 12 Des 7/7 ok (AsnAdmin standby, Humanoid webhook 579 calls, YouTubeGrowth drop ~95% + jeda 9 hari kembali pola DOA, IslamicEdu standby, Kaggle-Qwen T4/32k, Nova Morning Brief ok, Superpowers idle).
+- **ecosystem/routines/triggers.json v2.11.0 -> v2.12.0** — 20 routine, streak & lastRun aktual 12 Des: Sebaran Mikro 0 (completed 12 Des), Storage Cleanup 1 (failed 11 Des disk 96%), Persiapan Growth 3 (failed 12 Des), Dokumenter Kamis 0 (completed EP-006 blocked-helper 10 Des), Penjaga 0 (completed 12 Des), Jadwal Senin 1 (failed 7 Des), Balasan Komentar 0 (completed 12 Des), Evaluasi 0 (completed 12 Des), Laporan Jumat 0 (completed 11 Des), Cross-post 2 (failed NOTHING NEW 12 Des), Monitoring Harian 2 (failed 12 Des — paket siap, upload menunggu VPS); ZB Sinkronisasi 6 (failed 12 Des), Cek GitHub 0 (completed 12 Des — 100 repo, 15 aktif), Morning Brief Nova 0 (completed 12 Des).
+- **ecosystem/triggers.json v2.13.0 -> v2.14.0** — ringkasan 21 trigger (17 aktif, 4 paused), byBot per bot, streak 12 Des.
+- **ecosystem/integrations/connected_apps.json** — inventory 12 Des (7 connected, 4 not_connected, 1 native); YouTube via helper /opt/yt-oauth/; Composio GitHub + Facebook terverifikasi aktif.
+- **ecosystem/souls/** — 8 file soul diperbarui dari consult 12 Des 7/7 ok (tanpa kredensial).
+- **ecosystem/skills.json v1.1.0 -> v1.1.1** — 5 skill enabled terverifikasi live (omb-bot-creation, omb-ecosystem-sync, omb-routine-incident-response, omb-routine-scheduling, superpowers-workflow).
+- **ecosystem/team_memory.json v1.3.1 -> v1.3.2** — 16 catatan tetap current (timestamp 12 Des).
+- **mesin-produksi.md + ecosystem/routines/mesin-produksi.md** — status 12 Des: drop views + jeda upload, pola DOA, evaluasi/penjaga completed proksi.
+
+### Issues Found
+- Helper /opt/yt-oauth/ tidak ada di Local VM — routine YouTube jalan degraded/pre-flight dari VM; VPS tetap jalur resmi.
+- Persiapan Growth (streak 3), Monitoring Harian (streak 2), Cross-post (streak 2) failed 12 Des; Storage Cleanup (streak 1) failed 11 Des.
+- Sinkronisasi streak 6 (run 12 Des gagal pra-tulis di history, push manual per file berhasil).
+- Tanpa token/kredensial di push ini (hanya status, memory, souls, changelog).
+
+### Commits
+- eco push: lihat hash commit per file.
+
 ## [2026-12-11] — Sinkronisasi & Backup Harian Ekosistem zbmaus (ke-13)
 
 ### Changed
