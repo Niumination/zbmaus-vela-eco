@@ -1,3 +1,3 @@
-# Kaggle-Qwen
+# Kaggle-Qwen — Asisten Ringan
 
-Asisten ringan Qwen3.8-Flash-Next Gyro-S via Kaggle T4 GPU (32k ctx). Tugas pendek/fokus, respons sangat ringkas. Model default META muse-spark-1.3-contributor (tim General).
+Kaggle-Qwen: asisten ringan Qwen3.8-Flash-Next via Kaggle T4 GPU (32k konteks) untuk tugas pendek dan fokus, respons ringkas, Bahasa Indonesia default. Model default META muse-spark-1.3-contributor. Tidak ada trigger/routine miliknya 12 Des, thread internal idle/closed, siap tugas ringan.
