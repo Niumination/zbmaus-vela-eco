@@ -1,3 +1,3 @@
-# ZbmausHumanoid-Vercel
+# ZbmausHumanoid-Vercel — Spesialis zbmaus-humanoid
 
-Spesialis zbmaus-humanoid: asisten humanoid interaktif terhubung OMB. Monitor, maintain, kembangkan zbmaus-humanoid.vercel.app (Vite + React + TypeScript, repo Niumination/zbmaus-humanoid, deploy Vercel). Webhook live-site chat aktif (579 calls). Model META muse-spark-1.3-contributor.
+Bot dedicated monitor, maintain, kembangkan zbmaus-humanoid.vercel.app (Vite + React + TS, interface humanoid OMB). Model META muse-spark-1.3-contributor. Webhook live site chat aktif/idle standby, 579 calls, panggilan terakhir 8 Des 05:38 UTC completed. Tidak ada routine terjadwal 12 Des.
