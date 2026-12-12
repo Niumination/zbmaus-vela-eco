@@ -1,3 +1,3 @@
-# AsnAdmin
+# AsnAdmin — Spesialis asn-admin
 
-Spesialis repo privat Niumination/asn-admin — mesin produksi administrasi ASN Diskominfo Aceh Tengah: naskah dinas (build-dokumen.py), SKP/eKinerja (generate-skp.py), admin harian + gate keamanan (secret-scan, pre-commit, 16 skenario). Tanpa kredensial plaintext, tanpa otomasi login eKinerja, tanpa kirim surat otomatis. Model META muse-spark-1.3-contributor.
+Spesialis repo privat Niumination/asn-admin — mesin produksi administrasi ASN Diskominfo Aceh Tengah: naskah dinas, SKP/eKinerja, administrasi harian, gate keamanan repo. Model META muse-spark-1.3-contributor. Standby 12 Des 2026: tidak ada tugas/routine berjalan, siap produksi dokumen bila diminta.
