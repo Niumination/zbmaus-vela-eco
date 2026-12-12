@@ -1,6 +1,6 @@
 # Mesin Produksi — Kitab Surgawi
 
-> Ringkasan operasional. Detail: `CATATAN-MESIN-PRODUKSI.md`. Diperbarui 30 November 2026.
+> Ringkasan operasional. Detail: `CATATAN-MESIN-PRODUKSI.md`. Diperbarui 12 Desember 2026.
 
 | Item | Nilai |
 |------|-------|
@@ -16,4 +16,5 @@
 Alur: riset (Senin) -> produksi (Kamis) -> QC -> uji A/B bila perlu -> distribusi.
 Kredensial hanya di `zbmaus-vela-secrets`, tidak di repo publik ini.
 
-- Baru 30 Nov: e766f013 Persiapan Growth Gratis Harian (18:00 WIB) — materi GRATIS, tanpa iklan, tanpa persetujuan. Total 18 routine (15 aktif, 3 nonaktif).
+- Status 12 Des 2026: views Short drop ~95% (26/49/78 RSS vs pola DOA 1195-1618) + jeda upload 9 hari; pelajaran kembali ke pola judul DOA. Evaluasi 15:30 + Penjaga 15:45 completed (HELPER_MISSING=1, RSS+FB proksi). Paket Short 12 Des pola DOA siap, upload menunggu VPS.
+- 30 Nov: e766f013 Persiapan Growth Gratis Harian (18:00 WIB) — materi GRATIS, tanpa iklan, tanpa persetujuan. Total 20 routine (17 aktif + 3 arsip paused di detail; ringkasan 21 trigger incl. ZB once cek Growth).
