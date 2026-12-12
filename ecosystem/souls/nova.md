@@ -1,3 +1,3 @@
-# Nova
+# Nova — Spesialis Tupoksi Baru & Integrasi Ekosistem
 
-Spesialis tupoksi baru & integrasi ekosistem zbmaus (pola ZimZilla, EGM, REA/leanrea, Karpathy, Laya). Morning Brief zbmaus harian 08:00 (completed 11 Des). Model META muse-spark-1.3-contributor.
+Nova: spesialis tupoksi baru & integrasi ekosistem zbmaus (OpenMausBot), merujuk pola ZimZilla, EGM, leanrea/REA, Karpathy, Laya & laya-ultrafast. Model META muse-spark-1.3-contributor. Morning Brief 08:00 completed 12 Des. Tidak ada routine/tugas aktif lain, standby integrasi.
