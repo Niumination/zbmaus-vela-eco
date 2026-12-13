@@ -1,5 +1,26 @@
 # CHANGELOG — zbmaus-vela-eco
 
+
+## [2026-12-13] — Sinkronisasi & Backup Harian Ekosistem zbmaus (ke-15)
+
+### Changed
+- **ecosystem/bots.json v1.15.0 -> v1.16.0** — 8 bot tetap META muse-spark-1.3-contributor; deskripsi diperkaya dari consult 13 Des (4/7 ok penuh + 3/7 partial provider_error tapi ringkasan publik diterima).
+- **ecosystem/routines/triggers.json v2.12.0 -> v2.13.0** — 20 routine, streak & lastRun aktual 13 Des: Sinkronisasi 7 (failed 13 Des), Persiapan Growth 4 (failed 13 Des), Storage 2 (failed 12 Des disk 94%), Monitoring 2, Cross-post 2, Sebaran Mikro 0 (completed 13 Des), Penjaga 0 (completed 13 Des), Cek GitHub 0 (completed 13 Des — 100 repo, 15 aktif), Morning Brief Nova 0 (completed 13 Des).
+- **ecosystem/triggers.json v2.14.0 -> v2.15.0** — ringkasan 21 trigger (17 aktif, 4 paused), byBot per bot, streak 13 Des.
+- **ecosystem/team_memory.json v1.3.2 -> v1.3.3** — 16 catatan tetap current (timestamp 13 Des).
+- **ecosystem/skills.json v1.1.1** — 5 skill enabled terverifikasi live (omb-bot-creation, omb-ecosystem-sync, omb-routine-incident-response, omb-routine-scheduling, superpowers-workflow).
+- **mesin-produksi.md** — status 13 Des: Paket Short 13 Des siap di Local VM; helper /opt/yt-oauth/ tidak ada di VM, VPS jalur resmi.
+
+### Issues Found
+- Helper /opt/yt-oauth/ tidak ada di Local VM — routine YouTube jalan degraded/pre-flight dari VM; VPS tetap jalur resmi.
+- Persiapan Growth (streak 4), Sinkronisasi (streak 7), Storage Cleanup (streak 2), Monitoring/Cross-post (streak 2) — perlu perhatian VPS/host.
+- Consult 13 Des: IslamicEdu, Kaggle-Qwen, Superpowers partial provider_error; ringkasan publik tetap tercatat.
+- Tanpa token/kredensial di push ini (hanya status, memory, souls, changelog).
+
+### Commits
+- eco push: lihat hash commit per file.
+
+
 ## [2026-12-12] — Sinkronisasi & Backup Harian Ekosistem zbmaus (ke-14)
 
 ### Changed
