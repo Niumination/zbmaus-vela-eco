@@ -1,5 +1,25 @@
 # CHANGELOG — zbmaus-vela-eco
 
+## [2026-12-14] — Sinkronisasi & Backup Harian Ekosistem zbmaus (ke-16)
+
+### Changed
+- **ecosystem/bots.json v1.16.0 -> v1.17.0** — 8 bot tetap META muse-spark-1.3-contributor; status 14 Des terverifikasi live via list_bots (7/7 dapat dihubungi); Nova Morning Brief completed (stabil).
+- **ecosystem/routines/triggers.json v2.13.0 -> v2.14.0** — 21 routine, streak & lastRun aktual 14 Des: Sinkronisasi 7 (running 14 Des), Cek GitHub 0 (completed 14 Des — 100 repo, 11 aktif 24 jam), Persiapan Growth 0 (completed 14 Des — file growth-gratis-harian-2026-12-14), Sebaran Mikro 1 (failed 14 Des Meta 503), Penjaga 0 (completed 14 Des), Jadwal Senin 2 (failed 14 Des rencana parsial), Storage 0 (completed 13 Des disk 94%), Morning Brief Nova 0 (completed 14 Des).
+- **ecosystem/triggers.json v2.15.0 -> v2.16.0** — ringkasan 21 trigger (17 aktif, 4 paused), byBot per bot, streak 14 Des.
+- **ecosystem/team_memory.json v1.3.3 -> v1.3.4** — 16 catatan tetap current (timestamp 14 Des).
+- **ecosystem/skills.json v1.1.1 -> v1.1.2** — 5 skill enabled terverifikasi live (omb-bot-creation, omb-ecosystem-sync, omb-routine-incident-response, omb-routine-scheduling, superpowers-workflow).
+- **mesin-produksi.md** — status 14 Des: Growth 14 Des completed di Local VM; helper /opt/yt-oauth/ tidak ada di VM, VPS jalur resmi; Sebaran Mikro gagal Meta 503.
+
+### Issues Found
+- Helper /opt/yt-oauth/ tidak ada di Local VM — routine YouTube jalan degraded/pre-flight dari VM; VPS tetap jalur resmi.
+- Sebaran Mikro (streak 1, Meta 503), Jadwal Senin (streak 2), sinkronisasi streak 7 — perlu perhatian VPS/host.
+- Tanpa token/kredensial di push ini (hanya status, memory, souls, changelog).
+
+### Commits
+- eco push: lihat hash commit per file.
+
+
+
 
 ## [2026-12-13] — Sinkronisasi & Backup Harian Ekosistem zbmaus (ke-15)
 
