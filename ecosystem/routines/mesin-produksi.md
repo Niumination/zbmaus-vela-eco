@@ -1,6 +1,6 @@
 # Mesin Produksi — Kitab Surgawi (routines)
 
-> Ringkasan operasional routines. Diperbarui 12 Desember 2026.
+> Ringkasan operasional routines. Diperbarui 14 Desember 2026.
 
 | Item | Nilai |
 |------|-------|
@@ -17,3 +17,5 @@
 | Growth 18:00 | `e766f013` — materi gratis, tanpa iklan |
 
 YouTube via helper OAuth lokal /opt/yt-oauth/ (Composio revoked 403). Tanpa kredensial di repo publik.
+
+- Status 14 Des: Growth completed, Sebaran Mikro failed (Meta 503), Jadwal Senin failed (parsial), Penjaga completed (cek VPS), Storage completed 13 Des (disk 94%).
