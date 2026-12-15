@@ -20,3 +20,5 @@ Kredensial hanya di `zbmaus-vela-secrets`, tidak di repo publik ini.
 - 30 Nov: e766f013 Persiapan Growth Gratis Harian (18:00 WIB) — materi GRATIS, tanpa iklan, tanpa persetujuan. Total 20 routine (17 aktif + 3 arsip paused di detail; ringkasan 21 trigger incl. ZB once cek Growth).
 
 - Status 14 Des 2026: Persiapan Growth completed (file growth-gratis-harian-2026-12-14 di Local VM); Sebaran Mikro failed (Meta HTTP 503); Jadwal Senin failed (rencana parsial tersimpan, cek VPS); Penjaga completed (cek VPS); Cek GitHub completed (100 repo, 11 aktif); helper /opt/yt-oauth/ tidak ada di VM, VPS jalur resmi.
+
+- Status 15 Des 2026: Persiapan Growth completed (file growth-gratis-harian-2026-12-15 di Local VM); paket Short 15 Des DEGRADED sub/paket-short-2026-12-15.md (Istighfar 100x, upload menunggu VPS); Cross-post NOTHING NEW completed; Penjaga + Evaluasi completed (HELPER_MISSING=1, RSS+FB proksi); Sebaran Mikro completed pre-flight (paket mikro tidak ada di VM); Balasan Komentar completed; helper /opt/yt-oauth/ tidak ada di VM, VPS jalur resmi.
