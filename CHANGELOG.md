@@ -1,22 +1,23 @@
-# CHANGELOG — zbmaus-vela-eco
-
 ## [2026-12-15] — Sinkronisasi & Backup Harian Ekosistem zbmaus (ke-17)
 
 ### Changed
-- **ecosystem/bots.json v1.17.0 -> v1.18.0** — 8 bot tetap META muse-spark-1.3-contributor; status 15 Des terverifikasi live via list_bots (7/7 dapat dihubungi); Nova Morning Brief completed (stabil).
-- **ecosystem/routines/triggers.json v2.14.0 -> v2.15.0** — 21 routine, streak & lastRun aktual 15 Des: Sinkronisasi 8 (running 15 Des), Cek GitHub 0 (completed 15 Des — 100 repo, 11 aktif 24 jam), Persiapan Growth 0 (completed 15 Des — file growth-gratis-harian-2026-12-15), Monitoring 1 (failed 15 Des DEGRADED paket siap sub/paket-short-2026-12-15.md), Cross-post 0 (completed 15 Des NOTHING NEW), Balasan Komentar 0 (completed 15 Des — tidak ada yang perlu dibalas), Evaluasi 0 (completed 15 Des RSS+FB proksi), Penjaga 0 (completed 15 Des), Sebaran Mikro 0 (completed 15 Des pre-flight), Storage 1 (failed 14 Des disk 88%), Jadwal Senin 2 (failed 14 Des), Morning Brief Nova 0 (completed 15 Des).
+- **ecosystem/bots.json v1.17.0 -> v1.18.0** — 8 bot tetap META muse-spark-1.3-contributor; status 15 Des live via list_bots (7/7 dapat dihubungi); YouTubeGrowth deskripsi dimutakhirkan ke status 15 Des (Growth/Monitoring/Cross-post/Balasan/Evaluasi/Penjaga/Sebaran Mikro completed, Jadwal Senin failed streak 3, Storage failed streak 1 disk 88%).
+- **ecosystem/routines/triggers.json v2.15.0 -> v2.16.0** — 21 routine, streak & lastRun aktual 15 Des: Sinkronisasi 9 (running 15 Des), Cek GitHub 0 (completed 15 Des — 100 repo, 9 aktif 24 jam), Growth 0 (completed 15 Des — file growth-gratis-harian-2026-12-15), Monitoring 1 (failed DEGRADED paket siap), Cross-post 2 (completed), Balasan 0 (completed — tidak ada yang perlu dibalas), Evaluasi 0 (completed RSS+FB), Penjaga 0 (completed cek VPS), Laporan Jumat 0 (completed 11 Des), Jadwal Senin 3 (failed parsial), Storage 1 (failed disk 88%), Dokumenter Kamis 0 (completed EP-006 blocked-helper 10 Des), Sebaran Mikro 0 (completed pre-flight STOP), Morning Brief Nova 0 (completed 15 Des).
 - **ecosystem/triggers.json v2.16.0 -> v2.17.0** — ringkasan 21 trigger (17 aktif, 4 paused), byBot per bot, streak 15 Des.
 - **ecosystem/team_memory.json v1.3.4 -> v1.3.5** — 16 catatan tetap current (timestamp 15 Des).
 - **ecosystem/skills.json v1.1.2 -> v1.1.3** — 5 skill enabled terverifikasi live (omb-bot-creation, omb-ecosystem-sync, omb-routine-incident-response, omb-routine-scheduling, superpowers-workflow).
-- **mesin-produksi.md** — status 15 Des: Growth completed di Local VM; paket short 15 Des DEGRADED (upload menunggu VPS); helper /opt/yt-oauth/ tidak ada di VM, VPS jalur resmi.
+- **mesin-produksi.md** — status 15 Des: Growth completed di Local VM; Monitoring DEGRADED paket siap; helper /opt/yt-oauth/ tidak ada di VM, VPS jalur resmi; Sebaran Mikro pre-flight STOP; Storage disk 88%.
 
 ### Issues Found
+- Consult 7 bot gagal (provider_error/timeout) — inventarisasi mandiri dari sisi ZB + data trigger live; SOUL/MEMORY tiap bot tidak bisa diverifikasi ulang malam ini.
 - Helper /opt/yt-oauth/ tidak ada di Local VM — routine YouTube jalan degraded/pre-flight dari VM; VPS tetap jalur resmi.
-- Monitoring (streak 1, DEGRADED), Storage (streak 1, disk 88%), Jadwal Senin (streak 2), sinkronisasi streak 8 — perlu perhatian VPS/host.
+- Jadwal Senin streak 3, Cross-post streak 2, sinkronisasi streak 9, Storage disk 88% — perlu perhatian VPS/host.
 - Tanpa token/kredensial di push ini (hanya status, memory, souls, changelog).
 
 ### Commits
 - eco push: lihat hash commit per file.
+
+# CHANGELOG — zbmaus-vela-eco
 
 ## [2026-12-14] — Sinkronisasi & Backup Harian Ekosistem zbmaus (ke-16)
 

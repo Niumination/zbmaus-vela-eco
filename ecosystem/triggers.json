@@ -14,7 +14,7 @@
           "kind": "schedule",
           "name": "Sinkronisasi & Backup Harian Ekosistem zbmaus",
           "enabled": true,
-          "failureStreak": 8,
+          "failureStreak": 9,
           "lastRun": "2026-12-15T16:00:00.000Z (running)"
         },
         {
@@ -23,7 +23,7 @@
           "name": "Cek perubahan GitHub harian",
           "enabled": true,
           "failureStreak": 0,
-          "lastRun": "2026-12-15T02:00:00.000Z (completed — 100 repo, 11 aktif 24 jam)"
+          "lastRun": "2026-12-15T02:00:00.000Z (completed — 100 repo, 9 aktif 24 jam)"
         },
         {
           "id": "e0c1a6d9-72a7-4705-a30d-31a2947df0fd",
@@ -61,7 +61,7 @@
           "name": "Morning Brief zbmaus",
           "enabled": true,
           "failureStreak": 0,
-          "lastRun": "2026-12-15T00:00:00.000Z (completed — stabil, prioritas sinkronisasi 23:00 WIB)"
+          "lastRun": "2026-12-15T01:00:00.000Z (completed — perlu perhatian runtime, prioritas sinkronisasi 23:00 WIB)"
         }
       ]
     },
@@ -104,8 +104,8 @@
           "kind": "schedule",
           "name": "Cross-post Kitab Surgawi ke Facebook & Instagram",
           "enabled": true,
-          "failureStreak": 0,
-          "lastRun": "2026-12-15T14:00:00.000Z (completed — NOTHING NEW)"
+          "failureStreak": 2,
+          "lastRun": "2026-12-15T14:00:00.000Z (completed)"
         },
         {
           "id": "3bdb8754-9c1e-4f2a-8b6d-5e4f3c2b1a9d",
@@ -121,7 +121,7 @@
           "name": "Evaluasi Kualitas & Peningkatan Mesin Produksi Kitab Surgawi",
           "enabled": true,
           "failureStreak": 0,
-          "lastRun": "2026-12-15T08:30:00.000Z (completed — RSS+FB, angka YT tidak terverifikasi)"
+          "lastRun": "2026-12-15T08:30:00.000Z (completed — RSS+FB proksi)"
         },
         {
           "id": "4fbc7fa4-03ca-4fa1-aec0-5a8025fc8514",
@@ -144,8 +144,8 @@
           "kind": "schedule",
           "name": "Penyusunan Jadwal & Materi Tayang Mingguan Kitab Surgawi",
           "enabled": true,
-          "failureStreak": 2,
-          "lastRun": "2026-12-14T00:00:00.000Z (failed — rencana parsial)"
+          "failureStreak": 3,
+          "lastRun": "2026-12-15T00:00:00.000Z (failed — rencana parsial tersimpan, cek VPS)"
         },
         {
           "id": "5af330ca-15f2-41f8-8c83-a2cf1dd9e1d6",
@@ -153,7 +153,7 @@
           "name": "Produksi & Publikasi Dokumenter Islami Kitab Surgawi (lama)",
           "enabled": false,
           "failureStreak": 0,
-          "lastRun": "2026-11-26T03:00:00.000Z (completed)"
+          "lastRun": "2026-11-26T03:00:00.000Z (completed, disabled)"
         },
         {
           "id": "2f8d2271-4e3b-4c2a-9f1d-8e7c6b5a4d3e",
@@ -177,7 +177,7 @@
           "name": "Bersih-bersih Storage Produksi (harian 03:00 WIB)",
           "enabled": true,
           "failureStreak": 1,
-          "lastRun": "2026-12-14T20:00:00.000Z (failed — disk 88%, script tidak ada di VM)"
+          "lastRun": "2026-12-15T20:00:00.000Z (failed — disk 88%, script + PUBLISHED-MAP tidak ada di VM)"
         },
         {
           "id": "e71db9c1-84d6-482a-b40b-e7d193322a78",
@@ -193,7 +193,7 @@
           "name": "Sebaran Mikro EP-005 Ibnu Khaldun (1 klip/hari)",
           "enabled": true,
           "failureStreak": 0,
-          "lastRun": "2026-12-15T06:00:00.000Z (completed — pre-flight paket mikro tidak ada di VM)"
+          "lastRun": "2026-12-15T06:00:00.000Z (completed — pre-flight paket mikro tidak ada di VM, STOP)"
         }
       ]
     }
