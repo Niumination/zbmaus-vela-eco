@@ -1,3 +1,20 @@
+## [2026-12-25] — Sinkronisasi & Backup Harian Ekosistem zbmaus (ke-18)
+
+### Changed
+- **ecosystem/bots.json v1.18.0 -> v1.19.0** — model dikoreksi dari data live list_bots 25 Des: ZB `meta/muse-spark-1.3-contributor`; 6 spesialis `agnes/agnes-2.5-flash`; ZbmausHumanoid-Vercel `netra/deepseek/deepseek-v4.1-flash:uncensored`. Deskripsi tiap bot dimutakhirkan ke status 25 Des.
+- **ecosystem/routines/triggers.json v2.16.0 -> v2.17.0** — 21 routine (17 aktif, 4 paused), ID penuh dari data live dikoreksi; jadwal, timeout, continuity, streak & lastRun aktual 25 Des. Streak: Sinkronisasi 18 (running malam ini), Cek GitHub 0 (completed, 13 commit/6 repo/0 PR-issue), Morning Brief Nova 0 (completed), webhook humanoid 595 calls (completed 24 Des), YouTubeGrowth: Monitoring 11, Storage 11, Jadwal Senin 3, Dokumenter Kamis 2 (24 Des), Penjaga 10, Evaluasi 10, Laporan Jumat 2, Cross-post 20, Balasan 20, Sebaran Mikro 10, Growth 10 — semua error Local VM "missing safety limits".
+- **ecosystem/triggers.json v2.17.0 -> v2.18.0** — ringkasan 21 trigger per bot (5 ZB, 1 Humanoid, 1 Nova, 14 YouTubeGrowth).
+- **ecosystem/skills.json v1.1.3 -> v1.1.4** — 5 skill (omb-bot-creation, omb-ecosystem-sync, omb-routine-incident-response, omb-routine-scheduling, superpowers-workflow) terverifikasi live berstatus disabled.
+- **ecosystem/team_memory.json v1.3.5 -> v1.3.6** — 16 catatan tetap, timestamp 25 Des.
+- **.zbmaus/raw/{bots,triggers}.json** — registry disegarkan (model, jumlah trigger per bot, statistik 21/17/4).
+- **mesin-produksi.md** — status 25 Des: Local VM rusak → semua routine produksi gagal.
+
+### Issues Found
+- Local VM error "missing safety limits" sejak 24 Des; 11 routine YouTubeGrowth + 2 rutinitas ZB (Keep an eye on my day belum pernah run) terdampak. Perbaikan: user recreate Local VM di App Settings → Computers.
+- Event GitHub ZB sempat menyebut 13 commit/6 repo; detail tersedia.
+- SOUL.md tiap bot & isi MEMORY per bot tidak dibaca ulang malam ini (tidak ada akses filesystem/VM; salinan terakhir 15 Des di ecosystem/souls/).
+- Tanpa token/kredensial di push ini.
+
 ## [2026-12-15] — Sinkronisasi & Backup Harian Ekosistem zbmaus (ke-17)
 
 ### Changed

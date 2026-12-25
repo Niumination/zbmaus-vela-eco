@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-15T23:00:00+07:00",
-  "version": "1.18.0",
+  "timestamp": "2026-12-26T00:00:00+07:00",
+  "version": "1.19.0",
   "bots": [
     {
       "id": "e0505090-b6ea-4ed4-8cab-2f1b22fe8fd7",
       "name": "ZB",
       "title": "Chief of Staff, General Department",
-      "description": "Personal bot OpenMausBot. Chief of Staff General: satu titik kontak. Kelola team, routines, triggers, memory, koordinasi spesialis. 15 Des: sinkronisasi streak 9 running, Cek GitHub completed (100 repo, 9 aktif 24 jam).",
+      "description": "Personal bot OpenMausBot. Chief of Staff General: satu titik kontak. Kelola team, routines, triggers, memory, koordinasi spesialis. Model meta/muse-spark-1.3-contributor. 25 Des: Cek GitHub completed (100 repo, 6 aktif 24 jam, 13 commit), sync 23:00 berjalan (streak 18 gagal sebelumnya — Local VM missing safety limits).",
       "department": "General",
       "model": {
         "instanceId": "meta",
@@ -33,11 +33,11 @@
       "id": "134f49fb-c860-41e9-a45e-13b00c8dac67",
       "name": "Superpowers Engineer",
       "title": "Spesialis Metodologi Engineering (Superpowers)",
-      "description": "Spesialis metodologi engineering tim General (ekosistem zbmaus). Alur Superpowers: brainstorm-worktree-rencana-TDD REVIEW-verifikasi. Consult 13 Des partial (provider_error) tapi ringkasan publik: memori kosong, tanpa kredensial.",
+      "description": "Spesialis metodologi engineering tim General (ekosistem zbmaus). Alur Superpowers: brainstorm-worktree-rencana-TDD-review-verifikasi. Model agnes/agnes-2.5-flash (per 25 Des; terverifikasi via list_bots).",
       "department": "General",
       "model": {
-        "instanceId": "meta",
-        "model": "muse-spark-1.3-contributor"
+        "instanceId": "agnes",
+        "model": "agnes-2.5-flash"
       },
       "accessLevel": "full",
       "connectedApps": [],
@@ -47,11 +47,11 @@
       "id": "3f3b907a-297d-4cea-92d2-92c276157470",
       "name": "AsnAdmin",
       "title": "Spesialis asn-admin (Mesin Administrasi ASN)",
-      "description": "Spesialis repo privat Niumination/asn-admin — mesin produksi administrasi ASN Diskominfo Aceh Tengah: naskah dinas, SKP/eKinerja, admin harian + gate keamanan. Consult 13 Des ok.",
+      "description": "Spesialis repo privat Niumination/asn-admin — mesin produksi administrasi ASN Diskominfo Aceh Tengah: naskah dinas, SKP/eKinerja, admin harian + gate keamanan. Model agnes/agnes-2.5-flash.",
       "department": "General",
       "model": {
-        "instanceId": "meta",
-        "model": "muse-spark-1.3-contributor"
+        "instanceId": "agnes",
+        "model": "agnes-2.5-flash"
       },
       "accessLevel": "full",
       "connectedApps": [],
@@ -61,11 +61,11 @@
       "id": "c3ec552d-e63d-45cd-ba95-ce0f6e95d3f9",
       "name": "ZbmausHumanoid-Vercel",
       "title": "Spesialis zbmaus-humanoid (zbmaus-humanoid.vercel.app)",
-      "description": "Spesialis zbmaus-humanoid: asisten humanoid interaktif terhubung OMB. Monitor, maintain, kembangkan zbmaus-humanoid.vercel.app (Vite+React+TS). Webhook live chat 579 calls, terakhir 8 Des completed. Consult 13 Des ok.",
+      "description": "Spesialis zbmaus-humanoid: asisten humanoid interaktif terhubung OMB. Monitor, maintain, kembangkan zbmaus-humanoid.vercel.app (Vite+React+TS). Webhook live chat 595 calls, terakhir 24 Des 19:37Z completed. Model netra/deepseek/deepseek-v4.1-flash:uncensored.",
       "department": "General",
       "model": {
-        "instanceId": "meta",
-        "model": "muse-spark-1.3-contributor"
+        "instanceId": "netra",
+        "model": "deepseek/deepseek-v4.1-flash:uncensored"
       },
       "accessLevel": "full",
       "connectedApps": [],
@@ -75,11 +75,11 @@
       "id": "3bbb857a-0cdc-4849-898b-a135cf3bf78c",
       "name": "YouTubeGrowth Kitab Surgawi",
       "title": "Spesialis YouTube Growth & Monetisasi",
-      "description": "YouTube Growth & Monetisasi spesialis untuk Kitab Surgawi (@kitabsurgawi-1357). Engine-v3, QC gate, edge-tts, helper /opt/yt-oauth/ (tidak ada di Local VM 15 Des — degraded/pre-flight, VPS jalur resmi). 15 Des: Growth completed (file growth-gratis-harian-2026-12-15), Monitoring degraded paket siap, Cross-post completed, Balasan completed (tidak ada yang perlu dibalas), Evaluasi completed (RSS+FB proksi), Penjaga completed (cek VPS), Sebaran Mikro completed (pre-flight STOP), Jadwal Senin failed (streak 3), Storage failed (streak 1, disk 88%), Dokumenter Kamis blocked-helper 10 Des.",
+      "description": "YouTube Growth & Monetisasi spesialis untuk Kitab Surgawi (@kitabsurgawi-1357). Engine-v3, QC gate, edge-tts, helper /opt/yt-oauth/ (VPS jalur resmi; Local VM rusak 'missing safety limits' sejak 24 Des → semua 11 routine aktif failed). 25 Des: Cek GitHub completed; 1 rutinitas storage/Sebaran/Jadwal/Dokumenter/Balasan/Cross-post/Evaluasi/Penjaga/Monitoring/Growth gagal karena Local VM. Model agnes/agnes-2.5-flash.",
       "department": "General",
       "model": {
-        "instanceId": "meta",
-        "model": "muse-spark-1.3-contributor"
+        "instanceId": "agnes",
+        "model": "agnes-2.5-flash"
       },
       "accessLevel": "full",
       "connectedApps": [
@@ -94,11 +94,11 @@
       "id": "c927d946-7a7e-4a77-b0b5-e4e9b6942fb7",
       "name": "IslamicEdu Kids",
       "title": "Spesialis Pendidikan Agama Islam Anak Usia 2-4 Tahun",
-      "description": "Spesialis Pendidikan Agama Islam Anak Usia 2-4. Bahasa Indonesia sederhana & menyenangkan. Consult 13 Des partial (provider_error) tapi ringkasan publik terverifikasi: tanpa token, log sinkron 9-11 Des.",
+      "description": "Spesialis Pendidikan Agama Islam Anak Usia 2-4. Bahasa Indonesia sederhana & menyenangkan. Model agnes/agnes-2.5-flash.",
       "department": "General",
       "model": {
-        "instanceId": "meta",
-        "model": "muse-spark-1.3-contributor"
+        "instanceId": "agnes",
+        "model": "agnes-2.5-flash"
       },
       "accessLevel": "full",
       "connectedApps": [],
@@ -108,11 +108,11 @@
       "id": "0f9c19ec-26e5-4e36-91dd-3d4870bfcfff",
       "name": "Kaggle-Qwen",
       "title": "Asisten Ringan (Model Kaggle Qwen)",
-      "description": "Asisten ringan Qwen3.8-Flash-Next via Kaggle T4 GPU (32k). Tugas pendek/fokus. Consult 13 Des gagal fetch (provider_error), tetap terdaftar tersedia.",
+      "description": "Asisten ringan Qwen3.8-Flash-Next via Kaggle T4 GPU (32k). Tugas pendek/fokus. Model agnes/agnes-2.5-flash.",
       "department": "General",
       "model": {
-        "instanceId": "meta",
-        "model": "muse-spark-1.3-contributor"
+        "instanceId": "agnes",
+        "model": "agnes-2.5-flash"
       },
       "accessLevel": "full",
       "connectedApps": [
@@ -124,11 +124,11 @@
       "id": "8217c1f3-e5da-4872-b68f-7dc645123226",
       "name": "Nova",
       "title": "Spesialis Tupoksi Baru & Integrasi Ekosistem",
-      "description": "Spesialis Tupoksi Baru & Integrasi Ekosistem zbmaus. Morning Brief 08:00 completed 15 Des (sistem perlu perhatian — container runtime; prioritas cek GitHub + sinkronisasi 23:00 WIB).",
+      "description": "Spesialis Tupoksi Baru & Integrasi Ekosistem zbmaus. Morning Brief 08:00 (jam host) completed 25 Des — semua bot aktif, 2 rutinitas ZB merah karena Local VM rusak. Model agnes/agnes-2.5-flash.",
       "department": "General",
       "model": {
-        "instanceId": "meta",
-        "model": "muse-spark-1.3-contributor"
+        "instanceId": "agnes",
+        "model": "agnes-2.5-flash"
       },
       "accessLevel": "full",
       "connectedApps": [],
@@ -136,5 +136,5 @@
     }
   ],
   "totalBots": 8,
-  "note": "ZB chief General + 7 spesialis. Sejak 8 Des 2026 seluruh 8 bot pakai META muse-spark-1.3-contributor (instance meta). Status 14 Des terverifikasi live via list_bots (7/7 dapat dihubungi)."
+  "note": "ZB chief General + 7 spesialis. Per 25 Des 2026 (live list_bots): ZB di meta/muse-spark-1.3-contributor; 6 spesialis di agnes/agnes-2.5-flash; ZbmausHumanoid-Vercel di netra/deepseek/deepseek-v4.1-flash:uncensored. Semua department General."
 }

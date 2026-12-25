@@ -1,32 +1,33 @@
 {
-  "timestamp": "2026-12-15T15:00:00Z",
-  "version": "1.1.3",
+  "timestamp": "2026-12-25T15:00:00Z",
+  "version": "1.1.4",
   "skills": [
     {
       "name": "omb-bot-creation",
       "description": "Pembuatan & pengelolaan bot spesialis (create/update).",
-      "enabled": true
+      "enabled": false
     },
     {
       "name": "omb-ecosystem-sync",
       "description": "Sinkronisasi & backup harian seluruh ekosistem zbmaus ke GitHub (repo eco & secrets).",
-      "enabled": true
+      "enabled": false
     },
     {
       "name": "omb-routine-incident-response",
       "description": "Penanganan insiden & retry routine yang gagal.",
-      "enabled": true
+      "enabled": false
     },
     {
       "name": "omb-routine-scheduling",
       "description": "Manajemen jadwal rutinitas (cron, interval, limit_reset, webhook).",
-      "enabled": true
+      "enabled": false
     },
     {
       "name": "superpowers-workflow",
       "description": "Metodologi engineering Superpowers obra/superpowers v7.0.2: brainstorm→worktree→rencana→TDD→review→verifikasi.",
-      "enabled": true
+      "enabled": false
     }
   ],
-  "totalSkills": 5
+  "totalSkills": 5,
+  "note": "Status live skills_list 25 Des 2026: kelima skill berstatus disabled (learned/editable); tersedia untuk diaktifkan."
 }

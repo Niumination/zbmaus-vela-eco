@@ -1,12 +1,13 @@
 {
   "_meta": {
     "schema": "zbmaus.bot-registry",
-    "version": "1.7.0",
-    "generated": "2026-11-30T00:00:00+07:00",
+    "version": "1.8.0",
+    "generated": "2026-12-26T00:00:00+07:00",
     "generated_by": "Sinkronisasi & Backup Harian Ekosistem zbmaus",
     "description": "Registrasi bot. Sumber kebenaran: agents_list_bots / list_room_targets (data live). ID adalah UUID asli, bukan turunan nama.",
     "notes": "Repo publik: tanpa token, password, cookie, private key, atau variabel env sensitif.",
-    "last_sync": "Sinkronisasi 2026-11-30; rincian lengkap di ecosystem/bots.json dan ecosystem/routines/triggers.json"
+    "last_sync": "Sinkronisasi 25 Des 2026 23:00 WIB via list_bots (live) + list_triggers per bot",
+    "models_note": "Per 25 Des: ZB meta/muse-spark-1.3-contributor; 6 spesialis agnes/agnes-2.5-flash; ZbmausHumanoid-Vercel netra/deepseek/deepseek-v4.1-flash:uncensored"
   },
   "bots": [
     {
@@ -14,11 +15,11 @@
       "name": "ZB",
       "display_name": "ZB (Chief of Staff)",
       "role": "Orkestrator ekosistem zbmaus; koordinasi tim, delegasi, pengawasan harian.",
-      "model": "opencode/longcat-2.5-free",
+      "model": "meta/muse-spark-1.3-contributor",
       "department": "General",
       "owner": "Niumination",
       "status": "active",
-      "triggers": 3,
+      "triggers": 5,
       "skills": [],
       "connected_apps": [
         "GitHub",
@@ -29,7 +30,7 @@
         "Kaggle"
       ],
       "soul": "souls/zb.md",
-      "last_synced": "2026-11-29T00:00:00+07:00"
+      "last_synced": "2026-12-25T23:00:00+07:00"
     },
     {
       "id": "3f3b907a-297d-4cea-92d2-92c276157470",
@@ -46,14 +47,14 @@
         "GitHub"
       ],
       "soul": "souls/asnadmin.md",
-      "last_synced": "2026-11-29T00:00:00+07:00"
+      "last_synced": "2026-12-25T23:00:00+07:00"
     },
     {
       "id": "c3ec552d-e63d-45cd-ba95-ce0f6e95d3f9",
       "name": "ZbmausHumanoid-Vercel",
       "display_name": "ZbmausHumanoid-Vercel",
       "role": "Spesialis zbmaus-humanoid.vercel.app (Vite + React + TypeScript), webhook live site chat.",
-      "model": "agnes/agnes-2.5-flash",
+      "model": "netra/deepseek/deepseek-v4.1-flash:uncensored",
       "department": "General",
       "owner": "Niumination",
       "status": "active",
@@ -64,18 +65,18 @@
         "Vercel"
       ],
       "soul": "souls/zbmaushumanoid-vercel.md",
-      "last_synced": "2026-11-29T00:00:00+07:00"
+      "last_synced": "2026-12-25T23:00:00+07:00"
     },
     {
       "id": "3bbb857a-0cdc-4849-898b-a135cf3bf78c",
       "name": "YouTubeGrowth Kitab Surgawi",
       "display_name": "YouTubeGrowth Kitab Surgawi",
       "role": "YouTube Growth & Monetization specialist untuk @kitabsurgawi-1357; produksi dan distribusi konten Islami.",
-      "model": "opencode/hy4-flash-free",
+      "model": "agnes/agnes-2.5-flash",
       "department": "General",
       "owner": "Niumination",
       "status": "active",
-      "triggers": 12,
+      "triggers": 14,
       "skills": [],
       "connected_apps": [
         "YouTube",
@@ -84,14 +85,14 @@
         "GitHub"
       ],
       "soul": "souls/youtubegrowth.md",
-      "last_synced": "2026-11-29T00:00:00+07:00"
+      "last_synced": "2026-12-25T23:00:00+07:00"
     },
     {
       "id": "c927d946-7a7e-4a77-b0b5-e4e9b6942fb7",
       "name": "IslamicEdu Kids",
       "display_name": "IslamicEdu Kids",
       "role": "Spesialis Pendidikan Agama Islam anak usia 2-4 tahun.",
-      "model": "opencode/hy4-flash-free",
+      "model": "agnes/agnes-2.5-flash",
       "department": "General",
       "owner": "Niumination",
       "status": "active",
@@ -99,14 +100,14 @@
       "skills": [],
       "connected_apps": [],
       "soul": "souls/islamicedu-kids.md",
-      "last_synced": "2026-11-29T00:00:00+07:00"
+      "last_synced": "2026-12-25T23:00:00+07:00"
     },
     {
       "id": "0f9c19ec-26e5-4e36-91dd-3d4870bfcfff",
       "name": "Kaggle-Qwen",
       "display_name": "Kaggle-Qwen",
       "role": "Asisten ringan berbasis Qwen3.8-Flash-Next Gyro-S di Kaggle T4 GPU.",
-      "model": "qwen3.8-flash-next-gyro-gyro-s",
+      "model": "agnes/agnes-2.5-flash",
       "department": "General",
       "owner": "Niumination",
       "status": "active",
@@ -116,14 +117,14 @@
         "Kaggle"
       ],
       "soul": "souls/kaggle-qwen.md",
-      "last_synced": "2026-11-29T00:00:00+07:00"
+      "last_synced": "2026-12-25T23:00:00+07:00"
     },
     {
       "id": "8217c1f3-e5da-4872-b68f-7dc645123226",
       "name": "Nova",
       "display_name": "Nova",
       "role": "Spesialis tupoksi baru & integrasi ekosistem zbmaus; sinkronisasi dan backup harian.",
-      "model": "opencode/hy4-flash-free",
+      "model": "agnes/agnes-2.5-flash",
       "department": "General",
       "owner": "Niumination",
       "status": "active",
@@ -141,14 +142,14 @@
         "Kaggle"
       ],
       "soul": "souls/nova.md",
-      "last_synced": "2026-11-29T00:00:00+07:00"
+      "last_synced": "2026-12-25T23:00:00+07:00"
     },
     {
       "id": "134f49fb-c860-41e9-a45e-13b00c8dac67",
       "name": "Superpowers Engineer",
       "display_name": "Superpowers Engineer",
       "role": "Spesialis metodologi engineering Superpowers (brainstorm, worktree, TDD, review, verifikasi).",
-      "model": "opencode/seaglass-alpha-free",
+      "model": "agnes/agnes-2.5-flash",
       "department": "General",
       "owner": "Niumination",
       "status": "active",
@@ -158,7 +159,7 @@
       ],
       "connected_apps": [],
       "soul": "souls/superpowers-engineer.md",
-      "last_synced": "2026-11-29T00:00:00+07:00"
+      "last_synced": "2026-12-25T23:00:00+07:00"
     }
   ],
   "stats": {
