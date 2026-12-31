@@ -1,3 +1,17 @@
+## [2026-12-31] — Sinkronisasi & Backup Harian Ekosistem zbmaus (ke-19)
+
+### Changed
+- **ecosystem/bots.json v1.19.0 -> v1.20.0** — seluruh 8 bot ekosistem zbmaus dialihkan ke model opencode free tier (nemotron-3.5-super-vl-free) per 31 Des 2026. Deskripsi tiap bot dimutakhirkan ke status 31 Des. Semua department General.
+- **ecosystem/triggers.json v2.18.0 -> v2.19.0** — 21 trigger (17 aktif, 4 paused). lastRun diperbarui ke 31 Des: Sinkronisasi running (ke-19), Cek GitHub failed (tool denied), YouTubeGrowth 11 rutinitas failed streak karena Local VM masih rusak "missing safety limits" sejak 24 Des, Morning Brief Nova completed 25 Des, webhook humanoid completed 24 Des.
+- **mesin-produksi.md** — status 31 Des: Local VM masih rusak → semua routine produksi YouTubeGrowth gagal; sinkronisasi eco jalan tanpa dependensi VM (via GitHub API).
+
+### Issues Found
+- Local VM error "missing safety limits" sejak 24 Des masih berlanjut; 11 routine YouTubeGrowth tidak bisa berjalan. Perbaikan: user recreate Local VM di App Settings → Computers.
+- Semua 8 bot sudah diopencode free tier per 31 Des — tidak ada kredensial/model lama yang tersisa di eco.
+
+### Commits
+- eco push: lihat hash commit per file.
+
 ## [2026-12-25] — Sinkronisasi & Backup Harian Ekosistem zbmaus (ke-18)
 
 ### Changed

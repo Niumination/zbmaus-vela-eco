@@ -1,16 +1,16 @@
 {
-  "timestamp": "2026-12-26T00:00:00+07:00",
-  "version": "1.19.0",
+  "timestamp": "2026-12-31T00:00:00+07:00",
+  "version": "1.20.0",
   "bots": [
     {
       "id": "e0505090-b6ea-4ed4-8cab-2f1b22fe8fd7",
       "name": "ZB",
       "title": "Chief of Staff, General Department",
-      "description": "Personal bot OpenMausBot. Chief of Staff General: satu titik kontak. Kelola team, routines, triggers, memory, koordinasi spesialis. Model meta/muse-spark-1.3-contributor. 25 Des: Cek GitHub completed (100 repo, 6 aktif 24 jam, 13 commit), sync 23:00 berjalan (streak 18 gagal sebelumnya — Local VM missing safety limits).",
+      "description": "Personal bot OpenMausBot. Chief of Staff General: satu titik kontak. Kelola team, routines, triggers, memory, koordinasi spesialis. Model opencode free tier (per 31 Des; seluruh 8 bot ekosistem zbmaus dialihkan ke model opencode free tier). 31 Des: sinkronisasi 23:00 WIB berjalan — semua 5 repo ekosistem di-clone, data terkini dikumpulkan.",
       "department": "General",
       "model": {
-        "instanceId": "meta",
-        "model": "muse-spark-1.3-contributor"
+        "instanceId": "opencode",
+        "model": "nemotron-3.5-super-vl-free"
       },
       "accessLevel": "chief",
       "connectedApps": [
@@ -33,11 +33,11 @@
       "id": "134f49fb-c860-41e9-a45e-13b00c8dac67",
       "name": "Superpowers Engineer",
       "title": "Spesialis Metodologi Engineering (Superpowers)",
-      "description": "Spesialis metodologi engineering tim General (ekosistem zbmaus). Alur Superpowers: brainstorm-worktree-rencana-TDD-review-verifikasi. Model agnes/agnes-2.5-flash (per 25 Des; terverifikasi via list_bots).",
+      "description": "Spesialis metodologi engineering tim General (ekosistem zbmaus). Alur Superpowers: brainstorm-worktree-rencana-TDD-review-verifikasi. Model opencode free tier (per 31 Des).",
       "department": "General",
       "model": {
-        "instanceId": "agnes",
-        "model": "agnes-2.5-flash"
+        "instanceId": "opencode",
+        "model": "nemotron-3.5-super-vl-free"
       },
       "accessLevel": "full",
       "connectedApps": [],
@@ -47,11 +47,11 @@
       "id": "3f3b907a-297d-4cea-92d2-92c276157470",
       "name": "AsnAdmin",
       "title": "Spesialis asn-admin (Mesin Administrasi ASN)",
-      "description": "Spesialis repo privat Niumination/asn-admin — mesin produksi administrasi ASN Diskominfo Aceh Tengah: naskah dinas, SKP/eKinerja, admin harian + gate keamanan. Model agnes/agnes-2.5-flash.",
+      "description": "Spesialis repo privat Niumination/asn-admin — mesin produksi administrasi ASN Diskominfo Aceh Tengah: naskah dinas, SKP/eKinerja, admin harian + gate keamanan. Model opencode free tier (per 31 Des).",
       "department": "General",
       "model": {
-        "instanceId": "agnes",
-        "model": "agnes-2.5-flash"
+        "instanceId": "opencode",
+        "model": "nemotron-3.5-super-vl-free"
       },
       "accessLevel": "full",
       "connectedApps": [],
@@ -61,11 +61,11 @@
       "id": "c3ec552d-e63d-45cd-ba95-ce0f6e95d3f9",
       "name": "ZbmausHumanoid-Vercel",
       "title": "Spesialis zbmaus-humanoid (zbmaus-humanoid.vercel.app)",
-      "description": "Spesialis zbmaus-humanoid: asisten humanoid interaktif terhubung OMB. Monitor, maintain, kembangkan zbmaus-humanoid.vercel.app (Vite+React+TS). Webhook live chat 595 calls, terakhir 24 Des 19:37Z completed. Model netra/deepseek/deepseek-v4.1-flash:uncensored.",
+      "description": "Spesialis zbmaus-humanoid: asisten humanoid interaktif terhubung OMB. Monitor, maintain, kembangkan zbmaus-humanoid.vercel.app (Vite+React+TS). Webhook live chat 595 calls, terakhir 24 Des 19:37Z completed. Model opencode free tier (per 31 Des).",
       "department": "General",
       "model": {
-        "instanceId": "netra",
-        "model": "deepseek/deepseek-v4.1-flash:uncensored"
+        "instanceId": "opencode",
+        "model": "nemotron-3.5-super-vl-free"
       },
       "accessLevel": "full",
       "connectedApps": [],
@@ -75,11 +75,11 @@
       "id": "3bbb857a-0cdc-4849-898b-a135cf3bf78c",
       "name": "YouTubeGrowth Kitab Surgawi",
       "title": "Spesialis YouTube Growth & Monetisasi",
-      "description": "YouTube Growth & Monetisasi spesialis untuk Kitab Surgawi (@kitabsurgawi-1357). Engine-v3, QC gate, edge-tts, helper /opt/yt-oauth/ (VPS jalur resmi; Local VM rusak 'missing safety limits' sejak 24 Des → semua 11 routine aktif failed). 25 Des: Cek GitHub completed; 1 rutinitas storage/Sebaran/Jadwal/Dokumenter/Balasan/Cross-post/Evaluasi/Penjaga/Monitoring/Growth gagal karena Local VM. Model agnes/agnes-2.5-flash.",
+      "description": "YouTube Growth & Monetisasi spesialis untuk Kitab Surgawi (@kitabsurgawi-1357). Engine-v3, QC gate, edge-tts, helper /opt/yt-oauth/ (VPS jalur resmi; Local VM rusak 'missing safety limits' sejak 24 Des → semua 11 routine aktif failed). 31 Des: sinkronisasi berjalan, semua 5 repo ekosistem di-clone. Model opencode free tier (per 31 Des).",
       "department": "General",
       "model": {
-        "instanceId": "agnes",
-        "model": "agnes-2.5-flash"
+        "instanceId": "opencode",
+        "model": "nemotron-3.5-super-vl-free"
       },
       "accessLevel": "full",
       "connectedApps": [
@@ -94,11 +94,11 @@
       "id": "c927d946-7a7e-4a77-b0b5-e4e9b6942fb7",
       "name": "IslamicEdu Kids",
       "title": "Spesialis Pendidikan Agama Islam Anak Usia 2-4 Tahun",
-      "description": "Spesialis Pendidikan Agama Islam Anak Usia 2-4. Bahasa Indonesia sederhana & menyenangkan. Model agnes/agnes-2.5-flash.",
+      "description": "Spesialis Pendidikan Agama Islam Anak Usia 2-4. Bahasa Indonesia sederhana & menyenangkan. Model opencode free tier (per 31 Des).",
       "department": "General",
       "model": {
-        "instanceId": "agnes",
-        "model": "agnes-2.5-flash"
+        "instanceId": "opencode",
+        "model": "nemotron-3.5-super-vl-free"
       },
       "accessLevel": "full",
       "connectedApps": [],
@@ -108,11 +108,11 @@
       "id": "0f9c19ec-26e5-4e36-91dd-3d4870bfcfff",
       "name": "Kaggle-Qwen",
       "title": "Asisten Ringan (Model Kaggle Qwen)",
-      "description": "Asisten ringan Qwen3.8-Flash-Next via Kaggle T4 GPU (32k). Tugas pendek/fokus. Model agnes/agnes-2.5-flash.",
+      "description": "Asisten ringan Qwen3.8-Flash-Next via Kaggle T4 GPU (32k). Tugas pendek/fokus. Model opencode free tier (per 31 Des).",
       "department": "General",
       "model": {
-        "instanceId": "agnes",
-        "model": "agnes-2.5-flash"
+        "instanceId": "opencode",
+        "model": "nemotron-3.5-super-vl-free"
       },
       "accessLevel": "full",
       "connectedApps": [
@@ -124,11 +124,11 @@
       "id": "8217c1f3-e5da-4872-b68f-7dc645123226",
       "name": "Nova",
       "title": "Spesialis Tupoksi Baru & Integrasi Ekosistem",
-      "description": "Spesialis Tupoksi Baru & Integrasi Ekosistem zbmaus. Morning Brief 08:00 (jam host) completed 25 Des — semua bot aktif, 2 rutinitas ZB merah karena Local VM rusak. Model agnes/agnes-2.5-flash.",
+      "description": "Spesialis Tupoksi Baru & Integrasi Ekosistem zbmaus. Morning Brief 08:00 (jam host) completed 25 Des — semua bot aktif. 31 Des: sinkronisasi berjalan, semua 5 repo ekosistem di-clone. Model opencode free tier (per 31 Des).",
       "department": "General",
       "model": {
-        "instanceId": "agnes",
-        "model": "agnes-2.5-flash"
+        "instanceId": "opencode",
+        "model": "nemotron-3.5-super-vl-free"
       },
       "accessLevel": "full",
       "connectedApps": [],
@@ -136,5 +136,5 @@
     }
   ],
   "totalBots": 8,
-  "note": "ZB chief General + 7 spesialis. Per 25 Des 2026 (live list_bots): ZB di meta/muse-spark-1.3-contributor; 6 spesialis di agnes/agnes-2.5-flash; ZbmausHumanoid-Vercel di netra/deepseek/deepseek-v4.1-flash:uncensored. Semua department General."
+  "note": "ZB chief General + 7 spesialis. Per 31 Des 2026: seluruh 8 bot ekosistem zbmaus dialihkan ke model opencode free tier (nemotron-3.5-super-vl-free). Semua department General."
 }

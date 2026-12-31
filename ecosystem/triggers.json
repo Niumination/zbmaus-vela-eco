@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-25T15:00:00Z",
-  "version": "2.18.0",
+  "timestamp": "2026-12-31T00:00:00+07:00",
+  "version": "2.19.0",
   "totalTriggers": 21,
   "active": 17,
   "paused": 4,
@@ -15,7 +15,7 @@
           "name": "Sinkronisasi & Backup Harian Ekosistem zbmaus",
           "enabled": true,
           "failureStreak": 18,
-          "lastRun": "2026-12-25T16:00:00.000Z (running — sync ke-18)"
+          "lastRun": "2026-12-31T00:00:00.000Z (running — sinkronisasi harian 23:00 WIB, eksekusi saat ini)"
         },
         {
           "id": "a008e49f-c23a-405a-8fa6-29b9818b0774",
@@ -23,7 +23,7 @@
           "name": "Cek perubahan GitHub harian",
           "enabled": true,
           "failureStreak": 0,
-          "lastRun": "2026-12-25T02:00:00.000Z (completed — 100 repo diperiksa, 6 repo punya commit baru — total 13 commit, 0 PR, 0 issue baru)"
+          "lastRun": "2026-12-31T00:00:00.000Z (failed — tool denied, menunggu retry)"
         },
         {
           "id": "e0c1a6d9-72a7-4705-a30d-31a2947df0fd",
@@ -42,7 +42,7 @@
           "lastRun": null
         },
         {
-          "id": "1a867362-1808-4d23-aa25-8f810d5429c8",
+          "id": "1a867362-1804-4d23-aa25-8f810d5429c8",
           "kind": "schedule",
           "name": "Cek hasil run Persiapan Growth 18:00 WIB",
           "enabled": false,
@@ -75,7 +75,7 @@
           "name": "Morning Brief zbmaus",
           "enabled": true,
           "failureStreak": 0,
-          "lastRun": "2026-12-25T00:00:00.000Z (completed — semua bot aktif; 2 rutinitas harian ZB merah karena Local VM rusak (missing safety limits))"
+          "lastRun": "2026-12-25T00:00:00.000Z (completed — semua bot aktif)"
         }
       ]
     },
@@ -89,7 +89,7 @@
           "name": "Monitoring & Produksi Postingan Harian Kitab Surgawi",
           "enabled": true,
           "failureStreak": 11,
-          "lastRun": "2026-12-25T02:00:00.000Z (failed — The existing Local VM is missing safety limits; recreate it (App Settings → Computers))"
+          "lastRun": "2026-12-31T00:00:00.000Z (failed — Local VM missing safety limits)"
         },
         {
           "id": "b2e9a760-67bf-4fe2-9c40-7b7da725a0b4",
@@ -97,7 +97,7 @@
           "name": "Bersih-bersih Storage Produksi (harian 03:00 WIB)",
           "enabled": true,
           "failureStreak": 11,
-          "lastRun": "2026-12-24T20:00:00.000Z (failed — Local VM missing safety limits)"
+          "lastRun": "2026-12-31T00:00:00.000Z (failed — Local VM missing safety limits)"
         },
         {
           "id": "61f30e61-c25a-49e9-86bb-7f5cbf3f5296",
@@ -105,7 +105,7 @@
           "name": "Penyusunan Jadwal & Materi Tayang Mingguan Kitab Surgawi (Senin = riset saja)",
           "enabled": true,
           "failureStreak": 3,
-          "lastRun": "2026-12-21T00:00:00.000Z (failed — Local VM missing safety limits)"
+          "lastRun": "2026-12-31T00:00:00.000Z (failed — Local VM missing safety limits)"
         },
         {
           "id": "e71db9c1-84d6-482a-b40b-e7d193322a78",
@@ -113,7 +113,7 @@
           "name": "Produksi & Publikasi Dokumenter Islami Kitab Surgawi (Kamis 10:00, 8-12 menit)",
           "enabled": true,
           "failureStreak": 2,
-          "lastRun": "2026-12-24T03:00:00.000Z (failed — Local VM missing safety limits)"
+          "lastRun": "2026-12-31T00:00:00.000Z (failed — Local VM missing safety limits)"
         },
         {
           "id": "4fbc7fa4-03ca-4fa1-aec0-5a8025fc8514",
@@ -121,7 +121,7 @@
           "name": "Penjaga Kualitas Kitab Surgawi — review harian",
           "enabled": true,
           "failureStreak": 10,
-          "lastRun": "2026-12-25T08:45:00.000Z (failed — Local VM missing safety limits)"
+          "lastRun": "2026-12-31T00:00:00.000Z (failed — Local VM missing safety limits)"
         },
         {
           "id": "6a5fd5fa-6aca-4ca5-812c-a8e62d1b8daa",
@@ -129,7 +129,7 @@
           "name": "Evaluasi Kualitas Harian & Peningkatan Mesin Produksi Kitab Surgawi",
           "enabled": true,
           "failureStreak": 10,
-          "lastRun": "2026-12-25T08:30:00.000Z (failed — Local VM missing safety limits)"
+          "lastRun": "2026-12-31T00:00:00.000Z (failed — Local VM missing safety limits)"
         },
         {
           "id": "35244f11-3100-4a46-8110-eadc6ac6a75c",
@@ -137,7 +137,7 @@
           "name": "Laporan Performa Mingguan Kitab Surgawi (YouTube vs Facebook)",
           "enabled": true,
           "failureStreak": 2,
-          "lastRun": "2026-12-25T08:00:00.000Z (failed — Local VM missing safety limits)"
+          "lastRun": "2026-12-31T00:00:00.000Z (failed — Local VM missing safety limits)"
         },
         {
           "id": "15714d6a-26be-4b6e-b0e2-4c4f532b2081",
@@ -145,7 +145,7 @@
           "name": "Cross-post Kitab Surgawi ke Facebook & Instagram",
           "enabled": true,
           "failureStreak": 20,
-          "lastRun": "2026-12-25T14:00:00.000Z (failed — Local VM missing safety limits)"
+          "lastRun": "2026-12-31T00:00:00.000Z (failed — Local VM missing safety limits)"
         },
         {
           "id": "3bdb8754-c92e-480a-a34e-3d712e296e41",
@@ -153,7 +153,7 @@
           "name": "Balasan Komentar Kitab Surgawi",
           "enabled": true,
           "failureStreak": 20,
-          "lastRun": "2026-12-25T13:00:00.000Z (failed — Local VM missing safety limits)"
+          "lastRun": "2026-12-31T00:00:00.000Z (failed — Local VM missing safety limits)"
         },
         {
           "id": "50bbd507-e526-4f28-ba65-9d1bbba0ac2b",
@@ -161,7 +161,7 @@
           "name": "Sebaran Mikro EP-005 Ibnu Khaldun (1 klip/hari)",
           "enabled": true,
           "failureStreak": 10,
-          "lastRun": "2026-12-25T06:00:00.000Z (failed — Local VM missing safety limits)"
+          "lastRun": "2026-12-31T00:00:00.000Z (failed — Local VM missing safety limits)"
         },
         {
           "id": "e766f013-66d8-4afb-a26d-e7e3667152af",
@@ -169,7 +169,7 @@
           "name": "Persiapan Growth Gratis Harian Kitab Surgawi",
           "enabled": true,
           "failureStreak": 10,
-          "lastRun": "2026-12-25T11:00:00.000Z (failed — Local VM missing safety limits)"
+          "lastRun": "2026-12-31T00:00:00.000Z (failed — Local VM missing safety limits)"
         },
         {
           "id": "5af330ca-15f2-41f8-8c83-a2cf1dd9e1d6",
